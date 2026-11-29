@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T13:03:23.013Z",
+ "updatedAt": "2026-11-29T13:17:42.785Z",
  "markets": [
   {
    "name": "Continente",
@@ -18,162 +18,39 @@
    ],
    "recipes": [
     {
-     "id": "calamares",
+     "id": "tacos-porco",
      "slot": 1,
      "meal": "Almoço",
-     "name": "Calamares à Romana com Salada",
-     "original": "Calamares a la Romana",
-     "cuisine": "Espanhola",
-     "description": "Anéis de lula em polme leve, fritos até ficarem crocantes, com limão e maionese de alho.",
+     "name": "Tacos de Porco com Salsa Fresca",
+     "original": "Tacos de Carnitas",
+     "cuisine": "Mexicana",
+     "description": "Porco desfiado e crocante em tortilhas de milho, com cebola roxa, coentros e lima.",
      "servings": "4 pessoas",
-     "time": "35 min",
+     "time": "50 min",
      "difficulty": "Fácil",
      "veg": false,
      "allergens": [
-      "marisco",
-      "gluten",
-      "ovos"
+      "gluten"
      ],
-     "est": 4.9,
-     "imgDesc": "Fried calamari rings a la romana with lemon wedges, garlic mayonnaise and french fries",
-     "mainCost": 6.99,
+     "est": 8,
+     "imgDesc": "Pulled pork carnitas tacos on corn tortillas with fresh salsa, red onion, cilantro, lime and avocado",
+     "mainCost": 2.79,
      "ingredients": [
       {
-       "item": "Lulas em anéis",
-       "qty": "700 g",
-       "price": 9.99,
+       "item": "Porco em pedaços",
+       "qty": "800 g",
+       "price": 3.49,
        "per": "kg",
-       "amount": 0.7,
-       "note": "folheto: Chocos com Tinta Frescos",
-       "promoId": "chocos-com-tinta-frescos"
+       "amount": 0.8,
+       "note": "folheto: Pernil de Porco Continente",
+       "promoId": "pernil-de-porco-continente"
       },
       {
-       "item": "Farinha",
-       "qty": "150 g"
+       "item": "Tortilhas",
+       "qty": "12"
       },
       {
-       "item": "Ovos",
-       "qty": "2"
-      },
-      {
-       "item": "Cerveja",
-       "qty": "100 ml"
-      },
-      {
-       "item": "Óleo para fritar",
-       "qty": "500 ml"
-      },
-      {
-       "item": "Limão",
-       "qty": "2"
-      },
-      {
-       "item": "Maionese",
-       "qty": "4 c. sopa"
-      },
-      {
-       "item": "Alho",
-       "qty": "1 dente"
-      },
-      {
-       "item": "Batata frita",
-       "qty": "600 g"
-      }
-     ],
-     "steps": [
-      "Seque bem os anéis de lula e tempere com sal.",
-      "Misture farinha, ovos, cerveja e uma pitada de sal para um polme espesso.",
-      "Aqueça o óleo a 180 ºC.",
-      "Passe os anéis pelo polme e frite em pequenas doses 2 a 3 min.",
-      "Escorra em papel absorvente.",
-      "Misture maionese com alho ralado e sirva com limão e batata frita.",
-      "Dica do chef: Frite em pequenas porções para o óleo não arrefecer."
-     ],
-     "imageQuery": "Calamares a la Romana Espanhola",
-     "compare": [
-      {
-       "market": "Continente",
-       "product": "Chocos com Tinta Frescos",
-       "price": 9.99,
-       "per": "kg",
-       "total": 6.99,
-       "promoId": "chocos-com-tinta-frescos"
-      },
-      {
-       "market": "Pingo Doce",
-       "product": "Choco limpo pescanova 500g",
-       "price": 11.98,
-       "per": "kg",
-       "total": 8.39,
-       "promoId": "choco-limpo-pescanova-500g"
-      }
-     ],
-     "image": "/meals/lib-calamares-5715a1e2.webp",
-     "imageCredit": {
-      "name": "Imagem gerada por IA",
-      "url": ""
-     }
-    },
-    {
-     "id": "tagine-frango",
-     "slot": 2,
-     "meal": "Jantar",
-     "name": "Tagine de Frango com Azeitonas e Limão",
-     "original": "Tajine de Poulet aux Olives et Citron Confit",
-     "cuisine": "Marroquina",
-     "description": "Frango estufado com especiarias, azeitonas e limão, servido com cuscuz.",
-     "servings": "4 pessoas",
-     "time": "1h 10min",
-     "difficulty": "Fácil",
-     "veg": false,
-     "allergens": [],
-     "est": 4.05,
-     "imgDesc": "Moroccan chicken tagine with olives and preserved lemon in a tagine pot, with couscous",
-     "mainCost": 2.99,
-     "ingredients": [
-      {
-       "item": "Frango aos pedaços",
-       "qty": "1,2 kg",
-       "price": 2.49,
-       "per": "kg",
-       "amount": 1.2,
-       "note": "folheto: Frango Inteiro com Miúdos Continente",
-       "promoId": "frango-inteiro-com-miudos-continente"
-      },
-      {
-       "item": "Cuscuz",
-       "qty": "300 g"
-      },
-      {
-       "item": "Cebola",
-       "qty": "2"
-      },
-      {
-       "item": "Alho",
-       "qty": "3 dentes"
-      },
-      {
-       "item": "Gengibre",
-       "qty": "1 c. sopa"
-      },
-      {
-       "item": "Cúrcuma",
-       "qty": "1 c. chá"
-      },
-      {
-       "item": "Cominhos",
-       "qty": "1 c. chá"
-      },
-      {
-       "item": "Canela",
-       "qty": "1/2 c. chá"
-      },
-      {
-       "item": "Azeitonas verdes",
-       "qty": "100 g"
-      },
-      {
-       "item": "Limão",
+       "item": "Cebola roxa",
        "qty": "1"
       },
       {
@@ -181,39 +58,120 @@
        "qty": "1 molho"
       },
       {
+       "item": "Lima",
+       "qty": "2"
+      },
+      {
+       "item": "Cominhos",
+       "qty": "1 c. chá"
+      },
+      {
+       "item": "Orégãos",
+       "qty": "1 c. chá"
+      },
+      {
+       "item": "Laranja",
+       "qty": "1"
+      },
+      {
+       "item": "Tomate",
+       "qty": "3"
+      },
+      {
+       "item": "Abacate",
+       "qty": "1"
+      },
+      {
        "item": "Azeite",
-       "qty": "4 c. sopa"
+       "qty": "2 c. sopa"
       }
      ],
      "steps": [
-      "Tempere o frango com gengibre, cúrcuma, cominhos, canela, sal e pimenta.",
-      "Doure o frango em azeite; reserve.",
-      "Refogue a cebola e o alho 8 min.",
-      "Regresse o frango, junte meia chávena de água, tape e cozinhe 35 min.",
-      "Junte as azeitonas e rodelas de limão; cozinhe 10 min.",
-      "Prepare o cuscuz com água a ferver e azeite; sirva com o frango e coentros.",
-      "Dica do chef: Cozinhe tapado e em lume brando: o frango fica sumarento."
+      "Tempere o porco com sal, cominhos, orégãos e sumo de laranja.",
+      "Cozinhe em lume brando, tapado, 40 min.",
+      "Desfie e doure numa frigideira com azeite até ficar crocante nas pontas.",
+      "Prepare a salsa com tomate, cebola, coentros, lima e sal.",
+      "Aqueça as tortilhas.",
+      "Monte os tacos e sirva com abacate e lima.",
+      "Dica do chef: Doure a carne no fim para ficar crocante."
      ],
-     "imageQuery": "Tajine de Poulet aux Olives et Citron Confit Marroquina",
-     "compare": [
+     "imageQuery": "Tacos de Carnitas Mexicana",
+     "image": "/meals/lib-tacos-porco-f8bb3168.webp",
+     "imageCredit": {
+      "name": "Imagem gerada por IA",
+      "url": ""
+     }
+    },
+    {
+     "id": "carbonara",
+     "slot": 2,
+     "meal": "Jantar",
+     "name": "Esparguete à Carbonara",
+     "original": "Spaghetti alla Carbonara",
+     "cuisine": "Italiana",
+     "description": "Massa cremosa feita só com ovo, queijo e carne curada, sem natas.",
+     "servings": "4 pessoas",
+     "time": "25 min",
+     "difficulty": "Média",
+     "veg": false,
+     "allergens": [
+      "gluten",
+      "ovos",
+      "lactose"
+     ],
+     "est": 4.45,
+     "imgDesc": "Spaghetti alla carbonara with crispy bacon, egg yolk sauce, pecorino and black pepper in a white bowl",
+     "mainCost": 2.99,
+     "ingredients": [
       {
-       "market": "Continente",
-       "product": "Frango Inteiro com Miúdos Continente",
-       "price": 2.49,
-       "per": "kg",
-       "total": 2.99,
-       "promoId": "frango-inteiro-com-miudos-continente"
+       "item": "Bacon ou pancetta em cubos",
+       "qty": "200 g",
+       "price": 2.99,
+       "per": "un",
+       "amount": 1,
+       "note": "folheto: Bacon Inglês Fatiado Primor",
+       "promoId": "bacon-ingles-fatiado-primor"
       },
       {
-       "market": "Aldi",
-       "product": "Frango Campestre Partido",
-       "price": 4.89,
-       "per": "kg",
-       "total": 5.87,
-       "promoId": "frango-campestre-partido"
+       "item": "Esparguete",
+       "qty": "400 g"
+      },
+      {
+       "item": "Gemas",
+       "qty": "4"
+      },
+      {
+       "item": "Ovo inteiro",
+       "qty": "1"
+      },
+      {
+       "item": "Queijo pecorino ou parmesão ralado",
+       "qty": "80 g"
+      },
+      {
+       "item": "Pimenta preta moída",
+       "qty": "1 c. chá"
+      },
+      {
+       "item": "Sal para a água",
+       "qty": "1 c. sopa"
+      },
+      {
+       "item": "Salada de rúcula (acompanhamento)",
+       "qty": "1 prato"
       }
      ],
-     "image": "/meals/lib-tagine-frango-39bdb614.webp",
+     "steps": [
+      "Coloque a água a ferver com sal e cozinhe o esparguete até ficar al dente (cerca de 9 min), guardando 1 chávena da água.",
+      "Frite o bacon em lume médio, sem gordura, 6 a 8 min até ficar dourado.",
+      "Misture num recipiente as gemas, o ovo, o queijo e muita pimenta.",
+      "Escorra a massa e junte ao bacon, com o lume desligado.",
+      "Junte a mistura de ovo e mexa depressa, adicionando água da massa até ficar um molho cremoso.",
+      "Sirva de imediato, com queijo por cima e salada de rúcula.",
+      "Dica do chef: Fora do lume, o ovo cria creme em vez de ovo mexido."
+     ],
+     "imageQuery": "Spaghetti alla Carbonara Italiana",
+     "image": "/meals/lib-carbonara-bb3b5929.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
@@ -11033,218 +10991,11 @@
     }
    ],
    "check": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "result": "sem-novo"
    },
    "readVersion": 3,
    "plan": [
-    {
-     "date": "2026-11-28",
-     "recipes": [
-      {
-       "id": "calamares",
-       "slot": 1,
-       "meal": "Almoço",
-       "name": "Calamares à Romana com Salada",
-       "original": "Calamares a la Romana",
-       "cuisine": "Espanhola",
-       "description": "Anéis de lula em polme leve, fritos até ficarem crocantes, com limão e maionese de alho.",
-       "servings": "4 pessoas",
-       "time": "35 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "marisco",
-        "gluten",
-        "ovos"
-       ],
-       "est": 4.9,
-       "imgDesc": "Fried calamari rings a la romana with lemon wedges, garlic mayonnaise and french fries",
-       "mainCost": 6.99,
-       "ingredients": [
-        {
-         "item": "Lulas em anéis",
-         "qty": "700 g",
-         "price": 9.99,
-         "per": "kg",
-         "amount": 0.7,
-         "note": "folheto: Chocos com Tinta Frescos",
-         "promoId": "chocos-com-tinta-frescos"
-        },
-        {
-         "item": "Farinha",
-         "qty": "150 g"
-        },
-        {
-         "item": "Ovos",
-         "qty": "2"
-        },
-        {
-         "item": "Cerveja",
-         "qty": "100 ml"
-        },
-        {
-         "item": "Óleo para fritar",
-         "qty": "500 ml"
-        },
-        {
-         "item": "Limão",
-         "qty": "2"
-        },
-        {
-         "item": "Maionese",
-         "qty": "4 c. sopa"
-        },
-        {
-         "item": "Alho",
-         "qty": "1 dente"
-        },
-        {
-         "item": "Batata frita",
-         "qty": "600 g"
-        }
-       ],
-       "steps": [
-        "Seque bem os anéis de lula e tempere com sal.",
-        "Misture farinha, ovos, cerveja e uma pitada de sal para um polme espesso.",
-        "Aqueça o óleo a 180 ºC.",
-        "Passe os anéis pelo polme e frite em pequenas doses 2 a 3 min.",
-        "Escorra em papel absorvente.",
-        "Misture maionese com alho ralado e sirva com limão e batata frita.",
-        "Dica do chef: Frite em pequenas porções para o óleo não arrefecer."
-       ],
-       "imageQuery": "Calamares a la Romana Espanhola",
-       "compare": [
-        {
-         "market": "Continente",
-         "product": "Chocos com Tinta Frescos",
-         "price": 9.99,
-         "per": "kg",
-         "total": 6.99,
-         "promoId": "chocos-com-tinta-frescos"
-        },
-        {
-         "market": "Pingo Doce",
-         "product": "Choco limpo pescanova 500g",
-         "price": 11.98,
-         "per": "kg",
-         "total": 8.39,
-         "promoId": "choco-limpo-pescanova-500g"
-        }
-       ],
-       "image": "/meals/lib-calamares-5715a1e2.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      },
-      {
-       "id": "tagine-frango",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Tagine de Frango com Azeitonas e Limão",
-       "original": "Tajine de Poulet aux Olives et Citron Confit",
-       "cuisine": "Marroquina",
-       "description": "Frango estufado com especiarias, azeitonas e limão, servido com cuscuz.",
-       "servings": "4 pessoas",
-       "time": "1h 10min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [],
-       "est": 4.05,
-       "imgDesc": "Moroccan chicken tagine with olives and preserved lemon in a tagine pot, with couscous",
-       "mainCost": 2.99,
-       "ingredients": [
-        {
-         "item": "Frango aos pedaços",
-         "qty": "1,2 kg",
-         "price": 2.49,
-         "per": "kg",
-         "amount": 1.2,
-         "note": "folheto: Frango Inteiro com Miúdos Continente",
-         "promoId": "frango-inteiro-com-miudos-continente"
-        },
-        {
-         "item": "Cuscuz",
-         "qty": "300 g"
-        },
-        {
-         "item": "Cebola",
-         "qty": "2"
-        },
-        {
-         "item": "Alho",
-         "qty": "3 dentes"
-        },
-        {
-         "item": "Gengibre",
-         "qty": "1 c. sopa"
-        },
-        {
-         "item": "Cúrcuma",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Cominhos",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Canela",
-         "qty": "1/2 c. chá"
-        },
-        {
-         "item": "Azeitonas verdes",
-         "qty": "100 g"
-        },
-        {
-         "item": "Limão",
-         "qty": "1"
-        },
-        {
-         "item": "Coentros",
-         "qty": "1 molho"
-        },
-        {
-         "item": "Azeite",
-         "qty": "4 c. sopa"
-        }
-       ],
-       "steps": [
-        "Tempere o frango com gengibre, cúrcuma, cominhos, canela, sal e pimenta.",
-        "Doure o frango em azeite; reserve.",
-        "Refogue a cebola e o alho 8 min.",
-        "Regresse o frango, junte meia chávena de água, tape e cozinhe 35 min.",
-        "Junte as azeitonas e rodelas de limão; cozinhe 10 min.",
-        "Prepare o cuscuz com água a ferver e azeite; sirva com o frango e coentros.",
-        "Dica do chef: Cozinhe tapado e em lume brando: o frango fica sumarento."
-       ],
-       "imageQuery": "Tajine de Poulet aux Olives et Citron Confit Marroquina",
-       "compare": [
-        {
-         "market": "Continente",
-         "product": "Frango Inteiro com Miúdos Continente",
-         "price": 2.49,
-         "per": "kg",
-         "total": 2.99,
-         "promoId": "frango-inteiro-com-miudos-continente"
-        },
-        {
-         "market": "Aldi",
-         "product": "Frango Campestre Partido",
-         "price": 4.89,
-         "per": "kg",
-         "total": 5.87,
-         "promoId": "frango-campestre-partido"
-        }
-       ],
-       "image": "/meals/lib-tagine-frango-39bdb614.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      }
-     ]
-    },
     {
      "date": "2026-11-29",
      "recipes": [
@@ -11604,13 +11355,6 @@
    ],
    "hist": [
     {
-     "date": "2026-11-15",
-     "ids": [
-      "carbonara",
-      "frango-agridoce"
-     ]
-    },
-    {
      "date": "2026-11-16",
      "ids": [
       "almondegas",
@@ -11700,10 +11444,17 @@
       "calamares",
       "tagine-frango"
      ]
+    },
+    {
+     "date": "2026-11-29",
+     "ids": [
+      "tacos-porco",
+      "carbonara"
+     ]
     }
    ],
    "officialId": "https://folhetos.continente.pt/2026/11/semanal-48-xm98/",
-   "source": "blog",
+   "source": "oficial",
    "pool": [
     {
      "id": "bacalhau-bras",
@@ -12369,187 +12120,182 @@
    ],
    "recipes": [
     {
-     "id": "frango-parmegiana",
+     "id": "bacalhau-bras",
      "slot": 1,
      "meal": "Almoço",
-     "name": "Frango à Parmegiana com Esparguete",
-     "original": "Pollo alla Parmigiana",
-     "cuisine": "Italiana",
-     "description": "Peito de frango panado, coberto de molho de tomate e queijo derretido.",
+     "name": "Bacalhau à Brás",
+     "original": "Bacalhau à Brás",
+     "cuisine": "Portuguesa",
+     "description": "O clássico lisboeta: bacalhau desfiado, batata palha dourada e ovos cremosos, servido com azeitonas e salsa.",
      "servings": "4 pessoas",
-     "time": "50 min",
-     "difficulty": "Fácil",
+     "time": "40 min",
+     "difficulty": "Média",
      "veg": false,
      "allergens": [
-      "gluten",
-      "ovos",
-      "lactose"
+      "peixe",
+      "ovos"
      ],
-     "est": 5.1,
-     "imgDesc": "Chicken parmigiana, breaded chicken breast with tomato sauce and melted mozzarella, with spaghetti",
-     "mainCost": 2.49,
+     "est": 4.55,
+     "imgDesc": "Bacalhau à Brás, Portuguese shredded salt cod with egg and thin straw fries, black olives and parsley, served on a white plate",
+     "mainCost": 5.98,
      "ingredients": [
       {
-       "item": "Peito de frango",
-       "qty": "700 g",
-       "price": 2.49,
-       "per": "un",
-       "amount": 1,
-       "note": "folheto: Frango perna c/ costa vacuo",
-       "promoId": "frango-perna-c-costa-vacuo"
+       "item": "Bacalhau demolhado e desfiado",
+       "qty": "600 g",
+       "price": 9.97,
+       "per": "kg",
+       "amount": 0.6,
+       "label": "2,99 € a embalagem de 300 g",
+       "note": "folheto: Bacalhau à bras pingo doce 300g",
+       "promoId": "bacalhau-a-bras-pingo-doce-300g"
       },
       {
-       "item": "Esparguete",
-       "qty": "350 g"
-      },
-      {
-       "item": "Pão ralado",
-       "qty": "120 g"
-      },
-      {
-       "item": "Ovos",
-       "qty": "2"
-      },
-      {
-       "item": "Farinha",
-       "qty": "4 c. sopa"
-      },
-      {
-       "item": "Molho de tomate",
-       "qty": "400 g"
-      },
-      {
-       "item": "Mozzarella",
+       "item": "Batata palha",
        "qty": "200 g"
       },
       {
-       "item": "Parmesão",
-       "qty": "40 g"
-      },
-      {
-       "item": "Azeite",
-       "qty": "5 c. sopa"
-      },
-      {
-       "item": "Manjericão",
-       "qty": "algumas folhas"
-      }
-     ],
-     "steps": [
-      "Corte o frango em bifes finos e bata levemente com um martelo.",
-      "Passe por farinha, ovo batido e pão ralado com parmesão.",
-      "Frite em azeite 3 min de cada lado, até dourar.",
-      "Pré-aqueça o forno a 200 ºC. Disponha os bifes num tabuleiro, cubra com molho de tomate e mozzarella.",
-      "Gratine 12 a 15 min.",
-      "Cozinhe o esparguete al dente e sirva com o frango e manjericão.",
-      "Dica do chef: Pressione bem o pão ralado para que fique colado."
-     ],
-     "imageQuery": "Pollo alla Parmigiana Italiana",
-     "image": "/meals/lib-frango-parmegiana-cec0b18c.webp",
-     "imageCredit": {
-      "name": "Imagem gerada por IA",
-      "url": ""
-     }
-    },
-    {
-     "id": "lulas-guisadas",
-     "slot": 2,
-     "meal": "Jantar",
-     "name": "Lulas Guisadas com Batata",
-     "original": "Lulas Guisadas",
-     "cuisine": "Portuguesa",
-     "description": "Lulas tenras guisadas lentamente com tomate, pimento e batata, servidas com arroz branco.",
-     "servings": "4 pessoas",
-     "time": "50 min",
-     "difficulty": "Fácil",
-     "veg": false,
-     "allergens": [
-      "marisco"
-     ],
-     "est": 4.85,
-     "imgDesc": "Stewed squid rings in tomato sauce with potatoes, served with white rice",
-     "mainCost": 9.58,
-     "ingredients": [
-      {
-       "item": "Lulas limpas",
-       "qty": "800 g",
-       "price": 11.98,
-       "per": "kg",
-       "amount": 0.8,
-       "label": "5,99 € a embalagem de 500 g",
-       "note": "folheto: Choco limpo pescanova 500g",
-       "promoId": "choco-limpo-pescanova-500g"
-      },
-      {
-       "item": "Batata",
-       "qty": "600 g"
-      },
-      {
-       "item": "Arroz branco",
-       "qty": "250 g"
+       "item": "Ovos",
+       "qty": "6"
       },
       {
        "item": "Cebola",
-       "qty": "2"
+       "qty": "2 grandes"
       },
       {
        "item": "Alho",
        "qty": "3 dentes"
       },
       {
-       "item": "Tomate maduro",
-       "qty": "3"
-      },
-      {
-       "item": "Pimento verde",
-       "qty": "1"
-      },
-      {
-       "item": "Vinho branco",
-       "qty": "1 copo"
-      },
-      {
-       "item": "Louro",
-       "qty": "1 folha"
-      },
-      {
        "item": "Azeite",
-       "qty": "4 c. sopa"
+       "qty": "5 c. sopa"
       },
       {
-       "item": "Coentros",
-       "qty": "1 molho"
+       "item": "Salsa picada",
+       "qty": "2 c. sopa"
+      },
+      {
+       "item": "Azeitonas pretas",
+       "qty": "12"
+      },
+      {
+       "item": "Pimenta",
+       "qty": "a gosto"
+      },
+      {
+       "item": "Salada de alface e tomate (acompanhamento)",
+       "qty": "1 prato"
       }
      ],
      "steps": [
-      "Corte as lulas em anéis ou tiras de 2 cm.",
-      "Refogue cebola, alho e pimento em tiras no azeite 8 min com o louro.",
-      "Junte o tomate picado e cozinhe 8 min.",
-      "Adicione as lulas, o vinho branco e meio copo de água. Tape e cozinhe em lume brando 25 min.",
-      "Junte a batata em cubos e cozinhe mais 15 a 20 min, até estar macia.",
-      "Cozinhe o arroz branco à parte (18 min) e sirva as lulas com coentros picados.",
-      "Dica do chef: Não mexa demasiado: as lulas devem ficar com o corte intacto."
+      "Demolhe o bacalhau com antecedência (48 h, mudando a água) e desfie-o em lascas, retirando peles e espinhas.",
+      "Corte a cebola em tiras finas e o alho em lâminas.",
+      "Numa frigideira larga, aqueça o azeite em lume médio e refogue a cebola e o alho 8 a 10 min, até ficarem macios e translúcidos, sem escurecer.",
+      "Junte o bacalhau e mexa 5 min para aquecer e libertar sabor.",
+      "Bata os ovos com pimenta, junte à frigideira e mexa em lume brando 2 a 3 min, só até ficarem cremosos (devem ficar húmidos, não secos).",
+      "Retire do lume, envolva a batata palha e rectifique o sal só no fim (o bacalhau já salga).",
+      "Sirva polvilhado com salsa e azeitonas, com uma salada de alface e tomate ao lado.",
+      "Dica do chef: Junte a batata palha mesmo no fim para se manter estaladiça."
      ],
-     "imageQuery": "Lulas Guisadas Portuguesa",
+     "imageQuery": "Bacalhau à Brás Portuguesa",
+     "image": "/meals/lib-bacalhau-bras-19e4792f.webp",
+     "imageCredit": {
+      "name": "Imagem gerada por IA",
+      "url": ""
+     }
+    },
+    {
+     "id": "teriyaki-salmao",
+     "slot": 2,
+     "meal": "Jantar",
+     "name": "Salmão Teriyaki com Arroz",
+     "original": "鮭の照り焼き (Sake no Teriyaki)",
+     "cuisine": "Japonesa",
+     "description": "Salmão glaceado em molho teriyaki, com arroz japonês e legumes ao vapor.",
+     "servings": "4 pessoas",
+     "time": "30 min",
+     "difficulty": "Fácil",
+     "veg": false,
+     "allergens": [
+      "peixe",
+      "soja",
+      "gluten"
+     ],
+     "est": 2.8,
+     "imgDesc": "Teriyaki glazed salmon fillet with sushi rice, broccoli and sesame seeds",
+     "mainCost": 11.96,
+     "ingredients": [
+      {
+       "item": "Lombos de salmão",
+       "qty": "600 g",
+       "price": 19.93,
+       "per": "kg",
+       "amount": 0.6,
+       "label": "2,99 € a embalagem de 150 g",
+       "note": "folheto: Tranche de salmão un 150g",
+       "promoId": "tranche-de-salmao-un-150g"
+      },
+      {
+       "item": "Arroz de sushi",
+       "qty": "300 g"
+      },
+      {
+       "item": "Molho de soja",
+       "qty": "4 c. sopa"
+      },
+      {
+       "item": "Mirin ou vinho branco",
+       "qty": "3 c. sopa"
+      },
+      {
+       "item": "Açúcar",
+       "qty": "1 c. sopa"
+      },
+      {
+       "item": "Gengibre",
+       "qty": "1 c. chá"
+      },
+      {
+       "item": "Brócolos",
+       "qty": "300 g"
+      },
+      {
+       "item": "Sementes de sésamo",
+       "qty": "1 c. sopa"
+      },
+      {
+       "item": "Óleo",
+       "qty": "1 c. sopa"
+      }
+     ],
+     "steps": [
+      "Cozinhe o arroz de sushi segundo as instruções.",
+      "Misture soja, mirin, açúcar e gengibre.",
+      "Doure o salmão em óleo, 3 min por lado.",
+      "Junte o molho e cozinhe 3 min, regando até glacear.",
+      "Cozinhe os brócolos ao vapor 4 min.",
+      "Sirva sobre arroz com sésamo.",
+      "Dica do chef: Regue o salmão várias vezes com o molho para ficar brilhante."
+     ],
+     "imageQuery": "鮭の照り焼き (Sake no Teriyaki) Japonesa",
      "compare": [
       {
        "market": "Continente",
-       "product": "Chocos com Tinta Frescos",
-       "price": 9.99,
+       "product": "Salmão Pequeno Fresco",
+       "price": 8.99,
        "per": "kg",
-       "total": 7.99,
-       "promoId": "chocos-com-tinta-frescos"
+       "total": 5.39,
+       "promoId": "salmao-pequeno-fresco"
       },
       {
        "market": "Pingo Doce",
-       "product": "Choco limpo pescanova 500g",
-       "price": 11.98,
+       "product": "Tranche de salmão un 150g",
+       "price": 19.93,
        "per": "kg",
-       "total": 9.58,
-       "promoId": "choco-limpo-pescanova-500g"
+       "total": 11.96,
+       "promoId": "tranche-de-salmao-un-150g"
       }
      ],
-     "image": "/meals/lib-lulas-guisadas-3903aac1.webp",
+     "image": "/meals/lib-teriyaki-salmao-e23cd147.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
@@ -23526,291 +23272,92 @@
     }
    ],
    "check": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "result": "sem-novo"
    },
    "plan": [
     {
-     "date": "2026-11-28",
+     "date": "2026-11-29",
      "recipes": [
       {
-       "id": "frango-parmegiana",
+       "id": "bacalhau-bras",
        "slot": 1,
        "meal": "Almoço",
-       "name": "Frango à Parmegiana com Esparguete",
-       "original": "Pollo alla Parmigiana",
-       "cuisine": "Italiana",
-       "description": "Peito de frango panado, coberto de molho de tomate e queijo derretido.",
+       "name": "Bacalhau à Brás",
+       "original": "Bacalhau à Brás",
+       "cuisine": "Portuguesa",
+       "description": "O clássico lisboeta: bacalhau desfiado, batata palha dourada e ovos cremosos, servido com azeitonas e salsa.",
        "servings": "4 pessoas",
-       "time": "50 min",
-       "difficulty": "Fácil",
+       "time": "40 min",
+       "difficulty": "Média",
        "veg": false,
        "allergens": [
-        "gluten",
-        "ovos",
-        "lactose"
+        "peixe",
+        "ovos"
        ],
-       "est": 5.1,
-       "imgDesc": "Chicken parmigiana, breaded chicken breast with tomato sauce and melted mozzarella, with spaghetti",
-       "mainCost": 2.49,
+       "est": 4.55,
+       "imgDesc": "Bacalhau à Brás, Portuguese shredded salt cod with egg and thin straw fries, black olives and parsley, served on a white plate",
+       "mainCost": 5.98,
        "ingredients": [
         {
-         "item": "Peito de frango",
-         "qty": "700 g",
-         "price": 2.49,
-         "per": "un",
-         "amount": 1,
-         "note": "folheto: Frango perna c/ costa vacuo",
-         "promoId": "frango-perna-c-costa-vacuo"
+         "item": "Bacalhau demolhado e desfiado",
+         "qty": "600 g",
+         "price": 9.97,
+         "per": "kg",
+         "amount": 0.6,
+         "label": "2,99 € a embalagem de 300 g",
+         "note": "folheto: Bacalhau à bras pingo doce 300g",
+         "promoId": "bacalhau-a-bras-pingo-doce-300g"
         },
         {
-         "item": "Esparguete",
-         "qty": "350 g"
-        },
-        {
-         "item": "Pão ralado",
-         "qty": "120 g"
-        },
-        {
-         "item": "Ovos",
-         "qty": "2"
-        },
-        {
-         "item": "Farinha",
-         "qty": "4 c. sopa"
-        },
-        {
-         "item": "Molho de tomate",
-         "qty": "400 g"
-        },
-        {
-         "item": "Mozzarella",
+         "item": "Batata palha",
          "qty": "200 g"
         },
         {
-         "item": "Parmesão",
-         "qty": "40 g"
-        },
-        {
-         "item": "Azeite",
-         "qty": "5 c. sopa"
-        },
-        {
-         "item": "Manjericão",
-         "qty": "algumas folhas"
-        }
-       ],
-       "steps": [
-        "Corte o frango em bifes finos e bata levemente com um martelo.",
-        "Passe por farinha, ovo batido e pão ralado com parmesão.",
-        "Frite em azeite 3 min de cada lado, até dourar.",
-        "Pré-aqueça o forno a 200 ºC. Disponha os bifes num tabuleiro, cubra com molho de tomate e mozzarella.",
-        "Gratine 12 a 15 min.",
-        "Cozinhe o esparguete al dente e sirva com o frango e manjericão.",
-        "Dica do chef: Pressione bem o pão ralado para que fique colado."
-       ],
-       "imageQuery": "Pollo alla Parmigiana Italiana",
-       "image": "/meals/lib-frango-parmegiana-cec0b18c.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      },
-      {
-       "id": "lulas-guisadas",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Lulas Guisadas com Batata",
-       "original": "Lulas Guisadas",
-       "cuisine": "Portuguesa",
-       "description": "Lulas tenras guisadas lentamente com tomate, pimento e batata, servidas com arroz branco.",
-       "servings": "4 pessoas",
-       "time": "50 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "marisco"
-       ],
-       "est": 4.85,
-       "imgDesc": "Stewed squid rings in tomato sauce with potatoes, served with white rice",
-       "mainCost": 9.58,
-       "ingredients": [
-        {
-         "item": "Lulas limpas",
-         "qty": "800 g",
-         "price": 11.98,
-         "per": "kg",
-         "amount": 0.8,
-         "label": "5,99 € a embalagem de 500 g",
-         "note": "folheto: Choco limpo pescanova 500g",
-         "promoId": "choco-limpo-pescanova-500g"
-        },
-        {
-         "item": "Batata",
-         "qty": "600 g"
-        },
-        {
-         "item": "Arroz branco",
-         "qty": "250 g"
+         "item": "Ovos",
+         "qty": "6"
         },
         {
          "item": "Cebola",
-         "qty": "2"
+         "qty": "2 grandes"
         },
         {
          "item": "Alho",
          "qty": "3 dentes"
         },
         {
-         "item": "Tomate maduro",
-         "qty": "3"
-        },
-        {
-         "item": "Pimento verde",
-         "qty": "1"
-        },
-        {
-         "item": "Vinho branco",
-         "qty": "1 copo"
-        },
-        {
-         "item": "Louro",
-         "qty": "1 folha"
-        },
-        {
          "item": "Azeite",
-         "qty": "4 c. sopa"
+         "qty": "5 c. sopa"
         },
         {
-         "item": "Coentros",
-         "qty": "1 molho"
+         "item": "Salsa picada",
+         "qty": "2 c. sopa"
+        },
+        {
+         "item": "Azeitonas pretas",
+         "qty": "12"
+        },
+        {
+         "item": "Pimenta",
+         "qty": "a gosto"
+        },
+        {
+         "item": "Salada de alface e tomate (acompanhamento)",
+         "qty": "1 prato"
         }
        ],
        "steps": [
-        "Corte as lulas em anéis ou tiras de 2 cm.",
-        "Refogue cebola, alho e pimento em tiras no azeite 8 min com o louro.",
-        "Junte o tomate picado e cozinhe 8 min.",
-        "Adicione as lulas, o vinho branco e meio copo de água. Tape e cozinhe em lume brando 25 min.",
-        "Junte a batata em cubos e cozinhe mais 15 a 20 min, até estar macia.",
-        "Cozinhe o arroz branco à parte (18 min) e sirva as lulas com coentros picados.",
-        "Dica do chef: Não mexa demasiado: as lulas devem ficar com o corte intacto."
+        "Demolhe o bacalhau com antecedência (48 h, mudando a água) e desfie-o em lascas, retirando peles e espinhas.",
+        "Corte a cebola em tiras finas e o alho em lâminas.",
+        "Numa frigideira larga, aqueça o azeite em lume médio e refogue a cebola e o alho 8 a 10 min, até ficarem macios e translúcidos, sem escurecer.",
+        "Junte o bacalhau e mexa 5 min para aquecer e libertar sabor.",
+        "Bata os ovos com pimenta, junte à frigideira e mexa em lume brando 2 a 3 min, só até ficarem cremosos (devem ficar húmidos, não secos).",
+        "Retire do lume, envolva a batata palha e rectifique o sal só no fim (o bacalhau já salga).",
+        "Sirva polvilhado com salsa e azeitonas, com uma salada de alface e tomate ao lado.",
+        "Dica do chef: Junte a batata palha mesmo no fim para se manter estaladiça."
        ],
-       "imageQuery": "Lulas Guisadas Portuguesa",
-       "compare": [
-        {
-         "market": "Continente",
-         "product": "Chocos com Tinta Frescos",
-         "price": 9.99,
-         "per": "kg",
-         "total": 7.99,
-         "promoId": "chocos-com-tinta-frescos"
-        },
-        {
-         "market": "Pingo Doce",
-         "product": "Choco limpo pescanova 500g",
-         "price": 11.98,
-         "per": "kg",
-         "total": 9.58,
-         "promoId": "choco-limpo-pescanova-500g"
-        }
-       ],
-       "image": "/meals/lib-lulas-guisadas-3903aac1.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "recipes": [
-      {
-       "id": "frango-frito",
-       "slot": 1,
-       "meal": "Almoço",
-       "name": "Frango Frito Crocante com Puré e Salada de Couve",
-       "original": "Southern Fried Chicken",
-       "cuisine": "Americana",
-       "description": "Frango marinado em leitelho, panado e frito, com puré cremoso e salada de couve.",
-       "servings": "4 pessoas",
-       "time": "1h",
-       "difficulty": "Média",
-       "veg": false,
-       "allergens": [
-        "gluten",
-        "lactose",
-        "ovos"
-       ],
-       "est": 3.95,
-       "imgDesc": "Southern fried chicken pieces with mashed potatoes and coleslaw",
-       "mainCost": 2.49,
-       "ingredients": [
-        {
-         "item": "Coxas e sobrecoxas de frango",
-         "qty": "1,2 kg",
-         "price": 2.49,
-         "per": "un",
-         "amount": 1,
-         "note": "folheto: Frango perna c/ costa vacuo",
-         "promoId": "frango-perna-c-costa-vacuo"
-        },
-        {
-         "item": "Iogurte natural ou leitelho",
-         "qty": "250 ml"
-        },
-        {
-         "item": "Farinha",
-         "qty": "200 g"
-        },
-        {
-         "item": "Paprika",
-         "qty": "2 c. chá"
-        },
-        {
-         "item": "Alho em pó",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Batata",
-         "qty": "800 g"
-        },
-        {
-         "item": "Manteiga",
-         "qty": "50 g"
-        },
-        {
-         "item": "Leite",
-         "qty": "150 ml"
-        },
-        {
-         "item": "Repolho",
-         "qty": "1/4"
-        },
-        {
-         "item": "Cenoura",
-         "qty": "1"
-        },
-        {
-         "item": "Maionese",
-         "qty": "3 c. sopa"
-        },
-        {
-         "item": "Óleo para fritar",
-         "qty": "500 ml"
-        }
-       ],
-       "steps": [
-        "Marine o frango no iogurte com sal 2 horas.",
-        "Misture a farinha com paprika, alho em pó, sal e pimenta; envolva o frango.",
-        "Frite em óleo a 170 ºC 14 a 16 min até estar dourado e cozido.",
-        "Cozinhe a batata e faça puré com manteiga e leite.",
-        "Rale o repolho e a cenoura e misture com maionese.",
-        "Sirva o frango com puré e salada.",
-        "Dica do chef: Use termómetro: o óleo deve manter 170 ºC."
-       ],
-       "imageQuery": "Southern Fried Chicken Americana",
-       "image": "/meals/lib-frango-frito-beb9abc6.webp",
+       "imageQuery": "Bacalhau à Brás Portuguesa",
+       "image": "/meals/lib-bacalhau-bras-19e4792f.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -23993,95 +23540,91 @@
        }
       },
       {
-       "id": "moules-marinieres",
+       "id": "frango-frito",
        "slot": 2,
        "meal": "Jantar",
-       "name": "Mexilhões à Marinheira com Batata Frita",
-       "original": "Moules Marinières",
-       "cuisine": "Francesa",
-       "description": "Mexilhões em vinho branco, chalota e salsa, com batata frita crocante.",
+       "name": "Frango Frito Crocante com Puré e Salada de Couve",
+       "original": "Southern Fried Chicken",
+       "cuisine": "Americana",
+       "description": "Frango marinado em leitelho, panado e frito, com puré cremoso e salada de couve.",
        "servings": "4 pessoas",
-       "time": "30 min",
-       "difficulty": "Fácil",
+       "time": "1h",
+       "difficulty": "Média",
        "veg": false,
        "allergens": [
-        "marisco"
+        "gluten",
+        "lactose",
+        "ovos"
        ],
-       "est": 4.5,
-       "imgDesc": "Moules marinières, mussels in white wine and parsley sauce in a pot, with french fries",
-       "mainCost": 4.49,
+       "est": 3.95,
+       "imgDesc": "Southern fried chicken pieces with mashed potatoes and coleslaw",
+       "mainCost": 2.49,
        "ingredients": [
         {
-         "item": "Mexilhões",
-         "qty": "1,5 kg",
-         "price": 4.49,
+         "item": "Coxas e sobrecoxas de frango",
+         "qty": "1,2 kg",
+         "price": 2.49,
          "per": "un",
          "amount": 1,
-         "note": "folheto: Mexilhao cozido pd",
-         "promoId": "mexilhao-cozido-pd"
+         "note": "folheto: Frango perna c/ costa vacuo",
+         "promoId": "frango-perna-c-costa-vacuo"
         },
         {
-         "item": "Chalotas ou cebola",
-         "qty": "3"
+         "item": "Iogurte natural ou leitelho",
+         "qty": "250 ml"
         },
         {
-         "item": "Alho",
-         "qty": "2 dentes"
+         "item": "Farinha",
+         "qty": "200 g"
         },
         {
-         "item": "Vinho branco",
-         "qty": "300 ml"
+         "item": "Paprika",
+         "qty": "2 c. chá"
         },
         {
-         "item": "Manteiga",
-         "qty": "40 g"
-        },
-        {
-         "item": "Salsa",
-         "qty": "1 molho"
-        },
-        {
-         "item": "Natas",
-         "qty": "100 ml"
+         "item": "Alho em pó",
+         "qty": "1 c. chá"
         },
         {
          "item": "Batata",
          "qty": "800 g"
         },
         {
+         "item": "Manteiga",
+         "qty": "50 g"
+        },
+        {
+         "item": "Leite",
+         "qty": "150 ml"
+        },
+        {
+         "item": "Repolho",
+         "qty": "1/4"
+        },
+        {
+         "item": "Cenoura",
+         "qty": "1"
+        },
+        {
+         "item": "Maionese",
+         "qty": "3 c. sopa"
+        },
+        {
          "item": "Óleo para fritar",
-         "qty": "400 ml"
+         "qty": "500 ml"
         }
        ],
        "steps": [
-        "Lave os mexilhões, remova as barbas e descarte os que estiverem abertos.",
-        "Derreta a manteiga e refogue a chalota e o alho 4 min.",
-        "Junte o vinho e deixe ferver 2 min.",
-        "Adicione os mexilhões, tape e cozinhe 5 a 6 min, agitando a panela, até abrirem.",
-        "Junte as natas e salsa picada.",
-        "Frite as batatas em palitos e sirva com os mexilhões e o caldo.",
-        "Dica do chef: Descarte os mexilhões que não abrirem."
+        "Marine o frango no iogurte com sal 2 horas.",
+        "Misture a farinha com paprika, alho em pó, sal e pimenta; envolva o frango.",
+        "Frite em óleo a 170 ºC 14 a 16 min até estar dourado e cozido.",
+        "Cozinhe a batata e faça puré com manteiga e leite.",
+        "Rale o repolho e a cenoura e misture com maionese.",
+        "Sirva o frango com puré e salada.",
+        "Dica do chef: Use termómetro: o óleo deve manter 170 ºC."
        ],
-       "imageQuery": "Moules Marinières Francesa",
-       "compare": [
-        {
-         "market": "Pingo Doce",
-         "product": "Mexilhao cozido pd",
-         "price": 4.49,
-         "per": "un",
-         "total": 4.49,
-         "promoId": "mexilhao-cozido-pd"
-        },
-        {
-         "market": "Continente",
-         "product": "Mexilhão Meia Concha da Nova Zelândia Ultracongelado Continente Seleção",
-         "price": 4.99,
-         "per": "un",
-         "total": 4.99,
-         "promoId": "mexilhao-meia-concha-da-nova-zelandia-ultracongelado-continente-selecao"
-        }
-       ],
-       "image": "/meals/lib-moules-marinieres-be086fd7.webp",
+       "imageQuery": "Southern Fried Chicken Americana",
+       "image": "/meals/lib-frango-frito-beb9abc6.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -24091,13 +23634,6 @@
     }
    ],
    "hist": [
-    {
-     "date": "2026-11-13",
-     "ids": [
-      "carbonara",
-      "porco-alentejana"
-     ]
-    },
     {
      "date": "2026-11-14",
      "ids": [
@@ -24187,6 +23723,13 @@
      "ids": [
       "frango-parmegiana",
       "lulas-guisadas"
+     ]
+    },
+    {
+     "date": "2026-11-29",
+     "ids": [
+      "bacalhau-bras",
+      "teriyaki-salmao"
      ]
     }
    ],
@@ -25063,9 +24606,8 @@
     }
    ],
    "check": {
-    "date": "2026-11-28",
-    "result": "sem-folheto",
-    "note": "candidatos: antevisao-folheto-lidl-frescos-da-semana-promocoes-de-30-novembro-a-6-dezembro-319010 | só 0 produtos legíveis (mínimo 2)"
+    "date": "2026-11-29",
+    "result": "sem-folheto"
    },
    "plan": [],
    "hist": [
@@ -25186,88 +24728,98 @@
    ],
    "recipes": [
     {
-     "id": "curry-verde",
+     "id": "frango-frito",
      "slot": 1,
      "meal": "Almoço",
-     "name": "Curry Verde de Frango",
-     "original": "แกงเขียวหวานไก่ (Gaeng Keow Wan)",
-     "cuisine": "Tailandesa",
-     "description": "Frango em leite de coco e pasta de caril verde, com legumes e arroz jasmim.",
+     "name": "Frango Frito Crocante com Puré e Salada de Couve",
+     "original": "Southern Fried Chicken",
+     "cuisine": "Americana",
+     "description": "Frango marinado em leitelho, panado e frito, com puré cremoso e salada de couve.",
      "servings": "4 pessoas",
-     "time": "40 min",
-     "difficulty": "Fácil",
+     "time": "1h",
+     "difficulty": "Média",
      "veg": false,
      "allergens": [
-      "peixe"
+      "gluten",
+      "lactose",
+      "ovos"
      ],
-     "est": 5.9,
-     "imgDesc": "Thai green chicken curry with vegetables and jasmine rice and basil",
-     "mainCost": 3.42,
+     "est": 3.95,
+     "imgDesc": "Southern fried chicken pieces with mashed potatoes and coleslaw",
+     "mainCost": 5.87,
      "ingredients": [
       {
-       "item": "Frango em tiras",
-       "qty": "700 g",
+       "item": "Coxas e sobrecoxas de frango",
+       "qty": "1,2 kg",
        "price": 4.89,
        "per": "kg",
-       "amount": 0.7,
+       "amount": 1.2,
        "label": "4,89 € (kg)",
        "note": "folheto: Frango Campestre Partido",
        "promoId": "frango-campestre-partido"
       },
       {
-       "item": "Arroz jasmim",
-       "qty": "300 g"
+       "item": "Iogurte natural ou leitelho",
+       "qty": "250 ml"
       },
       {
-       "item": "Leite de coco",
-       "qty": "400 ml"
+       "item": "Farinha",
+       "qty": "200 g"
       },
       {
-       "item": "Pasta de caril verde",
-       "qty": "3 c. sopa"
+       "item": "Paprika",
+       "qty": "2 c. chá"
       },
       {
-       "item": "Beringela ou courgette",
-       "qty": "300 g"
-      },
-      {
-       "item": "Pimento",
-       "qty": "1"
-      },
-      {
-       "item": "Molho de peixe",
-       "qty": "1 c. sopa"
-      },
-      {
-       "item": "Açúcar",
+       "item": "Alho em pó",
        "qty": "1 c. chá"
       },
       {
-       "item": "Manjericão",
-       "qty": "1 molho"
+       "item": "Batata",
+       "qty": "800 g"
       },
       {
-       "item": "Lima",
+       "item": "Manteiga",
+       "qty": "50 g"
+      },
+      {
+       "item": "Leite",
+       "qty": "150 ml"
+      },
+      {
+       "item": "Repolho",
+       "qty": "1/4"
+      },
+      {
+       "item": "Cenoura",
        "qty": "1"
+      },
+      {
+       "item": "Maionese",
+       "qty": "3 c. sopa"
+      },
+      {
+       "item": "Óleo para fritar",
+       "qty": "500 ml"
       }
      ],
      "steps": [
-      "Frite a pasta de caril em 3 colheres de leite de coco espesso 2 min.",
-      "Junte o frango e cozinhe 4 min.",
-      "Adicione o restante leite de coco e 100 ml de água.",
-      "Junte os legumes e cozinhe 12 min.",
-      "Tempere com molho de peixe, açúcar e lima.",
-      "Sirva com arroz jasmim e manjericão.",
-      "Dica do chef: Ajuste o picante com mais ou menos pasta de caril."
+      "Marine o frango no iogurte com sal 2 horas.",
+      "Misture a farinha com paprika, alho em pó, sal e pimenta; envolva o frango.",
+      "Frite em óleo a 170 ºC 14 a 16 min até estar dourado e cozido.",
+      "Cozinhe a batata e faça puré com manteiga e leite.",
+      "Rale o repolho e a cenoura e misture com maionese.",
+      "Sirva o frango com puré e salada.",
+      "Dica do chef: Use termómetro: o óleo deve manter 170 ºC."
      ],
-     "imageQuery": "แกงเขียวหวานไก่ (Gaeng Keow Wan) Tailandesa",
+     "imageQuery": "Southern Fried Chicken Americana",
      "compare": [
       {
        "market": "Continente",
        "product": "Frango Inteiro com Miúdos Continente",
        "price": 2.49,
        "per": "kg",
-       "total": 1.74,
+       "total": 2.99,
        "promoId": "frango-inteiro-com-miudos-continente"
       },
       {
@@ -25275,111 +24827,99 @@
        "product": "Frango Campestre Partido",
        "price": 4.89,
        "per": "kg",
-       "total": 3.42,
+       "total": 5.87,
        "promoId": "frango-campestre-partido"
       }
      ],
-     "image": "/meals/lib-curry-verde-d25efa8f.webp",
+     "image": "/meals/lib-frango-frito-beb9abc6.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
      }
     },
     {
-     "id": "porco-alentejana",
+     "id": "bacalhau-natas",
      "slot": 2,
      "meal": "Jantar",
-     "name": "Carne de Porco à Alentejana",
-     "original": "Carne de Porco à Alentejana",
+     "name": "Bacalhau com Natas",
+     "original": "Bacalhau com Natas",
      "cuisine": "Portuguesa",
-     "description": "Cubos de porco marinados com amêijoas, batata frita e coentros: a mais famosa mistura de mar e serra.",
+     "description": "Lascas de bacalhau e batata em molho cremoso de natas, gratinado no forno até ficar dourado.",
      "servings": "4 pessoas",
-     "time": "50 min",
-     "difficulty": "Média",
+     "time": "1h",
+     "difficulty": "Fácil",
      "veg": false,
      "allergens": [
-      "marisco"
+      "peixe",
+      "lactose",
+      "gluten"
      ],
-     "est": 7.55,
-     "imgDesc": "Carne de porco à alentejana, pork cubes with clams, fried potato cubes and coriander",
-     "mainCost": 2.79,
+     "est": 4.8,
+     "imgDesc": "Portuguese bacalhau com natas, golden baked casserole of creamy salt cod and potatoes in a ceramic dish",
+     "mainCost": 15.37,
      "ingredients": [
       {
-       "item": "Porco em cubos",
-       "qty": "700 g",
-       "price": 3.99,
+       "item": "Bacalhau demolhado em lascas",
+       "qty": "600 g",
+       "price": 25.62,
        "per": "kg",
-       "amount": 0.7,
-       "label": "3,99 € (kg)",
-       "note": "folheto: Pá de Porco sem Osso",
-       "promoId": "pa-de-porco-sem-osso"
-      },
-      {
-       "item": "Amêijoas",
-       "qty": "500 g"
+       "amount": 0.6,
+       "label": "9,99 € (390 g embalagem)",
+       "note": "folheto: Lombo de Bacalhau",
+       "promoId": "lombo-de-bacalhau"
       },
       {
        "item": "Batata",
-       "qty": "600 g"
+       "qty": "800 g"
+      },
+      {
+       "item": "Natas",
+       "qty": "400 ml"
+      },
+      {
+       "item": "Leite",
+       "qty": "300 ml"
+      },
+      {
+       "item": "Farinha",
+       "qty": "3 c. sopa"
+      },
+      {
+       "item": "Manteiga",
+       "qty": "40 g"
+      },
+      {
+       "item": "Cebola",
+       "qty": "2"
       },
       {
        "item": "Alho",
-       "qty": "4 dentes"
+       "qty": "2 dentes"
       },
       {
-       "item": "Colorau",
-       "qty": "1 c. sopa"
+       "item": "Noz-moscada",
+       "qty": "1 pitada"
       },
       {
-       "item": "Vinho branco",
-       "qty": "1 copo"
+       "item": "Azeite",
+       "qty": "4 c. sopa"
       },
       {
-       "item": "Louro",
-       "qty": "2 folhas"
-      },
-      {
-       "item": "Coentros",
-       "qty": "1 molho"
-      },
-      {
-       "item": "Limão",
-       "qty": "1"
-      },
-      {
-       "item": "Azeite e óleo",
-       "qty": "a gosto"
+       "item": "Salada verde (acompanhamento)",
+       "qty": "1 prato"
       }
      ],
      "steps": [
-      "Marine o porco em cubos com alho, colorau, louro, vinho, sal e pimenta, 3 horas.",
-      "Deixe as amêijoas em água com sal 1 hora para largarem a areia.",
-      "Corte a batata em cubos e frite até dourar.",
-      "Frite o porco escorrido em azeite quente até ficar dourado; reduza o lume e cozinhe 15 min.",
-      "Junte as amêijoas, tape e cozinhe 4 min até abrirem; descarte as que ficarem fechadas.",
-      "Misture a batata, coentros e sirva com limão.",
-      "Dica do chef: Frite o porco em lume forte para selar o sumo."
+      "Pré-aqueça o forno a 200 ºC. Corte a batata em cubos pequenos e frite-a em azeite até ficar dourada por fora; escorra em papel absorvente.",
+      "Refogue a cebola e o alho em azeite 8 min até ficarem translúcidos.",
+      "Faça o molho: derreta a manteiga, junte a farinha, mexa 1 min, adicione o leite e as natas aos poucos, mexendo, e cozinhe 6 a 8 min até espessar. Tempere com noz-moscada e pimenta.",
+      "Misture o bacalhau em lascas, a batata e a cebola e envolva no molho.",
+      "Transfira para uma travessa e leve ao forno 20 a 25 min até gratinar.",
+      "Deixe repousar 5 min e sirva com salada verde.",
+      "Dica do chef: Se o molho ficar espesso demais, aligeire com um pouco de leite."
      ],
-     "imageQuery": "Carne de Porco à Alentejana Portuguesa",
-     "compare": [
-      {
-       "market": "Continente",
-       "product": "Pá de Porco com Osso Continente",
-       "price": 3.99,
-       "per": "kg",
-       "total": 2.79,
-       "promoId": "pa-de-porco-com-osso-continente"
-      },
-      {
-       "market": "Aldi",
-       "product": "Pá de Porco sem Osso",
-       "price": 3.99,
-       "per": "kg",
-       "total": 2.79,
-       "promoId": "pa-de-porco-sem-osso"
-      }
-     ],
-     "image": "/meals/lib-porco-alentejana-d2352674.webp",
+     "imageQuery": "Bacalhau com Natas Portuguesa",
+     "image": "/meals/lib-bacalhau-natas-d96bb432.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
@@ -25741,216 +25281,11 @@
     }
    ],
    "check": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "result": "sem-novo"
    },
    "readVersion": 3,
    "plan": [
-    {
-     "date": "2026-11-28",
-     "recipes": [
-      {
-       "id": "curry-verde",
-       "slot": 1,
-       "meal": "Almoço",
-       "name": "Curry Verde de Frango",
-       "original": "แกงเขียวหวานไก่ (Gaeng Keow Wan)",
-       "cuisine": "Tailandesa",
-       "description": "Frango em leite de coco e pasta de caril verde, com legumes e arroz jasmim.",
-       "servings": "4 pessoas",
-       "time": "40 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "peixe"
-       ],
-       "est": 5.9,
-       "imgDesc": "Thai green chicken curry with vegetables and jasmine rice and basil",
-       "mainCost": 3.42,
-       "ingredients": [
-        {
-         "item": "Frango em tiras",
-         "qty": "700 g",
-         "price": 4.89,
-         "per": "kg",
-         "amount": 0.7,
-         "label": "4,89 € (kg)",
-         "note": "folheto: Frango Campestre Partido",
-         "promoId": "frango-campestre-partido"
-        },
-        {
-         "item": "Arroz jasmim",
-         "qty": "300 g"
-        },
-        {
-         "item": "Leite de coco",
-         "qty": "400 ml"
-        },
-        {
-         "item": "Pasta de caril verde",
-         "qty": "3 c. sopa"
-        },
-        {
-         "item": "Beringela ou courgette",
-         "qty": "300 g"
-        },
-        {
-         "item": "Pimento",
-         "qty": "1"
-        },
-        {
-         "item": "Molho de peixe",
-         "qty": "1 c. sopa"
-        },
-        {
-         "item": "Açúcar",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Manjericão",
-         "qty": "1 molho"
-        },
-        {
-         "item": "Lima",
-         "qty": "1"
-        }
-       ],
-       "steps": [
-        "Frite a pasta de caril em 3 colheres de leite de coco espesso 2 min.",
-        "Junte o frango e cozinhe 4 min.",
-        "Adicione o restante leite de coco e 100 ml de água.",
-        "Junte os legumes e cozinhe 12 min.",
-        "Tempere com molho de peixe, açúcar e lima.",
-        "Sirva com arroz jasmim e manjericão.",
-        "Dica do chef: Ajuste o picante com mais ou menos pasta de caril."
-       ],
-       "imageQuery": "แกงเขียวหวานไก่ (Gaeng Keow Wan) Tailandesa",
-       "compare": [
-        {
-         "market": "Continente",
-         "product": "Frango Inteiro com Miúdos Continente",
-         "price": 2.49,
-         "per": "kg",
-         "total": 1.74,
-         "promoId": "frango-inteiro-com-miudos-continente"
-        },
-        {
-         "market": "Aldi",
-         "product": "Frango Campestre Partido",
-         "price": 4.89,
-         "per": "kg",
-         "total": 3.42,
-         "promoId": "frango-campestre-partido"
-        }
-       ],
-       "image": "/meals/lib-curry-verde-d25efa8f.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      },
-      {
-       "id": "porco-alentejana",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Carne de Porco à Alentejana",
-       "original": "Carne de Porco à Alentejana",
-       "cuisine": "Portuguesa",
-       "description": "Cubos de porco marinados com amêijoas, batata frita e coentros: a mais famosa mistura de mar e serra.",
-       "servings": "4 pessoas",
-       "time": "50 min",
-       "difficulty": "Média",
-       "veg": false,
-       "allergens": [
-        "marisco"
-       ],
-       "est": 7.55,
-       "imgDesc": "Carne de porco à alentejana, pork cubes with clams, fried potato cubes and coriander",
-       "mainCost": 2.79,
-       "ingredients": [
-        {
-         "item": "Porco em cubos",
-         "qty": "700 g",
-         "price": 3.99,
-         "per": "kg",
-         "amount": 0.7,
-         "label": "3,99 € (kg)",
-         "note": "folheto: Pá de Porco sem Osso",
-         "promoId": "pa-de-porco-sem-osso"
-        },
-        {
-         "item": "Amêijoas",
-         "qty": "500 g"
-        },
-        {
-         "item": "Batata",
-         "qty": "600 g"
-        },
-        {
-         "item": "Alho",
-         "qty": "4 dentes"
-        },
-        {
-         "item": "Colorau",
-         "qty": "1 c. sopa"
-        },
-        {
-         "item": "Vinho branco",
-         "qty": "1 copo"
-        },
-        {
-         "item": "Louro",
-         "qty": "2 folhas"
-        },
-        {
-         "item": "Coentros",
-         "qty": "1 molho"
-        },
-        {
-         "item": "Limão",
-         "qty": "1"
-        },
-        {
-         "item": "Azeite e óleo",
-         "qty": "a gosto"
-        }
-       ],
-       "steps": [
-        "Marine o porco em cubos com alho, colorau, louro, vinho, sal e pimenta, 3 horas.",
-        "Deixe as amêijoas em água com sal 1 hora para largarem a areia.",
-        "Corte a batata em cubos e frite até dourar.",
-        "Frite o porco escorrido em azeite quente até ficar dourado; reduza o lume e cozinhe 15 min.",
-        "Junte as amêijoas, tape e cozinhe 4 min até abrirem; descarte as que ficarem fechadas.",
-        "Misture a batata, coentros e sirva com limão.",
-        "Dica do chef: Frite o porco em lume forte para selar o sumo."
-       ],
-       "imageQuery": "Carne de Porco à Alentejana Portuguesa",
-       "compare": [
-        {
-         "market": "Continente",
-         "product": "Pá de Porco com Osso Continente",
-         "price": 3.99,
-         "per": "kg",
-         "total": 2.79,
-         "promoId": "pa-de-porco-com-osso-continente"
-        },
-        {
-         "market": "Aldi",
-         "product": "Pá de Porco sem Osso",
-         "price": 3.99,
-         "per": "kg",
-         "total": 2.79,
-         "promoId": "pa-de-porco-sem-osso"
-        }
-       ],
-       "image": "/meals/lib-porco-alentejana-d2352674.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      }
-     ]
-    },
     {
      "date": "2026-11-29",
      "recipes": [
@@ -26065,92 +25400,88 @@
        }
       },
       {
-       "id": "gambas-ajillo",
+       "id": "bacalhau-natas",
        "slot": 2,
        "meal": "Jantar",
-       "name": "Gambas ao Alhilho com Arroz de Tomate",
-       "original": "Gambas al Ajillo",
-       "cuisine": "Espanhola",
-       "description": "Camarões salteados em azeite com alho e piri-piri, servidos com pão para molhar.",
+       "name": "Bacalhau com Natas",
+       "original": "Bacalhau com Natas",
+       "cuisine": "Portuguesa",
+       "description": "Lascas de bacalhau e batata em molho cremoso de natas, gratinado no forno até ficar dourado.",
        "servings": "4 pessoas",
-       "time": "25 min",
+       "time": "1h",
        "difficulty": "Fácil",
        "veg": false,
        "allergens": [
-        "marisco"
+        "peixe",
+        "lactose",
+        "gluten"
        ],
-       "est": 4,
-       "imgDesc": "Gambas al ajillo, garlic prawns sizzling in olive oil with chili in a clay dish, with bread",
-       "mainCost": 10.11,
+       "est": 4.8,
+       "imgDesc": "Portuguese bacalhau com natas, golden baked casserole of creamy salt cod and potatoes in a ceramic dish",
+       "mainCost": 15.37,
        "ingredients": [
         {
-         "item": "Camarão",
-         "qty": "700 g",
-         "price": 14.45,
+         "item": "Bacalhau demolhado em lascas",
+         "qty": "600 g",
+         "price": 25.62,
          "per": "kg",
-         "amount": 0.7,
-         "label": "2,89 € (200 g embalagem)",
-         "note": "folheto: Miolo de Camarão 20/40",
-         "promoId": "miolo-de-camarao-20-40"
+         "amount": 0.6,
+         "label": "9,99 € (390 g embalagem)",
+         "note": "folheto: Lombo de Bacalhau",
+         "promoId": "lombo-de-bacalhau"
         },
         {
-         "item": "Alho",
-         "qty": "8 dentes"
+         "item": "Batata",
+         "qty": "800 g"
         },
         {
-         "item": "Azeite",
-         "qty": "8 c. sopa"
+         "item": "Natas",
+         "qty": "400 ml"
         },
         {
-         "item": "Piri-piri seco",
-         "qty": "2"
+         "item": "Leite",
+         "qty": "300 ml"
         },
         {
-         "item": "Vinho branco ou xerez",
+         "item": "Farinha",
          "qty": "3 c. sopa"
         },
         {
-         "item": "Salsa",
-         "qty": "1 molho"
+         "item": "Manteiga",
+         "qty": "40 g"
         },
         {
-         "item": "Pão rústico",
-         "qty": "8 fatias"
+         "item": "Cebola",
+         "qty": "2"
         },
         {
-         "item": "Arroz de tomate",
-         "qty": "300 g de arroz"
+         "item": "Alho",
+         "qty": "2 dentes"
+        },
+        {
+         "item": "Noz-moscada",
+         "qty": "1 pitada"
+        },
+        {
+         "item": "Azeite",
+         "qty": "4 c. sopa"
+        },
+        {
+         "item": "Salada verde (acompanhamento)",
+         "qty": "1 prato"
         }
        ],
        "steps": [
-        "Descasque os camarões, deixando a cauda, e seque com papel.",
-        "Aqueça o azeite com o alho laminado e o piri-piri em lume brando 3 min, sem queimar.",
-        "Aumente o lume, junte os camarões e salteie 2 a 3 min até ficarem rosados.",
-        "Deite o vinho, deixe evaporar 30 segundos e retire do lume.",
-        "Polvilhe com salsa e sal.",
-        "Sirva com pão e arroz de tomate.",
-        "Dica do chef: Retire do lume logo que fiquem rosados: o camarão cozinha em segundos."
+        "Pré-aqueça o forno a 200 ºC. Corte a batata em cubos pequenos e frite-a em azeite até ficar dourada por fora; escorra em papel absorvente.",
+        "Refogue a cebola e o alho em azeite 8 min até ficarem translúcidos.",
+        "Faça o molho: derreta a manteiga, junte a farinha, mexa 1 min, adicione o leite e as natas aos poucos, mexendo, e cozinhe 6 a 8 min até espessar. Tempere com noz-moscada e pimenta.",
+        "Misture o bacalhau em lascas, a batata e a cebola e envolva no molho.",
+        "Transfira para uma travessa e leve ao forno 20 a 25 min até gratinar.",
+        "Deixe repousar 5 min e sirva com salada verde.",
+        "Dica do chef: Se o molho ficar espesso demais, aligeire com um pouco de leite."
        ],
-       "imageQuery": "Gambas al Ajillo Espanhola",
-       "compare": [
-        {
-         "market": "Pingo Doce",
-         "product": "Camarão vannamei 24/40 pescanova 800g",
-         "price": 13.11,
-         "per": "kg",
-         "total": 9.18,
-         "promoId": "camarao-vannamei-24-40-pescanova-800g"
-        },
-        {
-         "market": "Aldi",
-         "product": "Miolo de Camarão 20/40",
-         "price": 14.45,
-         "per": "kg",
-         "total": 10.11,
-         "promoId": "miolo-de-camarao-20-40"
-        }
-       ],
-       "image": "/meals/lib-gambas-ajillo-cee5e421.webp",
+       "imageQuery": "Bacalhau com Natas Portuguesa",
+       "image": "/meals/lib-bacalhau-natas-d96bb432.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -26160,13 +25491,6 @@
     }
    ],
    "hist": [
-    {
-     "date": "2026-11-15",
-     "ids": [
-      "arroz-pato",
-      "pasta-atum"
-     ]
-    },
     {
      "date": "2026-11-16",
      "ids": [
@@ -26256,6 +25580,13 @@
      "ids": [
       "curry-verde",
       "porco-alentejana"
+     ]
+    },
+    {
+     "date": "2026-11-29",
+     "ids": [
+      "frango-frito",
+      "bacalhau-natas"
      ]
     }
    ],
@@ -26751,9 +26082,9 @@
     }
    ],
    "check": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "result": "sem-folheto",
-    "note": "candidatos: antevisao-folheto-intermarche-mini-promocoes-de-26-novembro-a-2-dezembro-318951 | antevisao-folheto-intermarche-stop-humidade-promocoes-de-26-novembro-a-2-dezembro-318975 | só 0 produtos legíveis (mínimo 2)"
+    "note": "candidatos: antevisao-folheto-intermarche-stop-humidade-promocoes-de-26-novembro-a-2-dezembro-318975 | só 0 produtos legíveis (mínimo 2)"
    },
    "plan": [],
    "hist": [
@@ -26929,134 +26260,6 @@
   "arroz-pato": "/meals/lib-arroz-pato-1c64bf09.webp"
  },
  "compare": [
-  {
-   "id": "tacos-porco",
-   "name": "Tacos de Porco com Salsa Fresca",
-   "cuisine": "Mexicana",
-   "original": "Tacos de Carnitas",
-   "rows": [
-    {
-     "market": "Continente",
-     "product": "Rojões de Porco Continente",
-     "price": 4.99,
-     "per": "kg",
-     "total": 3.99,
-     "promoId": "rojoes-de-porco-continente"
-    },
-    {
-     "market": "Pingo Doce",
-     "product": "Porções pescada do cabo pescanova 700g",
-     "price": 12.13,
-     "per": "kg",
-     "total": 9.7,
-     "promoId": "porcoes-pescada-do-cabo-pescanova-700g"
-    }
-   ],
-   "market": "Continente",
-   "recipe": {
-    "id": "tacos-porco",
-    "slot": 2,
-    "meal": "Jantar",
-    "name": "Tacos de Porco com Salsa Fresca",
-    "original": "Tacos de Carnitas",
-    "cuisine": "Mexicana",
-    "description": "Porco desfiado e crocante em tortilhas de milho, com cebola roxa, coentros e lima.",
-    "servings": "4 pessoas",
-    "time": "50 min",
-    "difficulty": "Fácil",
-    "veg": false,
-    "allergens": [
-     "gluten"
-    ],
-    "est": 8,
-    "imgDesc": "Pulled pork carnitas tacos on corn tortillas with fresh salsa, red onion, cilantro, lime and avocado",
-    "mainCost": 3.99,
-    "ingredients": [
-     {
-      "item": "Porco em pedaços",
-      "qty": "800 g",
-      "price": 4.99,
-      "per": "kg",
-      "amount": 0.8,
-      "note": "folheto: Rojões de Porco Continente",
-      "promoId": "rojoes-de-porco-continente"
-     },
-     {
-      "item": "Tortilhas",
-      "qty": "12"
-     },
-     {
-      "item": "Cebola roxa",
-      "qty": "1"
-     },
-     {
-      "item": "Coentros",
-      "qty": "1 molho"
-     },
-     {
-      "item": "Lima",
-      "qty": "2"
-     },
-     {
-      "item": "Cominhos",
-      "qty": "1 c. chá"
-     },
-     {
-      "item": "Orégãos",
-      "qty": "1 c. chá"
-     },
-     {
-      "item": "Laranja",
-      "qty": "1"
-     },
-     {
-      "item": "Tomate",
-      "qty": "3"
-     },
-     {
-      "item": "Abacate",
-      "qty": "1"
-     },
-     {
-      "item": "Azeite",
-      "qty": "2 c. sopa"
-     }
-    ],
-    "steps": [
-     "Tempere o porco com sal, cominhos, orégãos e sumo de laranja.",
-     "Cozinhe em lume brando, tapado, 40 min.",
-     "Desfie e doure numa frigideira com azeite até ficar crocante nas pontas.",
-     "Prepare a salsa com tomate, cebola, coentros, lima e sal.",
-     "Aqueça as tortilhas.",
-     "Monte os tacos e sirva com abacate e lima.",
-     "Dica do chef: Doure a carne no fim para ficar crocante."
-    ],
-    "imageQuery": "Tacos de Carnitas Mexicana",
-    "compare": [
-     {
-      "market": "Continente",
-      "product": "Rojões de Porco Continente",
-      "price": 4.99,
-      "per": "kg",
-      "total": 3.99,
-      "promoId": "rojoes-de-porco-continente"
-     },
-     {
-      "market": "Pingo Doce",
-      "product": "Porções pescada do cabo pescanova 700g",
-      "price": 12.13,
-      "per": "kg",
-      "total": 9.7,
-      "promoId": "porcoes-pescada-do-cabo-pescanova-700g"
-     }
-    ],
-    "image": "/meals/lib-tacos-porco-f8bb3168.webp",
-    "imageCredit": {
-     "name": "Imagem gerada por IA",
-     "url": ""
-    }
-   }
-  },
   {
    "id": "salmao-papillote",
    "name": "Salmão en Papillote com Legumes e Arroz",
@@ -27300,10 +26503,138 @@
    }
   },
   {
-   "id": "bifanas",
-   "name": "Bifanas no Pão com Batata Frita",
-   "cuisine": "Portuguesa",
-   "original": "Bifanas",
+   "id": "tacos-porco",
+   "name": "Tacos de Porco com Salsa Fresca",
+   "cuisine": "Mexicana",
+   "original": "Tacos de Carnitas",
+   "rows": [
+    {
+     "market": "Continente",
+     "product": "Rojões de Porco Continente",
+     "price": 4.99,
+     "per": "kg",
+     "total": 3.99,
+     "promoId": "rojoes-de-porco-continente"
+    },
+    {
+     "market": "Pingo Doce",
+     "product": "Porções pescada do cabo pescanova 700g",
+     "price": 12.13,
+     "per": "kg",
+     "total": 9.7,
+     "promoId": "porcoes-pescada-do-cabo-pescanova-700g"
+    }
+   ],
+   "market": "Continente",
+   "recipe": {
+    "id": "tacos-porco",
+    "slot": 2,
+    "meal": "Jantar",
+    "name": "Tacos de Porco com Salsa Fresca",
+    "original": "Tacos de Carnitas",
+    "cuisine": "Mexicana",
+    "description": "Porco desfiado e crocante em tortilhas de milho, com cebola roxa, coentros e lima.",
+    "servings": "4 pessoas",
+    "time": "50 min",
+    "difficulty": "Fácil",
+    "veg": false,
+    "allergens": [
+     "gluten"
+    ],
+    "est": 8,
+    "imgDesc": "Pulled pork carnitas tacos on corn tortillas with fresh salsa, red onion, cilantro, lime and avocado",
+    "mainCost": 3.99,
+    "ingredients": [
+     {
+      "item": "Porco em pedaços",
+      "qty": "800 g",
+      "price": 4.99,
+      "per": "kg",
+      "amount": 0.8,
+      "note": "folheto: Rojões de Porco Continente",
+      "promoId": "rojoes-de-porco-continente"
+     },
+     {
+      "item": "Tortilhas",
+      "qty": "12"
+     },
+     {
+      "item": "Cebola roxa",
+      "qty": "1"
+     },
+     {
+      "item": "Coentros",
+      "qty": "1 molho"
+     },
+     {
+      "item": "Lima",
+      "qty": "2"
+     },
+     {
+      "item": "Cominhos",
+      "qty": "1 c. chá"
+     },
+     {
+      "item": "Orégãos",
+      "qty": "1 c. chá"
+     },
+     {
+      "item": "Laranja",
+      "qty": "1"
+     },
+     {
+      "item": "Tomate",
+      "qty": "3"
+     },
+     {
+      "item": "Abacate",
+      "qty": "1"
+     },
+     {
+      "item": "Azeite",
+      "qty": "2 c. sopa"
+     }
+    ],
+    "steps": [
+     "Tempere o porco com sal, cominhos, orégãos e sumo de laranja.",
+     "Cozinhe em lume brando, tapado, 40 min.",
+     "Desfie e doure numa frigideira com azeite até ficar crocante nas pontas.",
+     "Prepare a salsa com tomate, cebola, coentros, lima e sal.",
+     "Aqueça as tortilhas.",
+     "Monte os tacos e sirva com abacate e lima.",
+     "Dica do chef: Doure a carne no fim para ficar crocante."
+    ],
+    "imageQuery": "Tacos de Carnitas Mexicana",
+    "compare": [
+     {
+      "market": "Continente",
+      "product": "Rojões de Porco Continente",
+      "price": 4.99,
+      "per": "kg",
+      "total": 3.99,
+      "promoId": "rojoes-de-porco-continente"
+     },
+     {
+      "market": "Pingo Doce",
+      "product": "Porções pescada do cabo pescanova 700g",
+      "price": 12.13,
+      "per": "kg",
+      "total": 9.7,
+      "promoId": "porcoes-pescada-do-cabo-pescanova-700g"
+     }
+    ],
+    "image": "/meals/lib-tacos-porco-f8bb3168.webp",
+    "imageCredit": {
+     "name": "Imagem gerada por IA",
+     "url": ""
+    }
+   }
+  },
+  {
+   "id": "gyros-porco",
+   "name": "Gyros de Porco no Pão Pita",
+   "cuisine": "Grega",
+   "original": "Γύρος (Gyros)",
    "rows": [
     {
      "market": "Continente",
@@ -27324,26 +26655,27 @@
    ],
    "market": "Continente",
    "recipe": {
-    "id": "bifanas",
+    "id": "gyros-porco",
     "slot": 2,
     "meal": "Jantar",
-    "name": "Bifanas no Pão com Batata Frita",
-    "original": "Bifanas",
-    "cuisine": "Portuguesa",
-    "description": "Fatias finas de porco marinadas em alho e vinho, estufadas em molho de pimentão e servidas no pão.",
+    "name": "Gyros de Porco no Pão Pita",
+    "original": "Γύρος (Gyros)",
+    "cuisine": "Grega",
+    "description": "Tiras de porco temperadas e salteadas em pita com tzatziki, tomate e batata frita.",
     "servings": "4 pessoas",
-    "time": "35 min",
+    "time": "40 min",
     "difficulty": "Fácil",
     "veg": false,
     "allergens": [
+     "lactose",
      "gluten"
     ],
-    "est": 3.7,
-    "imgDesc": "Portuguese bifana pork sandwich in a bread roll with sauce, with french fries",
+    "est": 5.55,
+    "imgDesc": "Pork gyros in pita bread with tzatziki, tomato, red onion and french fries",
     "mainCost": 3.49,
     "ingredients": [
      {
-      "item": "Bifanas de porco",
+      "item": "Porco em tiras",
       "qty": "700 g",
       "price": 4.99,
       "per": "kg",
@@ -27352,48 +26684,56 @@
       "promoId": "rojoes-de-porco-continente"
      },
      {
-      "item": "Pão de trigo",
+      "item": "Pães pita",
       "qty": "4"
      },
      {
-      "item": "Vinho branco",
-      "qty": "1 copo"
+      "item": "Iogurte grego",
+      "qty": "250 g"
+     },
+     {
+      "item": "Pepino",
+      "qty": "1/2"
      },
      {
       "item": "Alho",
-      "qty": "4 dentes"
+      "qty": "3 dentes"
      },
      {
-      "item": "Colorau",
+      "item": "Orégãos",
       "qty": "1 c. sopa"
      },
      {
-      "item": "Louro",
-      "qty": "1 folha"
+      "item": "Paprika",
+      "qty": "1 c. chá"
+     },
+     {
+      "item": "Tomate",
+      "qty": "2"
+     },
+     {
+      "item": "Cebola roxa",
+      "qty": "1"
+     },
+     {
+      "item": "Batata frita",
+      "qty": "500 g"
      },
      {
       "item": "Azeite",
       "qty": "3 c. sopa"
-     },
-     {
-      "item": "Batata",
-      "qty": "600 g"
-     },
-     {
-      "item": "Mostarda",
-      "qty": "a gosto"
      }
     ],
     "steps": [
-     "Tempere as bifanas com sal, alho esmagado, colorau, louro e vinho branco; deixe marinar 2 horas, no frigorífico.",
-     "Aqueça azeite numa frigideira e frite as bifanas 2 min de cada lado.",
-     "Junte a marinada e cozinhe em lume brando 15 min, até o molho reduzir.",
-     "Frite a batata em palitos.",
-     "Abra os pães, recheie com bifanas e regue com molho.",
-     "Sirva com batata frita e mostarda.",
-     "Dica do chef: Corte as bifanas finas (0,5 cm) para ficarem tenras."
+     "Corte o porco em tiras finas e tempere com orégãos, paprika, alho, sal e azeite, 30 min.",
+     "Faça um molho de iogurte com pepino e alho.",
+     "Salteie o porco em frigideira muito quente, em duas vezes, 6 min.",
+     "Aqueça as pitas.",
+     "Recheie com porco, tomate, cebola, batata frita e molho.",
+     "Sirva de imediato.",
+     "Dica do chef: Frigideira muito quente: a carne deve dourar, não cozer."
     ],
-    "imageQuery": "Bifanas Portuguesa",
+    "imageQuery": "Γύρος (Gyros) Grega",
     "compare": [
      {
       "market": "Continente",
@@ -27412,7 +26752,7 @@
       "promoId": "porcoes-pescada-do-cabo-pescanova-700g"
      }
     ],
-    "image": "/meals/lib-bifanas-1596f076.webp",
+    "image": "/meals/lib-gyros-porco-886aaec4.webp",
     "imageCredit": {
      "name": "Imagem gerada por IA",
      "url": ""
