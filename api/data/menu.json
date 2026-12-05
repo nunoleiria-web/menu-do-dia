@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T05:19:43.443Z",
+ "updatedAt": "2026-12-05T13:18:22.484Z",
  "markets": [
   {
    "name": "Continente",
@@ -18,161 +18,166 @@
    ],
    "recipes": [
     {
-     "id": "cuscuz-grao",
+     "id": "paella",
      "slot": 1,
      "meal": "Almoço",
-     "name": "Cuscuz com Legumes e Grão",
-     "original": "Couscous aux Légumes",
-     "cuisine": "Marroquina",
-     "description": "Cuscuz fofo com estufado de legumes e grão, temperado com ras el hanout.",
+     "name": "Paella de Frango e Legumes",
+     "original": "Paella Valenciana",
+     "cuisine": "Espanhola",
+     "description": "Arroz seco e soltinho com açafrão, frango, feijão-verde e pimento.",
      "servings": "4 pessoas",
-     "time": "40 min",
-     "difficulty": "Fácil",
-     "veg": true,
-     "allergens": [
-      "gluten"
-     ],
-     "est": 4.65,
-     "imgDesc": "Couscous with stewed vegetables and chickpeas, carrots, zucchini and cilantro on a plate",
-     "mainCost": 0.84,
+     "time": "1h",
+     "difficulty": "Média",
+     "veg": false,
+     "allergens": [],
+     "est": 6.15,
+     "imgDesc": "Chicken paella with saffron rice, green beans and red pepper in a wide paella pan",
+     "mainCost": 2.24,
      "ingredients": [
       {
-       "item": "Grão cozido",
-       "qty": "600 g",
-       "price": 0.84,
-       "per": "un",
-       "amount": 1,
-       "note": "folheto: Grão de Bico Cozido Continente",
-       "promoId": "grao-de-bico-cozido-continente"
+       "item": "Frango aos pedaços",
+       "qty": "900 g",
+       "price": 2.49,
+       "per": "kg",
+       "amount": 0.9,
+       "note": "folheto: Frango Inteiro com Miúdos Continente",
+       "promoId": "frango-inteiro-com-miudos-continente"
       },
       {
-       "item": "Cuscuz",
-       "qty": "300 g"
+       "item": "Arroz bomba ou redondo",
+       "qty": "350 g"
       },
       {
-       "item": "Cenoura",
-       "qty": "2"
+       "item": "Caldo de galinha",
+       "qty": "1 l"
       },
       {
-       "item": "Courgette",
-       "qty": "2"
-      },
-      {
-       "item": "Abóbora",
-       "qty": "300 g"
-      },
-      {
-       "item": "Cebola",
+       "item": "Pimento vermelho",
        "qty": "1"
       },
       {
-       "item": "Tomate pelado",
-       "qty": "300 g"
+       "item": "Feijão-verde",
+       "qty": "200 g"
       },
       {
-       "item": "Ras el hanout ou caril",
-       "qty": "2 c. chá"
+       "item": "Tomate",
+       "qty": "2"
+      },
+      {
+       "item": "Alho",
+       "qty": "3 dentes"
+      },
+      {
+       "item": "Açafrão ou cúrcuma",
+       "qty": "1 pitada"
+      },
+      {
+       "item": "Paprika doce",
+       "qty": "1 c. chá"
       },
       {
        "item": "Azeite",
-       "qty": "4 c. sopa"
+       "qty": "5 c. sopa"
       },
       {
-       "item": "Coentros",
-       "qty": "1 molho"
+       "item": "Limão",
+       "qty": "1"
       }
      ],
      "steps": [
-      "Refogue a cebola em azeite 5 min e junte as especiarias.",
-      "Adicione cenoura e abóbora em pedaços, tomate e 300 ml de água.",
-      "Cozinhe 15 min, junte a courgette e o grão e cozinhe 10 min.",
-      "Hidrate o cuscuz com água a ferver, tape 5 min e solte com um garfo.",
-      "Sirva o estufado sobre o cuscuz com coentros.",
-      "Dica do chef: Solte o cuscuz com um fio de azeite para ficar fofo."
+      "Doure o frango temperado em azeite numa paellera ou frigideira larga, 10 min; reserve.",
+      "Refogue pimento, feijão-verde, alho e tomate ralado 8 min.",
+      "Junte paprika e arroz; mexa 1 min.",
+      "Adicione o caldo quente com açafrão e regresse o frango.",
+      "Cozinhe 18 min sem mexer, em lume médio.",
+      "Deixe repousar 5 min tapado com pano e sirva com limão.",
+      "Dica do chef: Não mexa depois de juntar o caldo: forma-se o socarrat (crosta) no fundo."
      ],
-     "imageQuery": "Couscous aux Légumes Marroquina",
-     "image": "/meals/lib-cuscuz-grao-55d56b18.webp",
+     "imageQuery": "Paella Valenciana Espanhola",
+     "image": "/meals/lib-paella-51ff64b7.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
      }
     },
     {
-     "id": "porco-alentejana",
+     "id": "bacalhau-bras",
      "slot": 2,
      "meal": "Jantar",
-     "name": "Carne de Porco à Alentejana",
-     "original": "Carne de Porco à Alentejana",
+     "name": "Bacalhau à Brás",
+     "original": "Bacalhau à Brás",
      "cuisine": "Portuguesa",
-     "description": "Cubos de porco marinados com amêijoas, batata frita e coentros: a mais famosa mistura de mar e serra.",
+     "description": "O clássico lisboeta: bacalhau desfiado, batata palha dourada e ovos cremosos, servido com azeitonas e salsa.",
      "servings": "4 pessoas",
-     "time": "50 min",
+     "time": "40 min",
      "difficulty": "Média",
      "veg": false,
      "allergens": [
-      "marisco"
+      "peixe",
+      "ovos"
      ],
-     "est": 7.55,
-     "imgDesc": "Carne de porco à alentejana, pork cubes with clams, fried potato cubes and coriander",
-     "mainCost": 2.44,
+     "est": 4.55,
+     "imgDesc": "Bacalhau à Brás, Portuguese shredded salt cod with egg and thin straw fries, black olives and parsley, served on a white plate",
+     "mainCost": 10.79,
      "ingredients": [
       {
-       "item": "Porco em cubos",
-       "qty": "700 g",
-       "price": 3.49,
+       "item": "Bacalhau demolhado e desfiado",
+       "qty": "600 g",
+       "price": 17.99,
        "per": "kg",
-       "amount": 0.7,
-       "note": "folheto: Pernil de Porco Continente",
-       "promoId": "pernil-de-porco-continente"
+       "amount": 0.6,
+       "note": "folheto: Postas de Bacalhau Seco Continente",
+       "promoId": "postas-de-bacalhau-seco-continente"
       },
       {
-       "item": "Amêijoas",
-       "qty": "500 g"
+       "item": "Batata palha",
+       "qty": "200 g"
       },
       {
-       "item": "Batata",
-       "qty": "600 g"
+       "item": "Ovos",
+       "qty": "6"
+      },
+      {
+       "item": "Cebola",
+       "qty": "2 grandes"
       },
       {
        "item": "Alho",
-       "qty": "4 dentes"
+       "qty": "3 dentes"
       },
       {
-       "item": "Colorau",
-       "qty": "1 c. sopa"
+       "item": "Azeite",
+       "qty": "5 c. sopa"
       },
       {
-       "item": "Vinho branco",
-       "qty": "1 copo"
+       "item": "Salsa picada",
+       "qty": "2 c. sopa"
       },
       {
-       "item": "Louro",
-       "qty": "2 folhas"
+       "item": "Azeitonas pretas",
+       "qty": "12"
       },
       {
-       "item": "Coentros",
-       "qty": "1 molho"
-      },
-      {
-       "item": "Limão",
-       "qty": "1"
-      },
-      {
-       "item": "Azeite e óleo",
+       "item": "Pimenta",
        "qty": "a gosto"
+      },
+      {
+       "item": "Salada de alface e tomate (acompanhamento)",
+       "qty": "1 prato"
       }
      ],
      "steps": [
-      "Marine o porco em cubos com alho, colorau, louro, vinho, sal e pimenta, 3 horas.",
-      "Deixe as amêijoas em água com sal 1 hora para largarem a areia.",
-      "Corte a batata em cubos e frite até dourar.",
-      "Frite o porco escorrido em azeite quente até ficar dourado; reduza o lume e cozinhe 15 min.",
-      "Junte as amêijoas, tape e cozinhe 4 min até abrirem; descarte as que ficarem fechadas.",
-      "Misture a batata, coentros e sirva com limão.",
-      "Dica do chef: Frite o porco em lume forte para selar o sumo."
+      "Demolhe o bacalhau com antecedência (48 h, mudando a água) e desfie-o em lascas, retirando peles e espinhas.",
+      "Corte a cebola em tiras finas e o alho em lâminas.",
+      "Numa frigideira larga, aqueça o azeite em lume médio e refogue a cebola e o alho 8 a 10 min, até ficarem macios e translúcidos, sem escurecer.",
+      "Junte o bacalhau e mexa 5 min para aquecer e libertar sabor.",
+      "Bata os ovos com pimenta, junte à frigideira e mexa em lume brando 2 a 3 min, só até ficarem cremosos (devem ficar húmidos, não secos).",
+      "Retire do lume, envolva a batata palha e rectifique o sal só no fim (o bacalhau já salga).",
+      "Sirva polvilhado com salsa e azeitonas, com uma salada de alface e tomate ao lado.",
+      "Dica do chef: Junte a batata palha mesmo no fim para se manter estaladiça."
      ],
-     "imageQuery": "Carne de Porco à Alentejana Portuguesa",
-     "image": "/meals/lib-porco-alentejana-d2352674.webp",
+     "imageQuery": "Bacalhau à Brás Portuguesa",
+     "image": "/meals/lib-bacalhau-bras-19e4792f.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
@@ -10614,177 +10619,11 @@
     }
    ],
    "check": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "result": "sem-novo"
    },
    "readVersion": 3,
    "plan": [
-    {
-     "date": "2026-12-04",
-     "recipes": [
-      {
-       "id": "cuscuz-grao",
-       "slot": 1,
-       "meal": "Almoço",
-       "name": "Cuscuz com Legumes e Grão",
-       "original": "Couscous aux Légumes",
-       "cuisine": "Marroquina",
-       "description": "Cuscuz fofo com estufado de legumes e grão, temperado com ras el hanout.",
-       "servings": "4 pessoas",
-       "time": "40 min",
-       "difficulty": "Fácil",
-       "veg": true,
-       "allergens": [
-        "gluten"
-       ],
-       "est": 4.65,
-       "imgDesc": "Couscous with stewed vegetables and chickpeas, carrots, zucchini and cilantro on a plate",
-       "mainCost": 0.84,
-       "ingredients": [
-        {
-         "item": "Grão cozido",
-         "qty": "600 g",
-         "price": 0.84,
-         "per": "un",
-         "amount": 1,
-         "note": "folheto: Grão de Bico Cozido Continente",
-         "promoId": "grao-de-bico-cozido-continente"
-        },
-        {
-         "item": "Cuscuz",
-         "qty": "300 g"
-        },
-        {
-         "item": "Cenoura",
-         "qty": "2"
-        },
-        {
-         "item": "Courgette",
-         "qty": "2"
-        },
-        {
-         "item": "Abóbora",
-         "qty": "300 g"
-        },
-        {
-         "item": "Cebola",
-         "qty": "1"
-        },
-        {
-         "item": "Tomate pelado",
-         "qty": "300 g"
-        },
-        {
-         "item": "Ras el hanout ou caril",
-         "qty": "2 c. chá"
-        },
-        {
-         "item": "Azeite",
-         "qty": "4 c. sopa"
-        },
-        {
-         "item": "Coentros",
-         "qty": "1 molho"
-        }
-       ],
-       "steps": [
-        "Refogue a cebola em azeite 5 min e junte as especiarias.",
-        "Adicione cenoura e abóbora em pedaços, tomate e 300 ml de água.",
-        "Cozinhe 15 min, junte a courgette e o grão e cozinhe 10 min.",
-        "Hidrate o cuscuz com água a ferver, tape 5 min e solte com um garfo.",
-        "Sirva o estufado sobre o cuscuz com coentros.",
-        "Dica do chef: Solte o cuscuz com um fio de azeite para ficar fofo."
-       ],
-       "imageQuery": "Couscous aux Légumes Marroquina",
-       "image": "/meals/lib-cuscuz-grao-55d56b18.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      },
-      {
-       "id": "porco-alentejana",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Carne de Porco à Alentejana",
-       "original": "Carne de Porco à Alentejana",
-       "cuisine": "Portuguesa",
-       "description": "Cubos de porco marinados com amêijoas, batata frita e coentros: a mais famosa mistura de mar e serra.",
-       "servings": "4 pessoas",
-       "time": "50 min",
-       "difficulty": "Média",
-       "veg": false,
-       "allergens": [
-        "marisco"
-       ],
-       "est": 7.55,
-       "imgDesc": "Carne de porco à alentejana, pork cubes with clams, fried potato cubes and coriander",
-       "mainCost": 2.44,
-       "ingredients": [
-        {
-         "item": "Porco em cubos",
-         "qty": "700 g",
-         "price": 3.49,
-         "per": "kg",
-         "amount": 0.7,
-         "note": "folheto: Pernil de Porco Continente",
-         "promoId": "pernil-de-porco-continente"
-        },
-        {
-         "item": "Amêijoas",
-         "qty": "500 g"
-        },
-        {
-         "item": "Batata",
-         "qty": "600 g"
-        },
-        {
-         "item": "Alho",
-         "qty": "4 dentes"
-        },
-        {
-         "item": "Colorau",
-         "qty": "1 c. sopa"
-        },
-        {
-         "item": "Vinho branco",
-         "qty": "1 copo"
-        },
-        {
-         "item": "Louro",
-         "qty": "2 folhas"
-        },
-        {
-         "item": "Coentros",
-         "qty": "1 molho"
-        },
-        {
-         "item": "Limão",
-         "qty": "1"
-        },
-        {
-         "item": "Azeite e óleo",
-         "qty": "a gosto"
-        }
-       ],
-       "steps": [
-        "Marine o porco em cubos com alho, colorau, louro, vinho, sal e pimenta, 3 horas.",
-        "Deixe as amêijoas em água com sal 1 hora para largarem a areia.",
-        "Corte a batata em cubos e frite até dourar.",
-        "Frite o porco escorrido em azeite quente até ficar dourado; reduza o lume e cozinhe 15 min.",
-        "Junte as amêijoas, tape e cozinhe 4 min até abrirem; descarte as que ficarem fechadas.",
-        "Misture a batata, coentros e sirva com limão.",
-        "Dica do chef: Frite o porco em lume forte para selar o sumo."
-       ],
-       "imageQuery": "Carne de Porco à Alentejana Portuguesa",
-       "image": "/meals/lib-porco-alentejana-d2352674.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      }
-     ]
-    },
     {
      "date": "2026-12-05",
      "recipes": [
@@ -10872,89 +10711,83 @@
        }
       },
       {
-       "id": "boeuf-bourguignon",
+       "id": "bacalhau-bras",
        "slot": 2,
        "meal": "Jantar",
-       "name": "Estufado de Vaca à Borgonhesa",
-       "original": "Boeuf Bourguignon",
-       "cuisine": "Francesa",
-       "description": "Vaca estufada em vinho tinto com cogumelos, cebolinhas e bacon, acompanhada de puré.",
+       "name": "Bacalhau à Brás",
+       "original": "Bacalhau à Brás",
+       "cuisine": "Portuguesa",
+       "description": "O clássico lisboeta: bacalhau desfiado, batata palha dourada e ovos cremosos, servido com azeitonas e salsa.",
        "servings": "4 pessoas",
-       "time": "2h 30min",
+       "time": "40 min",
        "difficulty": "Média",
        "veg": false,
        "allergens": [
-        "gluten"
+        "peixe",
+        "ovos"
        ],
-       "est": 7.8,
-       "imgDesc": "Boeuf bourguignon, beef braised in red wine with mushrooms, pearl onions and bacon, with mashed potatoes",
-       "mainCost": 13.99,
+       "est": 4.55,
+       "imgDesc": "Bacalhau à Brás, Portuguese shredded salt cod with egg and thin straw fries, black olives and parsley, served on a white plate",
+       "mainCost": 10.79,
        "ingredients": [
         {
-         "item": "Carne de vaca para estufar",
-         "qty": "1 kg",
-         "price": 13.99,
+         "item": "Bacalhau demolhado e desfiado",
+         "qty": "600 g",
+         "price": 17.99,
          "per": "kg",
-         "amount": 1,
-         "note": "folheto: Chambão de Novilho Balcão Angus",
-         "promoId": "chambao-de-novilho-balcao-angus"
+         "amount": 0.6,
+         "note": "folheto: Postas de Bacalhau Seco Continente",
+         "promoId": "postas-de-bacalhau-seco-continente"
         },
         {
-         "item": "Bacon",
-         "qty": "120 g"
+         "item": "Batata palha",
+         "qty": "200 g"
         },
         {
-         "item": "Cenoura",
-         "qty": "2"
+         "item": "Ovos",
+         "qty": "6"
         },
         {
-         "item": "Cebolinhas",
-         "qty": "12"
+         "item": "Cebola",
+         "qty": "2 grandes"
         },
         {
-         "item": "Cogumelos",
-         "qty": "250 g"
+         "item": "Alho",
+         "qty": "3 dentes"
         },
         {
-         "item": "Vinho tinto",
-         "qty": "500 ml"
+         "item": "Azeite",
+         "qty": "5 c. sopa"
         },
         {
-         "item": "Caldo de carne",
-         "qty": "300 ml"
-        },
-        {
-         "item": "Farinha",
+         "item": "Salsa picada",
          "qty": "2 c. sopa"
         },
         {
-         "item": "Tomilho",
-         "qty": "2 ramos"
+         "item": "Azeitonas pretas",
+         "qty": "12"
         },
         {
-         "item": "Batata para puré",
-         "qty": "800 g"
+         "item": "Pimenta",
+         "qty": "a gosto"
         },
         {
-         "item": "Manteiga",
-         "qty": "60 g"
-        },
-        {
-         "item": "Leite",
-         "qty": "100 ml"
+         "item": "Salada de alface e tomate (acompanhamento)",
+         "qty": "1 prato"
         }
        ],
        "steps": [
-        "Corte a carne em cubos, seque com papel e passe por farinha.",
-        "Frite o bacon, retire e doure a carne em lotes na gordura; reserve.",
-        "Refogue a cenoura e a cebola; regresse a carne e o bacon, adicione o vinho, caldo e tomilho.",
-        "Tape e cozinhe no forno a 160 ºC 2 horas.",
-        "Salteie os cogumelos e as cebolinhas em manteiga e junte nos últimos 20 min.",
-        "Cozinhe a batata, faça puré com manteiga e leite e sirva com o estufado.",
-        "Dica do chef: É ainda melhor no dia seguinte: faça com antecedência."
+        "Demolhe o bacalhau com antecedência (48 h, mudando a água) e desfie-o em lascas, retirando peles e espinhas.",
+        "Corte a cebola em tiras finas e o alho em lâminas.",
+        "Numa frigideira larga, aqueça o azeite em lume médio e refogue a cebola e o alho 8 a 10 min, até ficarem macios e translúcidos, sem escurecer.",
+        "Junte o bacalhau e mexa 5 min para aquecer e libertar sabor.",
+        "Bata os ovos com pimenta, junte à frigideira e mexa em lume brando 2 a 3 min, só até ficarem cremosos (devem ficar húmidos, não secos).",
+        "Retire do lume, envolva a batata palha e rectifique o sal só no fim (o bacalhau já salga).",
+        "Sirva polvilhado com salsa e azeitonas, com uma salada de alface e tomate ao lado.",
+        "Dica do chef: Junte a batata palha mesmo no fim para se manter estaladiça."
        ],
-       "imageQuery": "Boeuf Bourguignon Francesa",
-       "image": "/meals/lib-boeuf-bourguignon-89da3681.webp",
+       "imageQuery": "Bacalhau à Brás Portuguesa",
+       "image": "/meals/lib-bacalhau-bras-19e4792f.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -11320,13 +11153,6 @@
    ],
    "hist": [
     {
-     "date": "2026-11-19",
-     "ids": [
-      "katsu-porco",
-      "tikka-masala"
-     ]
-    },
-    {
      "date": "2026-11-20",
      "ids": [
       "moussaka",
@@ -11415,6 +11241,13 @@
      "ids": [
       "cuscuz-grao",
       "porco-alentejana"
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "ids": [
+      "paella",
+      "bacalhau-bras"
      ]
     }
    ],
@@ -12107,167 +11940,159 @@
    ],
    "recipes": [
     {
-     "id": "tortilha",
+     "id": "paella",
      "slot": 1,
      "meal": "Almoço",
-     "name": "Tortilha Espanhola com Salada",
-     "original": "Tortilla de Patatas",
+     "name": "Paella de Frango e Legumes",
+     "original": "Paella Valenciana",
      "cuisine": "Espanhola",
-     "description": "Omelete grossa de batata e cebola, macia por dentro e dourada por fora.",
+     "description": "Arroz seco e soltinho com açafrão, frango, feijão-verde e pimento.",
      "servings": "4 pessoas",
-     "time": "40 min",
+     "time": "1h",
      "difficulty": "Média",
-     "veg": true,
-     "allergens": [
-      "ovos"
-     ],
-     "est": 3,
-     "imgDesc": "Spanish potato omelette tortilla española cut into wedges with a tomato salad and bread",
+     "veg": false,
+     "allergens": [],
+     "est": 6.15,
+     "imgDesc": "Chicken paella with saffron rice, green beans and red pepper in a wide paella pan",
      "mainCost": 3.99,
      "ingredients": [
       {
-       "item": "Ovos",
-       "qty": "8",
+       "item": "Frango aos pedaços",
+       "qty": "900 g",
        "price": 3.99,
        "per": "un",
        "amount": 1,
-       "note": "folheto: Ovos m/l ar livre matinados 12un",
-       "promoId": "ovos-m-l-ar-livre-matinados-12un"
+       "note": "folheto: Frango desfiado 350 grs pingo doce c01",
+       "promoId": "frango-desfiado-350-grs-pingo-doce-c01"
       },
       {
-       "item": "Batata",
-       "qty": "700 g"
+       "item": "Arroz bomba ou redondo",
+       "qty": "350 g"
       },
       {
-       "item": "Cebola",
+       "item": "Caldo de galinha",
+       "qty": "1 l"
+      },
+      {
+       "item": "Pimento vermelho",
        "qty": "1"
       },
       {
+       "item": "Feijão-verde",
+       "qty": "200 g"
+      },
+      {
+       "item": "Tomate",
+       "qty": "2"
+      },
+      {
+       "item": "Alho",
+       "qty": "3 dentes"
+      },
+      {
+       "item": "Açafrão ou cúrcuma",
+       "qty": "1 pitada"
+      },
+      {
+       "item": "Paprika doce",
+       "qty": "1 c. chá"
+      },
+      {
        "item": "Azeite",
-       "qty": "150 ml"
+       "qty": "5 c. sopa"
       },
       {
-       "item": "Salada de tomate e alface",
-       "qty": "1 prato"
-      },
-      {
-       "item": "Pão",
-       "qty": "4 fatias"
+       "item": "Limão",
+       "qty": "1"
       }
      ],
      "steps": [
-      "Corte a batata em lâminas finas e a cebola em tiras.",
-      "Cozinhe em azeite em lume brando 15 a 20 min, sem dourar, até a batata estar macia.",
-      "Escorra o azeite e junte aos ovos batidos com sal; deixe repousar 5 min.",
-      "Numa frigideira antiaderente, aqueça um fio de azeite e deite a mistura.",
-      "Cozinhe 5 min, vire com a ajuda de um prato e cozinhe mais 3 min.",
-      "Sirva morna com salada e pão.",
-      "Dica do chef: Deixe a mistura repousar: a batata absorve o ovo e fica mais cremosa."
+      "Doure o frango temperado em azeite numa paellera ou frigideira larga, 10 min; reserve.",
+      "Refogue pimento, feijão-verde, alho e tomate ralado 8 min.",
+      "Junte paprika e arroz; mexa 1 min.",
+      "Adicione o caldo quente com açafrão e regresse o frango.",
+      "Cozinhe 18 min sem mexer, em lume médio.",
+      "Deixe repousar 5 min tapado com pano e sirva com limão.",
+      "Dica do chef: Não mexa depois de juntar o caldo: forma-se o socarrat (crosta) no fundo."
      ],
-     "imageQuery": "Tortilla de Patatas Espanhola",
-     "compare": [
-      {
-       "market": "Pingo Doce",
-       "product": "Ovos m/l ar livre matinados 12un",
-       "price": 3.99,
-       "per": "un",
-       "total": 3.99,
-       "promoId": "ovos-m-l-ar-livre-matinados-12un"
-      },
-      {
-       "market": "Aldi",
-       "product": "Ovos do Campo M/L",
-       "price": 3.99,
-       "per": "un",
-       "total": 3.99,
-       "promoId": "ovos-do-campo-m-l"
-      }
-     ],
-     "image": "/meals/lib-tortilha-2db0b9a5.webp",
+     "imageQuery": "Paella Valenciana Espanhola",
+     "image": "/meals/lib-paella-51ff64b7.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
      }
     },
     {
-     "id": "katsu-porco",
+     "id": "carbonara",
      "slot": 2,
      "meal": "Jantar",
-     "name": "Tonkatsu com Arroz e Repolho",
-     "original": "とんかつ (Tonkatsu)",
-     "cuisine": "Japonesa",
-     "description": "Costeleta de porco panada com panko, servida com repolho e molho tonkatsu.",
+     "name": "Esparguete à Carbonara",
+     "original": "Spaghetti alla Carbonara",
+     "cuisine": "Italiana",
+     "description": "Massa cremosa feita só com ovo, queijo e carne curada, sem natas.",
      "servings": "4 pessoas",
-     "time": "35 min",
+     "time": "25 min",
      "difficulty": "Média",
      "veg": false,
      "allergens": [
       "gluten",
       "ovos",
-      "soja"
+      "lactose"
      ],
-     "est": 3.55,
-     "imgDesc": "Tonkatsu breaded pork cutlet sliced with shredded cabbage, rice and tonkatsu sauce",
-     "mainCost": 6.29,
+     "est": 4.45,
+     "imgDesc": "Spaghetti alla carbonara with crispy bacon, egg yolk sauce, pecorino and black pepper in a white bowl",
+     "mainCost": 2.79,
      "ingredients": [
       {
-       "item": "Lombo ou costeletas de porco",
-       "qty": "600 g",
-       "price": 10.48,
+       "item": "Bacon ou pancetta em cubos",
+       "qty": "200 g",
+       "price": 13.95,
        "per": "kg",
-       "amount": 0.6,
-       "label": "4,19 € a embalagem de 400 g",
-       "note": "folheto: Lombos de pangasius pescanova 400g",
-       "promoId": "lombos-de-pangasius-pescanova-400g"
+       "amount": 0.2,
+       "label": "2,79 € a embalagem de 200 g",
+       "note": "folheto: Bacon naco porminho 200g",
+       "promoId": "bacon-naco-porminho-200g"
       },
       {
-       "item": "Arroz de sushi",
-       "qty": "300 g"
+       "item": "Esparguete",
+       "qty": "400 g"
       },
       {
-       "item": "Panko ou pão ralado",
-       "qty": "120 g"
+       "item": "Gemas",
+       "qty": "4"
       },
       {
-       "item": "Ovos",
-       "qty": "2"
+       "item": "Ovo inteiro",
+       "qty": "1"
       },
       {
-       "item": "Farinha",
-       "qty": "4 c. sopa"
+       "item": "Queijo pecorino ou parmesão ralado",
+       "qty": "80 g"
       },
       {
-       "item": "Repolho",
-       "qty": "1/4"
+       "item": "Pimenta preta moída",
+       "qty": "1 c. chá"
       },
       {
-       "item": "Ketchup",
-       "qty": "2 c. sopa"
-      },
-      {
-       "item": "Molho Worcestershire",
-       "qty": "2 c. sopa"
-      },
-      {
-       "item": "Molho de soja",
+       "item": "Sal para a água",
        "qty": "1 c. sopa"
       },
       {
-       "item": "Óleo para fritar",
-       "qty": "400 ml"
+       "item": "Salada de rúcula (acompanhamento)",
+       "qty": "1 prato"
       }
      ],
      "steps": [
-      "Bata as costeletas até 1,5 cm e tempere.",
-      "Passe por farinha, ovo e panko.",
-      "Frite em óleo a 170 ºC 4 a 5 min de cada lado.",
-      "Misture ketchup, Worcestershire e soja para o molho.",
-      "Corte o repolho em tiras finíssimas.",
-      "Corte o tonkatsu em tiras e sirva com arroz, repolho e molho.",
-      "Dica do chef: O repolho cru fresco equilibra a fritura."
+      "Coloque a água a ferver com sal e cozinhe o esparguete até ficar al dente (cerca de 9 min), guardando 1 chávena da água.",
+      "Frite o bacon em lume médio, sem gordura, 6 a 8 min até ficar dourado.",
+      "Misture num recipiente as gemas, o ovo, o queijo e muita pimenta.",
+      "Escorra a massa e junte ao bacon, com o lume desligado.",
+      "Junte a mistura de ovo e mexa depressa, adicionando água da massa até ficar um molho cremoso.",
+      "Sirva de imediato, com queijo por cima e salada de rúcula.",
+      "Dica do chef: Fora do lume, o ovo cria creme em vez de ovo mexido."
      ],
-     "imageQuery": "とんかつ (Tonkatsu) Japonesa",
-     "image": "/meals/lib-katsu-porco-32b62c63.webp",
+     "imageQuery": "Spaghetti alla Carbonara Italiana",
+     "image": "/meals/lib-carbonara-bb3b5929.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
@@ -19217,281 +19042,91 @@
     }
    ],
    "check": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "result": "sem-novo"
    },
    "plan": [
     {
-     "date": "2026-12-04",
-     "recipes": [
-      {
-       "id": "tortilha",
-       "slot": 1,
-       "meal": "Almoço",
-       "name": "Tortilha Espanhola com Salada",
-       "original": "Tortilla de Patatas",
-       "cuisine": "Espanhola",
-       "description": "Omelete grossa de batata e cebola, macia por dentro e dourada por fora.",
-       "servings": "4 pessoas",
-       "time": "40 min",
-       "difficulty": "Média",
-       "veg": true,
-       "allergens": [
-        "ovos"
-       ],
-       "est": 3,
-       "imgDesc": "Spanish potato omelette tortilla española cut into wedges with a tomato salad and bread",
-       "mainCost": 3.99,
-       "ingredients": [
-        {
-         "item": "Ovos",
-         "qty": "8",
-         "price": 3.99,
-         "per": "un",
-         "amount": 1,
-         "note": "folheto: Ovos m/l ar livre matinados 12un",
-         "promoId": "ovos-m-l-ar-livre-matinados-12un"
-        },
-        {
-         "item": "Batata",
-         "qty": "700 g"
-        },
-        {
-         "item": "Cebola",
-         "qty": "1"
-        },
-        {
-         "item": "Azeite",
-         "qty": "150 ml"
-        },
-        {
-         "item": "Salada de tomate e alface",
-         "qty": "1 prato"
-        },
-        {
-         "item": "Pão",
-         "qty": "4 fatias"
-        }
-       ],
-       "steps": [
-        "Corte a batata em lâminas finas e a cebola em tiras.",
-        "Cozinhe em azeite em lume brando 15 a 20 min, sem dourar, até a batata estar macia.",
-        "Escorra o azeite e junte aos ovos batidos com sal; deixe repousar 5 min.",
-        "Numa frigideira antiaderente, aqueça um fio de azeite e deite a mistura.",
-        "Cozinhe 5 min, vire com a ajuda de um prato e cozinhe mais 3 min.",
-        "Sirva morna com salada e pão.",
-        "Dica do chef: Deixe a mistura repousar: a batata absorve o ovo e fica mais cremosa."
-       ],
-       "imageQuery": "Tortilla de Patatas Espanhola",
-       "compare": [
-        {
-         "market": "Pingo Doce",
-         "product": "Ovos m/l ar livre matinados 12un",
-         "price": 3.99,
-         "per": "un",
-         "total": 3.99,
-         "promoId": "ovos-m-l-ar-livre-matinados-12un"
-        },
-        {
-         "market": "Aldi",
-         "product": "Ovos do Campo M/L",
-         "price": 3.99,
-         "per": "un",
-         "total": 3.99,
-         "promoId": "ovos-do-campo-m-l"
-        }
-       ],
-       "image": "/meals/lib-tortilha-2db0b9a5.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      },
-      {
-       "id": "katsu-porco",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Tonkatsu com Arroz e Repolho",
-       "original": "とんかつ (Tonkatsu)",
-       "cuisine": "Japonesa",
-       "description": "Costeleta de porco panada com panko, servida com repolho e molho tonkatsu.",
-       "servings": "4 pessoas",
-       "time": "35 min",
-       "difficulty": "Média",
-       "veg": false,
-       "allergens": [
-        "gluten",
-        "ovos",
-        "soja"
-       ],
-       "est": 3.55,
-       "imgDesc": "Tonkatsu breaded pork cutlet sliced with shredded cabbage, rice and tonkatsu sauce",
-       "mainCost": 6.29,
-       "ingredients": [
-        {
-         "item": "Lombo ou costeletas de porco",
-         "qty": "600 g",
-         "price": 10.48,
-         "per": "kg",
-         "amount": 0.6,
-         "label": "4,19 € a embalagem de 400 g",
-         "note": "folheto: Lombos de pangasius pescanova 400g",
-         "promoId": "lombos-de-pangasius-pescanova-400g"
-        },
-        {
-         "item": "Arroz de sushi",
-         "qty": "300 g"
-        },
-        {
-         "item": "Panko ou pão ralado",
-         "qty": "120 g"
-        },
-        {
-         "item": "Ovos",
-         "qty": "2"
-        },
-        {
-         "item": "Farinha",
-         "qty": "4 c. sopa"
-        },
-        {
-         "item": "Repolho",
-         "qty": "1/4"
-        },
-        {
-         "item": "Ketchup",
-         "qty": "2 c. sopa"
-        },
-        {
-         "item": "Molho Worcestershire",
-         "qty": "2 c. sopa"
-        },
-        {
-         "item": "Molho de soja",
-         "qty": "1 c. sopa"
-        },
-        {
-         "item": "Óleo para fritar",
-         "qty": "400 ml"
-        }
-       ],
-       "steps": [
-        "Bata as costeletas até 1,5 cm e tempere.",
-        "Passe por farinha, ovo e panko.",
-        "Frite em óleo a 170 ºC 4 a 5 min de cada lado.",
-        "Misture ketchup, Worcestershire e soja para o molho.",
-        "Corte o repolho em tiras finíssimas.",
-        "Corte o tonkatsu em tiras e sirva com arroz, repolho e molho.",
-        "Dica do chef: O repolho cru fresco equilibra a fritura."
-       ],
-       "imageQuery": "とんかつ (Tonkatsu) Japonesa",
-       "image": "/meals/lib-katsu-porco-32b62c63.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      }
-     ]
-    },
-    {
      "date": "2026-12-05",
      "recipes": [
       {
-       "id": "hamburguer",
+       "id": "paella",
        "slot": 1,
        "meal": "Almoço",
-       "name": "Hambúrguer Caseiro com Batata Frita",
-       "original": "Classic Cheeseburger",
-       "cuisine": "Americana",
-       "description": "Hambúrguer sumarento com queijo derretido, no pão tostado, com batata frita.",
+       "name": "Paella de Frango e Legumes",
+       "original": "Paella Valenciana",
+       "cuisine": "Espanhola",
+       "description": "Arroz seco e soltinho com açafrão, frango, feijão-verde e pimento.",
        "servings": "4 pessoas",
-       "time": "35 min",
-       "difficulty": "Fácil",
+       "time": "1h",
+       "difficulty": "Média",
        "veg": false,
-       "allergens": [
-        "gluten",
-        "lactose",
-        "ovos"
-       ],
-       "est": 5.25,
-       "imgDesc": "Homemade cheeseburger in a toasted bun with lettuce, tomato and pickles, with french fries",
-       "mainCost": 6.99,
+       "allergens": [],
+       "est": 6.15,
+       "imgDesc": "Chicken paella with saffron rice, green beans and red pepper in a wide paella pan",
+       "mainCost": 3.99,
        "ingredients": [
         {
-         "item": "Carne picada",
-         "qty": "700 g",
-         "price": 6.99,
+         "item": "Frango aos pedaços",
+         "qty": "900 g",
+         "price": 3.99,
          "per": "un",
          "amount": 1,
-         "note": "folheto: Hambúrguer de vaca s/glúten cap iglo 4un",
-         "promoId": "hamburguer-de-vaca-s-gluten-cap-iglo-4un"
+         "note": "folheto: Frango desfiado 350 grs pingo doce c01",
+         "promoId": "frango-desfiado-350-grs-pingo-doce-c01"
         },
         {
-         "item": "Pão de hambúrguer",
-         "qty": "4"
+         "item": "Arroz bomba ou redondo",
+         "qty": "350 g"
         },
         {
-         "item": "Queijo cheddar",
-         "qty": "4 fatias"
+         "item": "Caldo de galinha",
+         "qty": "1 l"
         },
         {
-         "item": "Alface",
-         "qty": "4 folhas"
+         "item": "Pimento vermelho",
+         "qty": "1"
+        },
+        {
+         "item": "Feijão-verde",
+         "qty": "200 g"
         },
         {
          "item": "Tomate",
+         "qty": "2"
+        },
+        {
+         "item": "Alho",
+         "qty": "3 dentes"
+        },
+        {
+         "item": "Açafrão ou cúrcuma",
+         "qty": "1 pitada"
+        },
+        {
+         "item": "Paprika doce",
+         "qty": "1 c. chá"
+        },
+        {
+         "item": "Azeite",
+         "qty": "5 c. sopa"
+        },
+        {
+         "item": "Limão",
          "qty": "1"
-        },
-        {
-         "item": "Cebola",
-         "qty": "1"
-        },
-        {
-         "item": "Pickles",
-         "qty": "8 rodelas"
-        },
-        {
-         "item": "Ketchup e mostarda",
-         "qty": "a gosto"
-        },
-        {
-         "item": "Batata",
-         "qty": "800 g"
-        },
-        {
-         "item": "Óleo para fritar",
-         "qty": "400 ml"
         }
        ],
        "steps": [
-        "Tempere a carne com sal e pimenta e forme 4 hambúrgueres.",
-        "Grelhe em frigideira muito quente 3 a 4 min por lado.",
-        "Coloque queijo no último minuto e tape.",
-        "Toste os pães.",
-        "Frite a batata em palitos.",
-        "Monte com alface, tomate, cebola, pickles e molhos.",
-        "Dica do chef: Não pressione o hambúrguer na frigideira."
+        "Doure o frango temperado em azeite numa paellera ou frigideira larga, 10 min; reserve.",
+        "Refogue pimento, feijão-verde, alho e tomate ralado 8 min.",
+        "Junte paprika e arroz; mexa 1 min.",
+        "Adicione o caldo quente com açafrão e regresse o frango.",
+        "Cozinhe 18 min sem mexer, em lume médio.",
+        "Deixe repousar 5 min tapado com pano e sirva com limão.",
+        "Dica do chef: Não mexa depois de juntar o caldo: forma-se o socarrat (crosta) no fundo."
        ],
-       "imageQuery": "Classic Cheeseburger Americana",
-       "compare": [
-        {
-         "market": "Continente",
-         "product": "Hambúrguer de Vaca Continente",
-         "price": 2.79,
-         "per": "un",
-         "total": 2.79,
-         "promoId": "hamburguer-de-vaca-continente"
-        },
-        {
-         "market": "Pingo Doce",
-         "product": "Hambúrguer de vaca s/glúten cap iglo 4un",
-         "price": 6.99,
-         "per": "un",
-         "total": 6.99,
-         "promoId": "hamburguer-de-vaca-s-gluten-cap-iglo-4un"
-        }
-       ],
-       "image": "/meals/lib-hamburguer-b26ea0f0.webp",
+       "imageQuery": "Paella Valenciana Espanhola",
+       "image": "/meals/lib-paella-51ff64b7.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -19665,81 +19300,101 @@
        }
       },
       {
-       "id": "curry-verde",
+       "id": "hamburguer",
        "slot": 2,
        "meal": "Jantar",
-       "name": "Curry Verde de Frango",
-       "original": "แกงเขียวหวานไก่ (Gaeng Keow Wan)",
-       "cuisine": "Tailandesa",
-       "description": "Frango em leite de coco e pasta de caril verde, com legumes e arroz jasmim.",
+       "name": "Hambúrguer Caseiro com Batata Frita",
+       "original": "Classic Cheeseburger",
+       "cuisine": "Americana",
+       "description": "Hambúrguer sumarento com queijo derretido, no pão tostado, com batata frita.",
        "servings": "4 pessoas",
-       "time": "40 min",
+       "time": "35 min",
        "difficulty": "Fácil",
        "veg": false,
        "allergens": [
-        "peixe"
+        "gluten",
+        "lactose",
+        "ovos"
        ],
-       "est": 5.9,
-       "imgDesc": "Thai green chicken curry with vegetables and jasmine rice and basil",
-       "mainCost": 3.99,
+       "est": 5.25,
+       "imgDesc": "Homemade cheeseburger in a toasted bun with lettuce, tomato and pickles, with french fries",
+       "mainCost": 6.99,
        "ingredients": [
         {
-         "item": "Frango em tiras",
+         "item": "Carne picada",
          "qty": "700 g",
-         "price": 3.99,
+         "price": 6.99,
          "per": "un",
          "amount": 1,
-         "note": "folheto: Frango desfiado 350 grs pingo doce c01",
-         "promoId": "frango-desfiado-350-grs-pingo-doce-c01"
+         "note": "folheto: Hambúrguer de vaca s/glúten cap iglo 4un",
+         "promoId": "hamburguer-de-vaca-s-gluten-cap-iglo-4un"
         },
         {
-         "item": "Arroz jasmim",
-         "qty": "300 g"
+         "item": "Pão de hambúrguer",
+         "qty": "4"
         },
         {
-         "item": "Leite de coco",
+         "item": "Queijo cheddar",
+         "qty": "4 fatias"
+        },
+        {
+         "item": "Alface",
+         "qty": "4 folhas"
+        },
+        {
+         "item": "Tomate",
+         "qty": "1"
+        },
+        {
+         "item": "Cebola",
+         "qty": "1"
+        },
+        {
+         "item": "Pickles",
+         "qty": "8 rodelas"
+        },
+        {
+         "item": "Ketchup e mostarda",
+         "qty": "a gosto"
+        },
+        {
+         "item": "Batata",
+         "qty": "800 g"
+        },
+        {
+         "item": "Óleo para fritar",
          "qty": "400 ml"
-        },
-        {
-         "item": "Pasta de caril verde",
-         "qty": "3 c. sopa"
-        },
-        {
-         "item": "Beringela ou courgette",
-         "qty": "300 g"
-        },
-        {
-         "item": "Pimento",
-         "qty": "1"
-        },
-        {
-         "item": "Molho de peixe",
-         "qty": "1 c. sopa"
-        },
-        {
-         "item": "Açúcar",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Manjericão",
-         "qty": "1 molho"
-        },
-        {
-         "item": "Lima",
-         "qty": "1"
         }
        ],
        "steps": [
-        "Frite a pasta de caril em 3 colheres de leite de coco espesso 2 min.",
-        "Junte o frango e cozinhe 4 min.",
-        "Adicione o restante leite de coco e 100 ml de água.",
-        "Junte os legumes e cozinhe 12 min.",
-        "Tempere com molho de peixe, açúcar e lima.",
-        "Sirva com arroz jasmim e manjericão.",
-        "Dica do chef: Ajuste o picante com mais ou menos pasta de caril."
+        "Tempere a carne com sal e pimenta e forme 4 hambúrgueres.",
+        "Grelhe em frigideira muito quente 3 a 4 min por lado.",
+        "Coloque queijo no último minuto e tape.",
+        "Toste os pães.",
+        "Frite a batata em palitos.",
+        "Monte com alface, tomate, cebola, pickles e molhos.",
+        "Dica do chef: Não pressione o hambúrguer na frigideira."
        ],
-       "imageQuery": "แกงเขียวหวานไก่ (Gaeng Keow Wan) Tailandesa",
-       "image": "/meals/lib-curry-verde-d25efa8f.webp",
+       "imageQuery": "Classic Cheeseburger Americana",
+       "compare": [
+        {
+         "market": "Continente",
+         "product": "Hambúrguer de Vaca Continente",
+         "price": 2.79,
+         "per": "un",
+         "total": 2.79,
+         "promoId": "hamburguer-de-vaca-continente"
+        },
+        {
+         "market": "Pingo Doce",
+         "product": "Hambúrguer de vaca s/glúten cap iglo 4un",
+         "price": 6.99,
+         "per": "un",
+         "total": 6.99,
+         "promoId": "hamburguer-de-vaca-s-gluten-cap-iglo-4un"
+        }
+       ],
+       "image": "/meals/lib-hamburguer-b26ea0f0.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -19838,86 +19493,81 @@
        }
       },
       {
-       "id": "moqueca",
+       "id": "vaca-brocolos",
        "slot": 2,
        "meal": "Jantar",
-       "name": "Moqueca de Peixe com Arroz",
-       "original": "Moqueca Capixaba",
-       "cuisine": "Brasileira",
-       "description": "Peixe cozinhado em leite de coco, tomate e pimento, com coentros e arroz branco.",
+       "name": "Vaca Salteada com Brócolos e Arroz",
+       "original": "西兰花牛肉 (Beef and Broccoli)",
+       "cuisine": "Chinesa",
+       "description": "Tiras de vaca em molho de ostra e soja, com brócolos crocantes.",
        "servings": "4 pessoas",
-       "time": "45 min",
+       "time": "30 min",
        "difficulty": "Fácil",
        "veg": false,
        "allergens": [
-        "peixe"
+        "soja"
        ],
-       "est": 5.15,
-       "imgDesc": "Brazilian fish moqueca stew in coconut milk with peppers and tomato, with white rice and cilantro",
-       "mainCost": 10.85,
+       "est": 2.85,
+       "imgDesc": "Beef and broccoli stir-fry in a glossy sauce with steamed rice",
+       "mainCost": 13.49,
        "ingredients": [
         {
-         "item": "Postas de peixe",
-         "qty": "800 g",
-         "price": 13.56,
-         "per": "kg",
-         "amount": 0.8,
-         "label": "3,39 € a embalagem de 250 g",
-         "note": "folheto: Cubos de tamboril mar ibérica 250g",
-         "promoId": "cubos-de-tamboril-mar-iberica-250g"
+         "item": "Vaca em tiras",
+         "qty": "600 g",
+         "price": 13.49,
+         "per": "un",
+         "amount": 1,
+         "note": "folheto: Vitela costeletas",
+         "promoId": "vitela-costeletas"
         },
         {
-         "item": "Arroz branco",
+         "item": "Brócolos",
+         "qty": "400 g"
+        },
+        {
+         "item": "Arroz",
          "qty": "300 g"
-        },
-        {
-         "item": "Leite de coco",
-         "qty": "400 ml"
-        },
-        {
-         "item": "Cebola",
-         "qty": "2"
-        },
-        {
-         "item": "Tomate",
-         "qty": "3"
-        },
-        {
-         "item": "Pimento",
-         "qty": "1"
         },
         {
          "item": "Alho",
          "qty": "3 dentes"
         },
         {
-         "item": "Coentros",
-         "qty": "1 molho"
+         "item": "Gengibre",
+         "qty": "1 c. sopa"
         },
         {
-         "item": "Lima",
-         "qty": "1"
-        },
-        {
-         "item": "Azeite de dendê ou azeite",
+         "item": "Molho de soja",
          "qty": "3 c. sopa"
         },
         {
-         "item": "Piri-piri",
-         "qty": "a gosto"
+         "item": "Molho de ostra",
+         "qty": "2 c. sopa"
+        },
+        {
+         "item": "Fécula de milho",
+         "qty": "1 c. sopa"
+        },
+        {
+         "item": "Açúcar",
+         "qty": "1 c. chá"
+        },
+        {
+         "item": "Óleo",
+         "qty": "3 c. sopa"
         }
        ],
        "steps": [
-        "Tempere o peixe com lima, alho, sal e pimenta, 20 min.",
-        "Em panela larga, faça camadas de cebola, tomate e pimento em rodelas.",
-        "Coloque o peixe por cima e regue com azeite.",
-        "Junte o leite de coco e piri-piri; tape e cozinhe 15 a 20 min em lume brando.",
-        "Cozinhe o arroz branco.",
-        "Finalize com coentros e sirva com arroz.",
-        "Dica do chef: Não mexa o peixe: abane suavemente a panela."
+        "Corte a carne em tiras finas contra a fibra e marine com soja e fécula 15 min.",
+        "Escalde os brócolos 2 min e escorra.",
+        "Aqueça o óleo no wok e salteie a carne 2 min; reserve.",
+        "Salteie alho e gengibre 30 s, junte os brócolos.",
+        "Regresse a carne com molho de ostra, soja e açúcar; salteie 2 min.",
+        "Sirva com arroz branco.",
+        "Dica do chef: O wok deve estar muito quente para selar a carne."
        ],
-       "imageQuery": "Moqueca Capixaba Brasileira",
-       "image": "/meals/lib-moqueca-425d828f.webp",
+       "imageQuery": "西兰花牛肉 (Beef and Broccoli) Chinesa",
+       "image": "/meals/lib-vaca-brocolos-1c82a58c.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -19927,13 +19577,6 @@
     }
    ],
    "hist": [
-    {
-     "date": "2026-11-18",
-     "ids": [
-      "hamburguer",
-      "moqueca"
-     ]
-    },
     {
      "date": "2026-11-19",
      "ids": [
@@ -20023,6 +19666,13 @@
      "ids": [
       "tortilha",
       "katsu-porco"
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "ids": [
+      "paella",
+      "carbonara"
      ]
     }
    ],
@@ -20954,9 +20604,9 @@
     }
    ],
    "check": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "result": "sem-folheto",
-    "note": "candidatos: antevisao-folheto-lidl-promocoes-fim-de-semana-11-a-13-dezembro-edicao-digital-319109 | antevisao-folheto-lidl-promocoes-de-7-a-13-dezembro-edicao-digital-319108 | só 0 produtos legíveis (mínimo 2)"
+    "note": "candidatos: antevisao-folheto-lidl-cozinha-e-cuidado-do-lar-promocoes-fim-de-semana-11-a-13-dezembro-319128 | só 0 produtos legíveis (mínimo 2)"
    },
    "plan": [],
    "hist": [
@@ -21077,26 +20727,26 @@
    ],
    "recipes": [
     {
-     "id": "kebab-frango",
+     "id": "strogonoff",
      "slot": 1,
      "meal": "Almoço",
-     "name": "Kebab de Frango com Arroz e Molho de Iogurte",
-     "original": "Tavuk Şiş",
-     "cuisine": "Turca",
-     "description": "Espetadas de frango marinadas em iogurte e especiarias, com arroz e salada.",
+     "name": "Strogonoff de Frango com Arroz e Batata Palha",
+     "original": "Estrogonofe de Frango",
+     "cuisine": "Brasileira",
+     "description": "Frango em molho cremoso de tomate e natas, com arroz branco e batata palha.",
      "servings": "4 pessoas",
-     "time": "45 min",
+     "time": "35 min",
      "difficulty": "Fácil",
      "veg": false,
      "allergens": [
       "lactose"
      ],
-     "est": 4,
-     "imgDesc": "Chicken shish kebab skewers with rice, yogurt sauce and tomato cucumber salad",
+     "est": 3.6,
+     "imgDesc": "Chicken stroganoff in creamy sauce with white rice and straw potato sticks",
      "mainCost": 3.14,
      "ingredients": [
       {
-       "item": "Frango em cubos",
+       "item": "Peito de frango em cubos",
        "qty": "700 g",
        "price": 4.49,
        "per": "kg",
@@ -21106,143 +20756,141 @@
        "promoId": "asas-de-frango-picantes"
       },
       {
-       "item": "Arroz",
+       "item": "Arroz branco",
        "qty": "300 g"
       },
       {
-       "item": "Iogurte natural",
-       "qty": "300 g"
+       "item": "Batata palha",
+       "qty": "150 g"
+      },
+      {
+       "item": "Natas",
+       "qty": "200 ml"
+      },
+      {
+       "item": "Cogumelos",
+       "qty": "200 g"
+      },
+      {
+       "item": "Cebola",
+       "qty": "1"
       },
       {
        "item": "Alho",
-       "qty": "3 dentes"
+       "qty": "2 dentes"
       },
       {
-       "item": "Paprika",
-       "qty": "1 c. sopa"
+       "item": "Ketchup",
+       "qty": "2 c. sopa"
       },
       {
-       "item": "Cominhos",
+       "item": "Mostarda",
        "qty": "1 c. chá"
       },
       {
-       "item": "Limão",
-       "qty": "1"
+       "item": "Conhaque (opcional)",
+       "qty": "1 c. sopa"
       },
       {
        "item": "Azeite",
        "qty": "3 c. sopa"
-      },
-      {
-       "item": "Tomate",
-       "qty": "2"
-      },
-      {
-       "item": "Pepino",
-       "qty": "1"
-      },
-      {
-       "item": "Hortelã",
-       "qty": "algumas folhas"
       }
      ],
      "steps": [
-      "Marine o frango com 150 g de iogurte, paprika, cominhos, alho, limão, sal e azeite, 2 horas.",
-      "Enfie em espetos e grelhe 12 min, virando.",
-      "Misture o resto do iogurte com hortelã e alho.",
-      "Cozinhe o arroz.",
-      "Corte tomate e pepino para a salada.",
-      "Sirva o kebab com arroz, salada e molho.",
-      "Dica do chef: Marinar mais tempo torna o frango mais tenro."
+      "Tempere o frango com sal, pimenta e alho.",
+      "Doure em azeite; reserve.",
+      "Refogue a cebola, junte os cogumelos laminados e salteie 5 min.",
+      "Regresse o frango, adicione ketchup, mostarda e conhaque; cozinhe 5 min.",
+      "Junte as natas em lume brando e aqueça sem ferver, 3 min.",
+      "Sirva com arroz e batata palha.",
+      "Dica do chef: Junte as natas fora do lume forte para não talhar."
      ],
-     "imageQuery": "Tavuk Şiş Turca",
-     "image": "/meals/lib-kebab-frango-befe9df4.webp",
+     "imageQuery": "Estrogonofe de Frango Brasileira",
+     "image": "/meals/lib-strogonoff-1d5e3d48.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
      }
     },
     {
-     "id": "tacos-porco",
+     "id": "katsu-porco",
      "slot": 2,
      "meal": "Jantar",
-     "name": "Tacos de Porco com Salsa Fresca",
-     "original": "Tacos de Carnitas",
-     "cuisine": "Mexicana",
-     "description": "Porco desfiado e crocante em tortilhas de milho, com cebola roxa, coentros e lima.",
+     "name": "Tonkatsu com Arroz e Repolho",
+     "original": "とんかつ (Tonkatsu)",
+     "cuisine": "Japonesa",
+     "description": "Costeleta de porco panada com panko, servida com repolho e molho tonkatsu.",
      "servings": "4 pessoas",
-     "time": "50 min",
-     "difficulty": "Fácil",
+     "time": "35 min",
+     "difficulty": "Média",
      "veg": false,
      "allergens": [
-      "gluten"
+      "gluten",
+      "ovos",
+      "soja"
      ],
-     "est": 8,
-     "imgDesc": "Pulled pork carnitas tacos on corn tortillas with fresh salsa, red onion, cilantro, lime and avocado",
-     "mainCost": 3.19,
+     "est": 3.55,
+     "imgDesc": "Tonkatsu breaded pork cutlet sliced with shredded cabbage, rice and tonkatsu sauce",
+     "mainCost": 2.39,
      "ingredients": [
       {
-       "item": "Porco em pedaços",
-       "qty": "800 g",
+       "item": "Lombo ou costeletas de porco",
+       "qty": "600 g",
        "price": 3.99,
        "per": "kg",
-       "amount": 0.8,
+       "amount": 0.6,
        "label": "3,99 € (kg)",
        "note": "folheto: Perna de Porco sem Osso",
        "promoId": "perna-de-porco-sem-osso"
       },
       {
-       "item": "Tortilhas",
-       "qty": "12"
+       "item": "Arroz de sushi",
+       "qty": "300 g"
       },
       {
-       "item": "Cebola roxa",
-       "qty": "1"
+       "item": "Panko ou pão ralado",
+       "qty": "120 g"
       },
       {
-       "item": "Coentros",
-       "qty": "1 molho"
-      },
-      {
-       "item": "Lima",
+       "item": "Ovos",
        "qty": "2"
       },
       {
-       "item": "Cominhos",
-       "qty": "1 c. chá"
+       "item": "Farinha",
+       "qty": "4 c. sopa"
       },
       {
-       "item": "Orégãos",
-       "qty": "1 c. chá"
+       "item": "Repolho",
+       "qty": "1/4"
       },
       {
-       "item": "Laranja",
-       "qty": "1"
-      },
-      {
-       "item": "Tomate",
-       "qty": "3"
-      },
-      {
-       "item": "Abacate",
-       "qty": "1"
-      },
-      {
-       "item": "Azeite",
+       "item": "Ketchup",
        "qty": "2 c. sopa"
+      },
+      {
+       "item": "Molho Worcestershire",
+       "qty": "2 c. sopa"
+      },
+      {
+       "item": "Molho de soja",
+       "qty": "1 c. sopa"
+      },
+      {
+       "item": "Óleo para fritar",
+       "qty": "400 ml"
       }
      ],
      "steps": [
-      "Tempere o porco com sal, cominhos, orégãos e sumo de laranja.",
-      "Cozinhe em lume brando, tapado, 40 min.",
-      "Desfie e doure numa frigideira com azeite até ficar crocante nas pontas.",
-      "Prepare a salsa com tomate, cebola, coentros, lima e sal.",
-      "Aqueça as tortilhas.",
-      "Monte os tacos e sirva com abacate e lima.",
-      "Dica do chef: Doure a carne no fim para ficar crocante."
+      "Bata as costeletas até 1,5 cm e tempere.",
+      "Passe por farinha, ovo e panko.",
+      "Frite em óleo a 170 ºC 4 a 5 min de cada lado.",
+      "Misture ketchup, Worcestershire e soja para o molho.",
+      "Corte o repolho em tiras finíssimas.",
+      "Corte o tonkatsu em tiras e sirva com arroz, repolho e molho.",
+      "Dica do chef: O repolho cru fresco equilibra a fritura."
      ],
-     "imageQuery": "Tacos de Carnitas Mexicana",
-     "image": "/meals/lib-tacos-porco-f8bb3168.webp",
+     "imageQuery": "とんかつ (Tonkatsu) Japonesa",
+     "image": "/meals/lib-katsu-porco-32b62c63.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
@@ -22260,188 +21908,11 @@
     }
    ],
    "check": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "result": "sem-novo"
    },
    "readVersion": 3,
    "plan": [
-    {
-     "date": "2026-12-04",
-     "recipes": [
-      {
-       "id": "kebab-frango",
-       "slot": 1,
-       "meal": "Almoço",
-       "name": "Kebab de Frango com Arroz e Molho de Iogurte",
-       "original": "Tavuk Şiş",
-       "cuisine": "Turca",
-       "description": "Espetadas de frango marinadas em iogurte e especiarias, com arroz e salada.",
-       "servings": "4 pessoas",
-       "time": "45 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "lactose"
-       ],
-       "est": 4,
-       "imgDesc": "Chicken shish kebab skewers with rice, yogurt sauce and tomato cucumber salad",
-       "mainCost": 3.14,
-       "ingredients": [
-        {
-         "item": "Frango em cubos",
-         "qty": "700 g",
-         "price": 4.49,
-         "per": "kg",
-         "amount": 0.7,
-         "label": "4,49 € (kg )",
-         "note": "folheto: Asas de Frango Picantes",
-         "promoId": "asas-de-frango-picantes"
-        },
-        {
-         "item": "Arroz",
-         "qty": "300 g"
-        },
-        {
-         "item": "Iogurte natural",
-         "qty": "300 g"
-        },
-        {
-         "item": "Alho",
-         "qty": "3 dentes"
-        },
-        {
-         "item": "Paprika",
-         "qty": "1 c. sopa"
-        },
-        {
-         "item": "Cominhos",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Limão",
-         "qty": "1"
-        },
-        {
-         "item": "Azeite",
-         "qty": "3 c. sopa"
-        },
-        {
-         "item": "Tomate",
-         "qty": "2"
-        },
-        {
-         "item": "Pepino",
-         "qty": "1"
-        },
-        {
-         "item": "Hortelã",
-         "qty": "algumas folhas"
-        }
-       ],
-       "steps": [
-        "Marine o frango com 150 g de iogurte, paprika, cominhos, alho, limão, sal e azeite, 2 horas.",
-        "Enfie em espetos e grelhe 12 min, virando.",
-        "Misture o resto do iogurte com hortelã e alho.",
-        "Cozinhe o arroz.",
-        "Corte tomate e pepino para a salada.",
-        "Sirva o kebab com arroz, salada e molho.",
-        "Dica do chef: Marinar mais tempo torna o frango mais tenro."
-       ],
-       "imageQuery": "Tavuk Şiş Turca",
-       "image": "/meals/lib-kebab-frango-befe9df4.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      },
-      {
-       "id": "tacos-porco",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Tacos de Porco com Salsa Fresca",
-       "original": "Tacos de Carnitas",
-       "cuisine": "Mexicana",
-       "description": "Porco desfiado e crocante em tortilhas de milho, com cebola roxa, coentros e lima.",
-       "servings": "4 pessoas",
-       "time": "50 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "gluten"
-       ],
-       "est": 8,
-       "imgDesc": "Pulled pork carnitas tacos on corn tortillas with fresh salsa, red onion, cilantro, lime and avocado",
-       "mainCost": 3.19,
-       "ingredients": [
-        {
-         "item": "Porco em pedaços",
-         "qty": "800 g",
-         "price": 3.99,
-         "per": "kg",
-         "amount": 0.8,
-         "label": "3,99 € (kg)",
-         "note": "folheto: Perna de Porco sem Osso",
-         "promoId": "perna-de-porco-sem-osso"
-        },
-        {
-         "item": "Tortilhas",
-         "qty": "12"
-        },
-        {
-         "item": "Cebola roxa",
-         "qty": "1"
-        },
-        {
-         "item": "Coentros",
-         "qty": "1 molho"
-        },
-        {
-         "item": "Lima",
-         "qty": "2"
-        },
-        {
-         "item": "Cominhos",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Orégãos",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Laranja",
-         "qty": "1"
-        },
-        {
-         "item": "Tomate",
-         "qty": "3"
-        },
-        {
-         "item": "Abacate",
-         "qty": "1"
-        },
-        {
-         "item": "Azeite",
-         "qty": "2 c. sopa"
-        }
-       ],
-       "steps": [
-        "Tempere o porco com sal, cominhos, orégãos e sumo de laranja.",
-        "Cozinhe em lume brando, tapado, 40 min.",
-        "Desfie e doure numa frigideira com azeite até ficar crocante nas pontas.",
-        "Prepare a salsa com tomate, cebola, coentros, lima e sal.",
-        "Aqueça as tortilhas.",
-        "Monte os tacos e sirva com abacate e lima.",
-        "Dica do chef: Doure a carne no fim para ficar crocante."
-       ],
-       "imageQuery": "Tacos de Carnitas Mexicana",
-       "image": "/meals/lib-tacos-porco-f8bb3168.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      }
-     ]
-    },
     {
      "date": "2026-12-05",
      "recipes": [
@@ -22795,13 +22266,6 @@
    ],
    "hist": [
     {
-     "date": "2026-11-19",
-     "ids": [
-      "frango-churrasco",
-      "risotto-cogumelos"
-     ]
-    },
-    {
      "date": "2026-11-20",
      "ids": [
       "frango-agridoce",
@@ -22890,6 +22354,13 @@
      "ids": [
       "kebab-frango",
       "tacos-porco"
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "ids": [
+      "strogonoff",
+      "katsu-porco"
      ]
     }
    ],
@@ -23286,7 +22757,7 @@
     }
    ],
    "check": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "result": "sem-folheto"
    },
    "plan": [],
@@ -23718,108 +23189,139 @@
    }
   },
   {
-   "id": "pulpo-gallega",
-   "name": "Polvo à Galega",
-   "cuisine": "Espanhola",
-   "original": "Pulpo a la Gallega",
+   "id": "pad-thai",
+   "name": "Pad Thai de Camarão",
+   "cuisine": "Tailandesa",
+   "original": "ผัดไทย (Pad Thai)",
    "rows": [
     {
      "market": "Continente",
-     "product": "Polvo Fresco (750 gr a 2 kg)",
-     "price": 6.5,
-     "per": "kg",
-     "total": 7.8,
-     "promoId": "polvo-fresco-750-gr-a-2-kg"
+     "product": "Miolo de Camarão 80/100 Ultracongelado Continente",
+     "price": 3.49,
+     "per": "un",
+     "total": 3.49,
+     "promoId": "miolo-de-camarao-80-100-ultracongelado-continente"
     },
     {
      "market": "Pingo Doce",
-     "product": "Polvo limpo cg 0,8 a 1,5 kg",
-     "price": 10.99,
-     "per": "kg",
-     "total": 13.19,
-     "promoId": "polvo-limpo-cg-0-8-a-1-5-kg"
+     "product": "Camarao bt aquac 20/30 kg cong",
+     "price": 9.99,
+     "per": "un",
+     "total": 9.99,
+     "promoId": "camarao-bt-aquac-20-30-kg-cong"
     }
    ],
    "market": "Continente",
    "recipe": {
-    "id": "pulpo-gallega",
+    "id": "pad-thai",
     "slot": 2,
     "meal": "Jantar",
-    "name": "Polvo à Galega",
-    "original": "Pulpo a la Gallega",
-    "cuisine": "Espanhola",
-    "description": "Polvo cozido em rodelas sobre batata, com azeite, sal grosso e paprika.",
+    "name": "Pad Thai de Camarão",
+    "original": "ผัดไทย (Pad Thai)",
+    "cuisine": "Tailandesa",
+    "description": "Noodles de arroz salteados com camarão, ovo, rebentos de soja e amendoim.",
     "servings": "4 pessoas",
-    "time": "1h 15min",
+    "time": "35 min",
     "difficulty": "Média",
     "veg": false,
     "allergens": [
-     "marisco"
+     "marisco",
+     "ovos",
+     "frutos-secos",
+     "soja",
+     "peixe"
     ],
-    "est": 2.85,
-    "imgDesc": "Pulpo a la gallega, sliced octopus on potato slices with paprika and olive oil on a wooden plate",
-    "mainCost": 7.8,
+    "est": 4.9,
+    "imgDesc": "Shrimp pad thai with rice noodles, egg, bean sprouts, crushed peanuts and lime",
+    "mainCost": 3.49,
     "ingredients": [
      {
-      "item": "Polvo",
-      "qty": "1,2 kg",
-      "price": 6.5,
-      "per": "kg",
-      "amount": 1.2,
-      "label": "12,99 € a embalagem de 2 kg",
-      "note": "folheto: Polvo Fresco (750 gr a 2 kg)",
-      "promoId": "polvo-fresco-750-gr-a-2-kg"
+      "item": "Camarão",
+      "qty": "500 g",
+      "price": 3.49,
+      "per": "un",
+      "amount": 1,
+      "note": "folheto: Miolo de Camarão 80/100 Ultracongelado Continente",
+      "promoId": "miolo-de-camarao-80-100-ultracongelado-continente"
      },
      {
-      "item": "Batata",
-      "qty": "800 g"
+      "item": "Noodles de arroz",
+      "qty": "250 g"
      },
      {
-      "item": "Azeite",
-      "qty": "8 c. sopa"
+      "item": "Ovos",
+      "qty": "2"
      },
      {
-      "item": "Paprika doce e picante",
+      "item": "Rebentos de soja",
+      "qty": "150 g"
+     },
+     {
+      "item": "Cebolinho",
+      "qty": "4"
+     },
+     {
+      "item": "Alho",
+      "qty": "2 dentes"
+     },
+     {
+      "item": "Molho de peixe",
+      "qty": "2 c. sopa"
+     },
+     {
+      "item": "Molho de soja",
       "qty": "1 c. sopa"
      },
      {
-      "item": "Sal grosso",
-      "qty": "a gosto"
+      "item": "Açúcar",
+      "qty": "1 c. sopa"
      },
      {
-      "item": "Pão",
-      "qty": "4 fatias"
+      "item": "Tamarindo ou lima",
+      "qty": "2 c. sopa"
+     },
+     {
+      "item": "Amendoim torrado",
+      "qty": "50 g"
+     },
+     {
+      "item": "Óleo",
+      "qty": "3 c. sopa"
+     },
+     {
+      "item": "Lima",
+      "qty": "1"
      }
     ],
     "steps": [
-     "Cozinhe o polvo em panela de pressão 35 a 40 min; deixe repousar na água.",
-     "Cozinhe a batata em rodelas na água do polvo 15 min.",
-     "Corte o polvo em rodelas de 1 cm com tesoura.",
-     "Disponha a batata na base e coloque o polvo por cima.",
-     "Tempere com sal grosso, paprika e muito azeite.",
-     "Sirva morno com pão.",
-     "Dica do chef: Aproveite a água de cozedura do polvo para cozer a batata: ganha sabor."
+     "Demolhe os noodles em água morna 20 min e escorra.",
+     "Misture o molho: peixe, soja, açúcar e tamarindo.",
+     "Salteie o alho e os camarões em óleo bem quente 2 min; reserve.",
+     "Junte os noodles e o molho e salteie 3 min.",
+     "Faça um canto, mexa os ovos, misture tudo.",
+     "Junte rebentos, cebolinho e camarão; sirva com amendoim e lima.",
+     "Dica do chef: Frite em lume muito forte e em pequenas quantidades."
     ],
-    "imageQuery": "Pulpo a la Gallega Espanhola",
+    "imageQuery": "ผัดไทย (Pad Thai) Tailandesa",
     "compare": [
      {
       "market": "Continente",
-      "product": "Polvo Fresco (750 gr a 2 kg)",
-      "price": 6.5,
-      "per": "kg",
-      "total": 7.8,
-      "promoId": "polvo-fresco-750-gr-a-2-kg"
+      "product": "Miolo de Camarão 80/100 Ultracongelado Continente",
+      "price": 3.49,
+      "per": "un",
+      "total": 3.49,
+      "promoId": "miolo-de-camarao-80-100-ultracongelado-continente"
      },
      {
       "market": "Pingo Doce",
-      "product": "Polvo limpo cg 0,8 a 1,5 kg",
-      "price": 10.99,
-      "per": "kg",
-      "total": 13.19,
-      "promoId": "polvo-limpo-cg-0-8-a-1-5-kg"
+      "product": "Camarao bt aquac 20/30 kg cong",
+      "price": 9.99,
+      "per": "un",
+      "total": 9.99,
+      "promoId": "camarao-bt-aquac-20-30-kg-cong"
      }
     ],
-    "image": "/meals/lib-pulpo-gallega-c07cabc2.webp",
+    "image": "/meals/lib-pad-thai-072caa11.webp",
     "imageCredit": {
      "name": "Imagem gerada por IA",
      "url": ""
