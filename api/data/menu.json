@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T13:18:22.484Z",
+ "updatedAt": "2026-12-06T13:12:23.341Z",
  "markets": [
   {
    "name": "Continente",
@@ -18,166 +18,169 @@
    ],
    "recipes": [
     {
-     "id": "paella",
+     "id": "chili",
      "slot": 1,
      "meal": "Almoço",
-     "name": "Paella de Frango e Legumes",
-     "original": "Paella Valenciana",
-     "cuisine": "Espanhola",
-     "description": "Arroz seco e soltinho com açafrão, frango, feijão-verde e pimento.",
+     "name": "Chili con Carne com Arroz",
+     "original": "Chili con Carne",
+     "cuisine": "Mexicana",
+     "description": "Carne picada com feijão encarnado, tomate e especiarias, servida com arroz e coentros.",
      "servings": "4 pessoas",
      "time": "1h",
-     "difficulty": "Média",
+     "difficulty": "Fácil",
      "veg": false,
      "allergens": [],
-     "est": 6.15,
-     "imgDesc": "Chicken paella with saffron rice, green beans and red pepper in a wide paella pan",
-     "mainCost": 2.24,
+     "est": 4.2,
+     "imgDesc": "Chili con carne with kidney beans served with white rice and cilantro",
+     "mainCost": 7.49,
      "ingredients": [
       {
-       "item": "Frango aos pedaços",
-       "qty": "900 g",
-       "price": 2.49,
+       "item": "Carne picada",
+       "qty": "600 g",
+       "price": 12.49,
        "per": "kg",
-       "amount": 0.9,
-       "note": "folheto: Frango Inteiro com Miúdos Continente",
-       "promoId": "frango-inteiro-com-miudos-continente"
+       "amount": 0.6,
+       "note": "folheto: Preparado de Carne Picada de Bovino Continente",
+       "promoId": "preparado-de-carne-picada-de-bovino-continente"
       },
       {
-       "item": "Arroz bomba ou redondo",
-       "qty": "350 g"
+       "item": "Feijão encarnado",
+       "qty": "400 g"
       },
       {
-       "item": "Caldo de galinha",
-       "qty": "1 l"
+       "item": "Arroz",
+       "qty": "300 g"
       },
       {
-       "item": "Pimento vermelho",
+       "item": "Cebola",
        "qty": "1"
-      },
-      {
-       "item": "Feijão-verde",
-       "qty": "200 g"
-      },
-      {
-       "item": "Tomate",
-       "qty": "2"
       },
       {
        "item": "Alho",
        "qty": "3 dentes"
       },
       {
-       "item": "Açafrão ou cúrcuma",
-       "qty": "1 pitada"
+       "item": "Pimento",
+       "qty": "1"
       },
       {
-       "item": "Paprika doce",
+       "item": "Tomate pelado",
+       "qty": "400 g"
+      },
+      {
+       "item": "Cominhos",
        "qty": "1 c. chá"
       },
       {
-       "item": "Azeite",
-       "qty": "5 c. sopa"
+       "item": "Paprika fumada",
+       "qty": "1 c. chá"
       },
       {
-       "item": "Limão",
-       "qty": "1"
+       "item": "Piri-piri ou malagueta",
+       "qty": "a gosto"
+      },
+      {
+       "item": "Coentros",
+       "qty": "1 molho"
+      },
+      {
+       "item": "Azeite",
+       "qty": "3 c. sopa"
       }
      ],
      "steps": [
-      "Doure o frango temperado em azeite numa paellera ou frigideira larga, 10 min; reserve.",
-      "Refogue pimento, feijão-verde, alho e tomate ralado 8 min.",
-      "Junte paprika e arroz; mexa 1 min.",
-      "Adicione o caldo quente com açafrão e regresse o frango.",
-      "Cozinhe 18 min sem mexer, em lume médio.",
-      "Deixe repousar 5 min tapado com pano e sirva com limão.",
-      "Dica do chef: Não mexa depois de juntar o caldo: forma-se o socarrat (crosta) no fundo."
+      "Refogue cebola, alho e pimento em azeite 8 min.",
+      "Junte a carne e doure 8 min.",
+      "Adicione cominhos, paprika, piri-piri, sal e tomate.",
+      "Cozinhe tapado em lume brando 30 min.",
+      "Junte o feijão escorrido e cozinhe 10 min.",
+      "Cozinhe o arroz e sirva com coentros.",
+      "Dica do chef: Uma colher de cacau ou chocolate negro dá profundidade ao chili."
      ],
-     "imageQuery": "Paella Valenciana Espanhola",
-     "image": "/meals/lib-paella-51ff64b7.webp",
+     "imageQuery": "Chili con Carne Mexicana",
+     "image": "/meals/lib-chili-a21f5b93.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
      }
     },
     {
-     "id": "bacalhau-bras",
+     "id": "puttanesca",
      "slot": 2,
      "meal": "Jantar",
-     "name": "Bacalhau à Brás",
-     "original": "Bacalhau à Brás",
-     "cuisine": "Portuguesa",
-     "description": "O clássico lisboeta: bacalhau desfiado, batata palha dourada e ovos cremosos, servido com azeitonas e salsa.",
+     "name": "Esparguete alla Puttanesca",
+     "original": "Spaghetti alla Puttanesca",
+     "cuisine": "Italiana",
+     "description": "Massa picante com tomate, azeitonas, alcaparras e anchovas: despensa e sabor.",
      "servings": "4 pessoas",
-     "time": "40 min",
-     "difficulty": "Média",
+     "time": "25 min",
+     "difficulty": "Fácil",
      "veg": false,
      "allergens": [
-      "peixe",
-      "ovos"
+      "gluten",
+      "peixe"
      ],
-     "est": 4.55,
-     "imgDesc": "Bacalhau à Brás, Portuguese shredded salt cod with egg and thin straw fries, black olives and parsley, served on a white plate",
-     "mainCost": 10.79,
+     "est": 4.75,
+     "imgDesc": "Spaghetti alla puttanesca with tomato sauce, black olives, capers and parsley",
+     "mainCost": 0.87,
      "ingredients": [
       {
-       "item": "Bacalhau demolhado e desfiado",
-       "qty": "600 g",
-       "price": 17.99,
-       "per": "kg",
-       "amount": 0.6,
-       "note": "folheto: Postas de Bacalhau Seco Continente",
-       "promoId": "postas-de-bacalhau-seco-continente"
+       "item": "Esparguete",
+       "qty": "400 g",
+       "price": 0.87,
+       "per": "un",
+       "amount": 1,
+       "note": "folheto: Massa Esparguete Milaneza",
+       "promoId": "massa-esparguete-milaneza"
       },
       {
-       "item": "Batata palha",
-       "qty": "200 g"
+       "item": "Tomate pelado",
+       "qty": "400 g"
       },
       {
-       "item": "Ovos",
-       "qty": "6"
+       "item": "Azeitonas pretas",
+       "qty": "100 g"
       },
       {
-       "item": "Cebola",
-       "qty": "2 grandes"
+       "item": "Alcaparras",
+       "qty": "2 c. sopa"
+      },
+      {
+       "item": "Anchovas",
+       "qty": "6 filetes"
       },
       {
        "item": "Alho",
        "qty": "3 dentes"
       },
       {
+       "item": "Piri-piri",
+       "qty": "1"
+      },
+      {
        "item": "Azeite",
-       "qty": "5 c. sopa"
+       "qty": "4 c. sopa"
       },
       {
-       "item": "Salsa picada",
-       "qty": "2 c. sopa"
+       "item": "Salsa",
+       "qty": "1 molho"
       },
       {
-       "item": "Azeitonas pretas",
-       "qty": "12"
-      },
-      {
-       "item": "Pimenta",
-       "qty": "a gosto"
-      },
-      {
-       "item": "Salada de alface e tomate (acompanhamento)",
-       "qty": "1 prato"
+       "item": "Parmesão",
+       "qty": "40 g"
       }
      ],
      "steps": [
-      "Demolhe o bacalhau com antecedência (48 h, mudando a água) e desfie-o em lascas, retirando peles e espinhas.",
-      "Corte a cebola em tiras finas e o alho em lâminas.",
-      "Numa frigideira larga, aqueça o azeite em lume médio e refogue a cebola e o alho 8 a 10 min, até ficarem macios e translúcidos, sem escurecer.",
-      "Junte o bacalhau e mexa 5 min para aquecer e libertar sabor.",
-      "Bata os ovos com pimenta, junte à frigideira e mexa em lume brando 2 a 3 min, só até ficarem cremosos (devem ficar húmidos, não secos).",
-      "Retire do lume, envolva a batata palha e rectifique o sal só no fim (o bacalhau já salga).",
-      "Sirva polvilhado com salsa e azeitonas, com uma salada de alface e tomate ao lado.",
-      "Dica do chef: Junte a batata palha mesmo no fim para se manter estaladiça."
+      "Cozinhe o esparguete em água com sal até ficar al dente.",
+      "Aqueça azeite com alho e anchovas e desfaça-as 2 min.",
+      "Junte o piri-piri, o tomate e cozinhe 10 min.",
+      "Adicione azeitonas e alcaparras.",
+      "Envolva a massa no molho com um pouco da água de cozedura 1 min.",
+      "Sirva com salsa e parmesão.",
+      "Dica do chef: As anchovas dissolvem-se e dão profundidade sem sabor a peixe."
      ],
-     "imageQuery": "Bacalhau à Brás Portuguesa",
-     "image": "/meals/lib-bacalhau-bras-19e4792f.webp",
+     "imageQuery": "Spaghetti alla Puttanesca Italiana",
+     "image": "/meals/lib-puttanesca-bbc571c1.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
@@ -10619,182 +10622,11 @@
     }
    ],
    "check": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "result": "sem-novo"
    },
    "readVersion": 3,
    "plan": [
-    {
-     "date": "2026-12-05",
-     "recipes": [
-      {
-       "id": "paella",
-       "slot": 1,
-       "meal": "Almoço",
-       "name": "Paella de Frango e Legumes",
-       "original": "Paella Valenciana",
-       "cuisine": "Espanhola",
-       "description": "Arroz seco e soltinho com açafrão, frango, feijão-verde e pimento.",
-       "servings": "4 pessoas",
-       "time": "1h",
-       "difficulty": "Média",
-       "veg": false,
-       "allergens": [],
-       "est": 6.15,
-       "imgDesc": "Chicken paella with saffron rice, green beans and red pepper in a wide paella pan",
-       "mainCost": 2.24,
-       "ingredients": [
-        {
-         "item": "Frango aos pedaços",
-         "qty": "900 g",
-         "price": 2.49,
-         "per": "kg",
-         "amount": 0.9,
-         "note": "folheto: Frango Inteiro com Miúdos Continente",
-         "promoId": "frango-inteiro-com-miudos-continente"
-        },
-        {
-         "item": "Arroz bomba ou redondo",
-         "qty": "350 g"
-        },
-        {
-         "item": "Caldo de galinha",
-         "qty": "1 l"
-        },
-        {
-         "item": "Pimento vermelho",
-         "qty": "1"
-        },
-        {
-         "item": "Feijão-verde",
-         "qty": "200 g"
-        },
-        {
-         "item": "Tomate",
-         "qty": "2"
-        },
-        {
-         "item": "Alho",
-         "qty": "3 dentes"
-        },
-        {
-         "item": "Açafrão ou cúrcuma",
-         "qty": "1 pitada"
-        },
-        {
-         "item": "Paprika doce",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Azeite",
-         "qty": "5 c. sopa"
-        },
-        {
-         "item": "Limão",
-         "qty": "1"
-        }
-       ],
-       "steps": [
-        "Doure o frango temperado em azeite numa paellera ou frigideira larga, 10 min; reserve.",
-        "Refogue pimento, feijão-verde, alho e tomate ralado 8 min.",
-        "Junte paprika e arroz; mexa 1 min.",
-        "Adicione o caldo quente com açafrão e regresse o frango.",
-        "Cozinhe 18 min sem mexer, em lume médio.",
-        "Deixe repousar 5 min tapado com pano e sirva com limão.",
-        "Dica do chef: Não mexa depois de juntar o caldo: forma-se o socarrat (crosta) no fundo."
-       ],
-       "imageQuery": "Paella Valenciana Espanhola",
-       "image": "/meals/lib-paella-51ff64b7.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      },
-      {
-       "id": "bacalhau-bras",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Bacalhau à Brás",
-       "original": "Bacalhau à Brás",
-       "cuisine": "Portuguesa",
-       "description": "O clássico lisboeta: bacalhau desfiado, batata palha dourada e ovos cremosos, servido com azeitonas e salsa.",
-       "servings": "4 pessoas",
-       "time": "40 min",
-       "difficulty": "Média",
-       "veg": false,
-       "allergens": [
-        "peixe",
-        "ovos"
-       ],
-       "est": 4.55,
-       "imgDesc": "Bacalhau à Brás, Portuguese shredded salt cod with egg and thin straw fries, black olives and parsley, served on a white plate",
-       "mainCost": 10.79,
-       "ingredients": [
-        {
-         "item": "Bacalhau demolhado e desfiado",
-         "qty": "600 g",
-         "price": 17.99,
-         "per": "kg",
-         "amount": 0.6,
-         "note": "folheto: Postas de Bacalhau Seco Continente",
-         "promoId": "postas-de-bacalhau-seco-continente"
-        },
-        {
-         "item": "Batata palha",
-         "qty": "200 g"
-        },
-        {
-         "item": "Ovos",
-         "qty": "6"
-        },
-        {
-         "item": "Cebola",
-         "qty": "2 grandes"
-        },
-        {
-         "item": "Alho",
-         "qty": "3 dentes"
-        },
-        {
-         "item": "Azeite",
-         "qty": "5 c. sopa"
-        },
-        {
-         "item": "Salsa picada",
-         "qty": "2 c. sopa"
-        },
-        {
-         "item": "Azeitonas pretas",
-         "qty": "12"
-        },
-        {
-         "item": "Pimenta",
-         "qty": "a gosto"
-        },
-        {
-         "item": "Salada de alface e tomate (acompanhamento)",
-         "qty": "1 prato"
-        }
-       ],
-       "steps": [
-        "Demolhe o bacalhau com antecedência (48 h, mudando a água) e desfie-o em lascas, retirando peles e espinhas.",
-        "Corte a cebola em tiras finas e o alho em lâminas.",
-        "Numa frigideira larga, aqueça o azeite em lume médio e refogue a cebola e o alho 8 a 10 min, até ficarem macios e translúcidos, sem escurecer.",
-        "Junte o bacalhau e mexa 5 min para aquecer e libertar sabor.",
-        "Bata os ovos com pimenta, junte à frigideira e mexa em lume brando 2 a 3 min, só até ficarem cremosos (devem ficar húmidos, não secos).",
-        "Retire do lume, envolva a batata palha e rectifique o sal só no fim (o bacalhau já salga).",
-        "Sirva polvilhado com salsa e azeitonas, com uma salada de alface e tomate ao lado.",
-        "Dica do chef: Junte a batata palha mesmo no fim para se manter estaladiça."
-       ],
-       "imageQuery": "Bacalhau à Brás Portuguesa",
-       "image": "/meals/lib-bacalhau-bras-19e4792f.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      }
-     ]
-    },
     {
      "date": "2026-12-06",
      "recipes": [
@@ -11066,83 +10898,79 @@
        }
       },
       {
-       "id": "katsu-porco",
+       "id": "estufado-novilho",
        "slot": 2,
        "meal": "Jantar",
-       "name": "Tonkatsu com Arroz e Repolho",
-       "original": "とんかつ (Tonkatsu)",
-       "cuisine": "Japonesa",
-       "description": "Costeleta de porco panada com panko, servida com repolho e molho tonkatsu.",
+       "name": "Estufado de Novilho com Cenoura e Batata",
+       "original": "Estufado de Novilho",
+       "cuisine": "Portuguesa",
+       "description": "Carne de vaca cozida lentamente em vinho tinto e tomate, até se desfazer na boca.",
        "servings": "4 pessoas",
-       "time": "35 min",
-       "difficulty": "Média",
+       "time": "2h",
+       "difficulty": "Fácil",
        "veg": false,
-       "allergens": [
-        "gluten",
-        "ovos",
-        "soja"
-       ],
-       "est": 3.55,
-       "imgDesc": "Tonkatsu breaded pork cutlet sliced with shredded cabbage, rice and tonkatsu sauce",
-       "mainCost": 2.39,
+       "allergens": [],
+       "est": 3.35,
+       "imgDesc": "Beef stew with carrots and potatoes in tomato and red wine sauce in a pot",
+       "mainCost": 13.99,
        "ingredients": [
         {
-         "item": "Lombo ou costeletas de porco",
-         "qty": "600 g",
-         "price": 3.99,
+         "item": "Carne de vaca para estufar",
+         "qty": "1 kg",
+         "price": 13.99,
          "per": "kg",
-         "amount": 0.6,
-         "note": "folheto: Pá de Porco com Osso Continente",
-         "promoId": "pa-de-porco-com-osso-continente"
+         "amount": 1,
+         "note": "folheto: Chambão de Novilho Balcão Angus",
+         "promoId": "chambao-de-novilho-balcao-angus"
         },
         {
-         "item": "Arroz de sushi",
-         "qty": "300 g"
+         "item": "Cenoura",
+         "qty": "3"
         },
         {
-         "item": "Panko ou pão ralado",
-         "qty": "120 g"
+         "item": "Batata",
+         "qty": "600 g"
         },
         {
-         "item": "Ovos",
+         "item": "Cebola",
          "qty": "2"
         },
         {
-         "item": "Farinha",
+         "item": "Alho",
+         "qty": "3 dentes"
+        },
+        {
+         "item": "Tomate pelado",
+         "qty": "400 g"
+        },
+        {
+         "item": "Vinho tinto",
+         "qty": "1 copo"
+        },
+        {
+         "item": "Louro",
+         "qty": "2 folhas"
+        },
+        {
+         "item": "Azeite",
          "qty": "4 c. sopa"
         },
         {
-         "item": "Repolho",
-         "qty": "1/4"
-        },
-        {
-         "item": "Ketchup",
-         "qty": "2 c. sopa"
-        },
-        {
-         "item": "Molho Worcestershire",
-         "qty": "2 c. sopa"
-        },
-        {
-         "item": "Molho de soja",
-         "qty": "1 c. sopa"
-        },
-        {
-         "item": "Óleo para fritar",
-         "qty": "400 ml"
+         "item": "Sal e pimenta",
+         "qty": "a gosto"
         }
        ],
        "steps": [
-        "Bata as costeletas até 1,5 cm e tempere.",
-        "Passe por farinha, ovo e panko.",
-        "Frite em óleo a 170 ºC 4 a 5 min de cada lado.",
-        "Misture ketchup, Worcestershire e soja para o molho.",
-        "Corte o repolho em tiras finíssimas.",
-        "Corte o tonkatsu em tiras e sirva com arroz, repolho e molho.",
-        "Dica do chef: O repolho cru fresco equilibra a fritura."
+        "Corte a carne em cubos de 3 cm e tempere com sal e pimenta.",
+        "Doure em azeite, em lotes, e reserve.",
+        "Refogue cebola e alho 8 min; junte o tomate e o vinho tinto e deixe reduzir 5 min.",
+        "Regresse a carne com o louro e água até quase cobrir. Tape e cozinhe em lume brando 1 hora.",
+        "Junte cenoura e batata em pedaços e cozinhe mais 40 min, até a carne estar tenra.",
+        "Rectifique o sal e sirva bem quente.",
+        "Dica do chef: Doure a carne em pequenos lotes para não cozer em vez de dourar."
        ],
-       "imageQuery": "とんかつ (Tonkatsu) Japonesa",
-       "image": "/meals/lib-katsu-porco-32b62c63.webp",
+       "imageQuery": "Estufado de Novilho Portuguesa",
+       "image": "/meals/lib-estufado-novilho-23eafe9f.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -11152,13 +10980,6 @@
     }
    ],
    "hist": [
-    {
-     "date": "2026-11-20",
-     "ids": [
-      "moussaka",
-      "dal"
-     ]
-    },
     {
      "date": "2026-11-21",
      "ids": [
@@ -11248,6 +11069,13 @@
      "ids": [
       "paella",
       "bacalhau-bras"
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "ids": [
+      "chili",
+      "puttanesca"
      ]
     }
    ],
@@ -11940,159 +11768,187 @@
    ],
    "recipes": [
     {
-     "id": "paella",
+     "id": "caldeirada",
      "slot": 1,
      "meal": "Almoço",
-     "name": "Paella de Frango e Legumes",
-     "original": "Paella Valenciana",
-     "cuisine": "Espanhola",
-     "description": "Arroz seco e soltinho com açafrão, frango, feijão-verde e pimento.",
+     "name": "Caldeirada de Peixe",
+     "original": "Caldeirada",
+     "cuisine": "Portuguesa",
+     "description": "Peixe em camadas com batata, tomate e pimento, cozinhado lentamente num caldo aromático.",
      "servings": "4 pessoas",
-     "time": "1h",
+     "time": "55 min",
      "difficulty": "Média",
      "veg": false,
-     "allergens": [],
-     "est": 6.15,
-     "imgDesc": "Chicken paella with saffron rice, green beans and red pepper in a wide paella pan",
-     "mainCost": 3.99,
+     "allergens": [
+      "peixe",
+      "marisco"
+     ],
+     "est": 5.8,
+     "imgDesc": "Portuguese fish stew caldeirada with fish steaks, potatoes, tomato and peppers in a pot, toasted bread",
+     "mainCost": 13.56,
      "ingredients": [
       {
-       "item": "Frango aos pedaços",
-       "qty": "900 g",
-       "price": 3.99,
-       "per": "un",
+       "item": "Peixe fresco em postas",
+       "qty": "1 kg",
+       "price": 13.56,
+       "per": "kg",
        "amount": 1,
-       "note": "folheto: Frango desfiado 350 grs pingo doce c01",
-       "promoId": "frango-desfiado-350-grs-pingo-doce-c01"
+       "label": "3,39 € a embalagem de 250 g",
+       "note": "folheto: Cubos de tamboril mar ibérica 250g",
+       "promoId": "cubos-de-tamboril-mar-iberica-250g"
       },
       {
-       "item": "Arroz bomba ou redondo",
-       "qty": "350 g"
+       "item": "Batata",
+       "qty": "800 g"
       },
       {
-       "item": "Caldo de galinha",
-       "qty": "1 l"
-      },
-      {
-       "item": "Pimento vermelho",
-       "qty": "1"
-      },
-      {
-       "item": "Feijão-verde",
-       "qty": "200 g"
-      },
-      {
-       "item": "Tomate",
+       "item": "Cebola",
        "qty": "2"
+      },
+      {
+       "item": "Tomate maduro",
+       "qty": "4"
+      },
+      {
+       "item": "Pimento verde",
+       "qty": "1"
       },
       {
        "item": "Alho",
        "qty": "3 dentes"
       },
       {
-       "item": "Açafrão ou cúrcuma",
-       "qty": "1 pitada"
+       "item": "Louro",
+       "qty": "2 folhas"
       },
       {
-       "item": "Paprika doce",
-       "qty": "1 c. chá"
+       "item": "Vinho branco",
+       "qty": "1 copo"
       },
       {
        "item": "Azeite",
        "qty": "5 c. sopa"
       },
       {
-       "item": "Limão",
-       "qty": "1"
+       "item": "Coentros",
+       "qty": "1 molho"
+      },
+      {
+       "item": "Pão torrado",
+       "qty": "4 fatias"
       }
      ],
      "steps": [
-      "Doure o frango temperado em azeite numa paellera ou frigideira larga, 10 min; reserve.",
-      "Refogue pimento, feijão-verde, alho e tomate ralado 8 min.",
-      "Junte paprika e arroz; mexa 1 min.",
-      "Adicione o caldo quente com açafrão e regresse o frango.",
-      "Cozinhe 18 min sem mexer, em lume médio.",
-      "Deixe repousar 5 min tapado com pano e sirva com limão.",
-      "Dica do chef: Não mexa depois de juntar o caldo: forma-se o socarrat (crosta) no fundo."
+      "Numa panela larga, forre o fundo com cebola, tomate e pimento em rodelas e alho laminado.",
+      "Cubra com a batata em rodelas finas e depois o peixe em postas.",
+      "Junte louro, azeite, vinho branco, sal e um copo de água.",
+      "Tape e cozinhe em lume brando 30 a 35 min, sem mexer (só abane a panela).",
+      "Sirva sobre pão torrado e polvilhe com coentros.",
+      "Dica do chef: Nunca mexa com colher: abane a panela para não desfazer o peixe."
      ],
-     "imageQuery": "Paella Valenciana Espanhola",
-     "image": "/meals/lib-paella-51ff64b7.webp",
+     "imageQuery": "Caldeirada Portuguesa",
+     "image": "/meals/lib-caldeirada-50124beb.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
      }
     },
     {
-     "id": "carbonara",
+     "id": "hamburguer",
      "slot": 2,
      "meal": "Jantar",
-     "name": "Esparguete à Carbonara",
-     "original": "Spaghetti alla Carbonara",
-     "cuisine": "Italiana",
-     "description": "Massa cremosa feita só com ovo, queijo e carne curada, sem natas.",
+     "name": "Hambúrguer Caseiro com Batata Frita",
+     "original": "Classic Cheeseburger",
+     "cuisine": "Americana",
+     "description": "Hambúrguer sumarento com queijo derretido, no pão tostado, com batata frita.",
      "servings": "4 pessoas",
-     "time": "25 min",
-     "difficulty": "Média",
+     "time": "35 min",
+     "difficulty": "Fácil",
      "veg": false,
      "allergens": [
       "gluten",
-      "ovos",
-      "lactose"
+      "lactose",
+      "ovos"
      ],
-     "est": 4.45,
-     "imgDesc": "Spaghetti alla carbonara with crispy bacon, egg yolk sauce, pecorino and black pepper in a white bowl",
-     "mainCost": 2.79,
+     "est": 5.25,
+     "imgDesc": "Homemade cheeseburger in a toasted bun with lettuce, tomato and pickles, with french fries",
+     "mainCost": 6.99,
      "ingredients": [
       {
-       "item": "Bacon ou pancetta em cubos",
-       "qty": "200 g",
-       "price": 13.95,
-       "per": "kg",
-       "amount": 0.2,
-       "label": "2,79 € a embalagem de 200 g",
-       "note": "folheto: Bacon naco porminho 200g",
-       "promoId": "bacon-naco-porminho-200g"
+       "item": "Carne picada",
+       "qty": "700 g",
+       "price": 6.99,
+       "per": "un",
+       "amount": 1,
+       "note": "folheto: Hambúrguer de vaca s/glúten cap iglo 4un",
+       "promoId": "hamburguer-de-vaca-s-gluten-cap-iglo-4un"
       },
       {
-       "item": "Esparguete",
-       "qty": "400 g"
-      },
-      {
-       "item": "Gemas",
+       "item": "Pão de hambúrguer",
        "qty": "4"
       },
       {
-       "item": "Ovo inteiro",
+       "item": "Queijo cheddar",
+       "qty": "4 fatias"
+      },
+      {
+       "item": "Alface",
+       "qty": "4 folhas"
+      },
+      {
+       "item": "Tomate",
        "qty": "1"
       },
       {
-       "item": "Queijo pecorino ou parmesão ralado",
-       "qty": "80 g"
+       "item": "Cebola",
+       "qty": "1"
       },
       {
-       "item": "Pimenta preta moída",
-       "qty": "1 c. chá"
+       "item": "Pickles",
+       "qty": "8 rodelas"
       },
       {
-       "item": "Sal para a água",
-       "qty": "1 c. sopa"
+       "item": "Ketchup e mostarda",
+       "qty": "a gosto"
       },
       {
-       "item": "Salada de rúcula (acompanhamento)",
-       "qty": "1 prato"
+       "item": "Batata",
+       "qty": "800 g"
+      },
+      {
+       "item": "Óleo para fritar",
+       "qty": "400 ml"
       }
      ],
      "steps": [
-      "Coloque a água a ferver com sal e cozinhe o esparguete até ficar al dente (cerca de 9 min), guardando 1 chávena da água.",
-      "Frite o bacon em lume médio, sem gordura, 6 a 8 min até ficar dourado.",
-      "Misture num recipiente as gemas, o ovo, o queijo e muita pimenta.",
-      "Escorra a massa e junte ao bacon, com o lume desligado.",
-      "Junte a mistura de ovo e mexa depressa, adicionando água da massa até ficar um molho cremoso.",
-      "Sirva de imediato, com queijo por cima e salada de rúcula.",
-      "Dica do chef: Fora do lume, o ovo cria creme em vez de ovo mexido."
+      "Tempere a carne com sal e pimenta e forme 4 hambúrgueres.",
+      "Grelhe em frigideira muito quente 3 a 4 min por lado.",
+      "Coloque queijo no último minuto e tape.",
+      "Toste os pães.",
+      "Frite a batata em palitos.",
+      "Monte com alface, tomate, cebola, pickles e molhos.",
+      "Dica do chef: Não pressione o hambúrguer na frigideira."
      ],
-     "imageQuery": "Spaghetti alla Carbonara Italiana",
-     "image": "/meals/lib-carbonara-bb3b5929.webp",
+     "imageQuery": "Classic Cheeseburger Americana",
+     "compare": [
+      {
+       "market": "Continente",
+       "product": "Hambúrguer de Vaca Continente",
+       "price": 2.79,
+       "per": "un",
+       "total": 2.79,
+       "promoId": "hamburguer-de-vaca-continente"
+      },
+      {
+       "market": "Pingo Doce",
+       "product": "Hambúrguer de vaca s/glúten cap iglo 4un",
+       "price": 6.99,
+       "per": "un",
+       "total": 6.99,
+       "promoId": "hamburguer-de-vaca-s-gluten-cap-iglo-4un"
+      }
+     ],
+     "image": "/meals/lib-hamburguer-b26ea0f0.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
@@ -19042,174 +18898,10 @@
     }
    ],
    "check": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "result": "sem-novo"
    },
    "plan": [
-    {
-     "date": "2026-12-05",
-     "recipes": [
-      {
-       "id": "paella",
-       "slot": 1,
-       "meal": "Almoço",
-       "name": "Paella de Frango e Legumes",
-       "original": "Paella Valenciana",
-       "cuisine": "Espanhola",
-       "description": "Arroz seco e soltinho com açafrão, frango, feijão-verde e pimento.",
-       "servings": "4 pessoas",
-       "time": "1h",
-       "difficulty": "Média",
-       "veg": false,
-       "allergens": [],
-       "est": 6.15,
-       "imgDesc": "Chicken paella with saffron rice, green beans and red pepper in a wide paella pan",
-       "mainCost": 3.99,
-       "ingredients": [
-        {
-         "item": "Frango aos pedaços",
-         "qty": "900 g",
-         "price": 3.99,
-         "per": "un",
-         "amount": 1,
-         "note": "folheto: Frango desfiado 350 grs pingo doce c01",
-         "promoId": "frango-desfiado-350-grs-pingo-doce-c01"
-        },
-        {
-         "item": "Arroz bomba ou redondo",
-         "qty": "350 g"
-        },
-        {
-         "item": "Caldo de galinha",
-         "qty": "1 l"
-        },
-        {
-         "item": "Pimento vermelho",
-         "qty": "1"
-        },
-        {
-         "item": "Feijão-verde",
-         "qty": "200 g"
-        },
-        {
-         "item": "Tomate",
-         "qty": "2"
-        },
-        {
-         "item": "Alho",
-         "qty": "3 dentes"
-        },
-        {
-         "item": "Açafrão ou cúrcuma",
-         "qty": "1 pitada"
-        },
-        {
-         "item": "Paprika doce",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Azeite",
-         "qty": "5 c. sopa"
-        },
-        {
-         "item": "Limão",
-         "qty": "1"
-        }
-       ],
-       "steps": [
-        "Doure o frango temperado em azeite numa paellera ou frigideira larga, 10 min; reserve.",
-        "Refogue pimento, feijão-verde, alho e tomate ralado 8 min.",
-        "Junte paprika e arroz; mexa 1 min.",
-        "Adicione o caldo quente com açafrão e regresse o frango.",
-        "Cozinhe 18 min sem mexer, em lume médio.",
-        "Deixe repousar 5 min tapado com pano e sirva com limão.",
-        "Dica do chef: Não mexa depois de juntar o caldo: forma-se o socarrat (crosta) no fundo."
-       ],
-       "imageQuery": "Paella Valenciana Espanhola",
-       "image": "/meals/lib-paella-51ff64b7.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      },
-      {
-       "id": "carbonara",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Esparguete à Carbonara",
-       "original": "Spaghetti alla Carbonara",
-       "cuisine": "Italiana",
-       "description": "Massa cremosa feita só com ovo, queijo e carne curada, sem natas.",
-       "servings": "4 pessoas",
-       "time": "25 min",
-       "difficulty": "Média",
-       "veg": false,
-       "allergens": [
-        "gluten",
-        "ovos",
-        "lactose"
-       ],
-       "est": 4.45,
-       "imgDesc": "Spaghetti alla carbonara with crispy bacon, egg yolk sauce, pecorino and black pepper in a white bowl",
-       "mainCost": 2.79,
-       "ingredients": [
-        {
-         "item": "Bacon ou pancetta em cubos",
-         "qty": "200 g",
-         "price": 13.95,
-         "per": "kg",
-         "amount": 0.2,
-         "label": "2,79 € a embalagem de 200 g",
-         "note": "folheto: Bacon naco porminho 200g",
-         "promoId": "bacon-naco-porminho-200g"
-        },
-        {
-         "item": "Esparguete",
-         "qty": "400 g"
-        },
-        {
-         "item": "Gemas",
-         "qty": "4"
-        },
-        {
-         "item": "Ovo inteiro",
-         "qty": "1"
-        },
-        {
-         "item": "Queijo pecorino ou parmesão ralado",
-         "qty": "80 g"
-        },
-        {
-         "item": "Pimenta preta moída",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Sal para a água",
-         "qty": "1 c. sopa"
-        },
-        {
-         "item": "Salada de rúcula (acompanhamento)",
-         "qty": "1 prato"
-        }
-       ],
-       "steps": [
-        "Coloque a água a ferver com sal e cozinhe o esparguete até ficar al dente (cerca de 9 min), guardando 1 chávena da água.",
-        "Frite o bacon em lume médio, sem gordura, 6 a 8 min até ficar dourado.",
-        "Misture num recipiente as gemas, o ovo, o queijo e muita pimenta.",
-        "Escorra a massa e junte ao bacon, com o lume desligado.",
-        "Junte a mistura de ovo e mexa depressa, adicionando água da massa até ficar um molho cremoso.",
-        "Sirva de imediato, com queijo por cima e salada de rúcula.",
-        "Dica do chef: Fora do lume, o ovo cria creme em vez de ovo mexido."
-       ],
-       "imageQuery": "Spaghetti alla Carbonara Italiana",
-       "image": "/meals/lib-carbonara-bb3b5929.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      }
-     ]
-    },
     {
      "date": "2026-12-06",
      "recipes": [
@@ -19578,13 +19270,6 @@
    ],
    "hist": [
     {
-     "date": "2026-11-19",
-     "ids": [
-      "tacos-porco",
-      "calamares"
-     ]
-    },
-    {
      "date": "2026-11-20",
      "ids": [
       "katsu-porco",
@@ -19673,6 +19358,13 @@
      "ids": [
       "paella",
       "carbonara"
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "ids": [
+      "caldeirada",
+      "hamburguer"
      ]
     }
    ],
@@ -20604,9 +20296,8 @@
     }
    ],
    "check": {
-    "date": "2026-12-05",
-    "result": "sem-folheto",
-    "note": "candidatos: antevisao-folheto-lidl-cozinha-e-cuidado-do-lar-promocoes-fim-de-semana-11-a-13-dezembro-319128 | só 0 produtos legíveis (mínimo 2)"
+    "date": "2026-12-06",
+    "result": "sem-folheto"
    },
    "plan": [],
    "hist": [
@@ -20727,69 +20418,77 @@
    ],
    "recipes": [
     {
-     "id": "strogonoff",
+     "id": "tikka-masala",
      "slot": 1,
      "meal": "Almoço",
-     "name": "Strogonoff de Frango com Arroz e Batata Palha",
-     "original": "Estrogonofe de Frango",
-     "cuisine": "Brasileira",
-     "description": "Frango em molho cremoso de tomate e natas, com arroz branco e batata palha.",
+     "name": "Frango Tikka Masala com Arroz Basmati",
+     "original": "Chicken Tikka Masala",
+     "cuisine": "Indiana",
+     "description": "Frango marinado em iogurte e especiarias num molho cremoso de tomate.",
      "servings": "4 pessoas",
-     "time": "35 min",
-     "difficulty": "Fácil",
+     "time": "55 min",
+     "difficulty": "Média",
      "veg": false,
      "allergens": [
       "lactose"
      ],
-     "est": 3.6,
-     "imgDesc": "Chicken stroganoff in creamy sauce with white rice and straw potato sticks",
-     "mainCost": 3.14,
+     "est": 5.15,
+     "imgDesc": "Chicken tikka masala in creamy orange tomato sauce with basmati rice and cilantro",
+     "mainCost": 3.59,
      "ingredients": [
       {
-       "item": "Peito de frango em cubos",
-       "qty": "700 g",
+       "item": "Frango em pedaços",
+       "qty": "800 g",
        "price": 4.49,
        "per": "kg",
-       "amount": 0.7,
+       "amount": 0.8,
        "label": "4,49 € (kg )",
        "note": "folheto: Asas de Frango Picantes",
        "promoId": "asas-de-frango-picantes"
       },
       {
-       "item": "Arroz branco",
+       "item": "Arroz basmati",
        "qty": "300 g"
       },
       {
-       "item": "Batata palha",
+       "item": "Iogurte natural",
        "qty": "150 g"
       },
       {
-       "item": "Natas",
-       "qty": "200 ml"
+       "item": "Tomate pelado",
+       "qty": "400 g"
       },
       {
-       "item": "Cogumelos",
-       "qty": "200 g"
+       "item": "Natas",
+       "qty": "150 ml"
       },
       {
        "item": "Cebola",
-       "qty": "1"
+       "qty": "2"
       },
       {
        "item": "Alho",
-       "qty": "2 dentes"
+       "qty": "3 dentes"
       },
       {
-       "item": "Ketchup",
-       "qty": "2 c. sopa"
+       "item": "Gengibre",
+       "qty": "1 c. sopa"
       },
       {
-       "item": "Mostarda",
+       "item": "Garam masala",
+       "qty": "2 c. chá"
+      },
+      {
+       "item": "Paprika",
        "qty": "1 c. chá"
       },
       {
-       "item": "Conhaque (opcional)",
-       "qty": "1 c. sopa"
+       "item": "Cúrcuma",
+       "qty": "1/2 c. chá"
+      },
+      {
+       "item": "Coentros",
+       "qty": "1 molho"
       },
       {
        "item": "Azeite",
@@ -20797,100 +20496,92 @@
       }
      ],
      "steps": [
-      "Tempere o frango com sal, pimenta e alho.",
-      "Doure em azeite; reserve.",
-      "Refogue a cebola, junte os cogumelos laminados e salteie 5 min.",
-      "Regresse o frango, adicione ketchup, mostarda e conhaque; cozinhe 5 min.",
-      "Junte as natas em lume brando e aqueça sem ferver, 3 min.",
-      "Sirva com arroz e batata palha.",
-      "Dica do chef: Junte as natas fora do lume forte para não talhar."
+      "Marine o frango com iogurte, metade das especiarias, sal e sumo de limão, 1 hora.",
+      "Doure o frango em azeite; reserve.",
+      "Refogue a cebola, o alho e o gengibre 8 min; junte as especiarias restantes.",
+      "Adicione o tomate e cozinhe 15 min; triture o molho.",
+      "Regresse o frango, junte as natas e cozinhe 10 min.",
+      "Cozinhe o arroz basmati e sirva com coentros.",
+      "Dica do chef: Quanto mais tempo marinar, mais macio e saboroso fica."
      ],
-     "imageQuery": "Estrogonofe de Frango Brasileira",
-     "image": "/meals/lib-strogonoff-1d5e3d48.webp",
+     "imageQuery": "Chicken Tikka Masala Indiana",
+     "image": "/meals/lib-tikka-masala-7eaf8ee2.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
      }
     },
     {
-     "id": "katsu-porco",
+     "id": "arroz-pato",
      "slot": 2,
      "meal": "Jantar",
-     "name": "Tonkatsu com Arroz e Repolho",
-     "original": "とんかつ (Tonkatsu)",
-     "cuisine": "Japonesa",
-     "description": "Costeleta de porco panada com panko, servida com repolho e molho tonkatsu.",
+     "name": "Arroz de Pato",
+     "original": "Arroz de Pato",
+     "cuisine": "Portuguesa",
+     "description": "Arroz cozido no caldo do pato, com carne desfiada e chouriço, gratinado no forno.",
      "servings": "4 pessoas",
-     "time": "35 min",
+     "time": "1h 15min",
      "difficulty": "Média",
      "veg": false,
-     "allergens": [
-      "gluten",
-      "ovos",
-      "soja"
-     ],
-     "est": 3.55,
-     "imgDesc": "Tonkatsu breaded pork cutlet sliced with shredded cabbage, rice and tonkatsu sauce",
-     "mainCost": 2.39,
+     "allergens": [],
+     "est": 3.9,
+     "imgDesc": "Portuguese duck rice arroz de pato, baked with shredded duck, sliced chouriço and orange slices in a clay dish",
+     "mainCost": 23.99,
      "ingredients": [
       {
-       "item": "Lombo ou costeletas de porco",
-       "qty": "600 g",
-       "price": 3.99,
+       "item": "Pato",
+       "qty": "1,5 kg",
+       "price": 15.99,
        "per": "kg",
-       "amount": 0.6,
-       "label": "3,99 € (kg)",
-       "note": "folheto: Perna de Porco sem Osso",
-       "promoId": "perna-de-porco-sem-osso"
+       "amount": 1.5,
+       "label": "15,99 € (kg)",
+       "note": "folheto: Peito de Pato",
+       "promoId": "peito-de-pato"
       },
       {
-       "item": "Arroz de sushi",
+       "item": "Arroz agulha",
        "qty": "300 g"
       },
       {
-       "item": "Panko ou pão ralado",
-       "qty": "120 g"
+       "item": "Chouriço de carne",
+       "qty": "150 g"
       },
       {
-       "item": "Ovos",
+       "item": "Cebola",
        "qty": "2"
       },
       {
-       "item": "Farinha",
+       "item": "Alho",
+       "qty": "3 dentes"
+      },
+      {
+       "item": "Louro",
+       "qty": "2 folhas"
+      },
+      {
+       "item": "Vinho branco",
+       "qty": "1 copo"
+      },
+      {
+       "item": "Azeite",
        "qty": "4 c. sopa"
       },
       {
-       "item": "Repolho",
-       "qty": "1/4"
-      },
-      {
-       "item": "Ketchup",
-       "qty": "2 c. sopa"
-      },
-      {
-       "item": "Molho Worcestershire",
-       "qty": "2 c. sopa"
-      },
-      {
-       "item": "Molho de soja",
-       "qty": "1 c. sopa"
-      },
-      {
-       "item": "Óleo para fritar",
-       "qty": "400 ml"
+       "item": "Laranja (casca e gomos)",
+       "qty": "1"
       }
      ],
      "steps": [
-      "Bata as costeletas até 1,5 cm e tempere.",
-      "Passe por farinha, ovo e panko.",
-      "Frite em óleo a 170 ºC 4 a 5 min de cada lado.",
-      "Misture ketchup, Worcestershire e soja para o molho.",
-      "Corte o repolho em tiras finíssimas.",
-      "Corte o tonkatsu em tiras e sirva com arroz, repolho e molho.",
-      "Dica do chef: O repolho cru fresco equilibra a fritura."
+      "Cozinhe o pato em água com cebola, louro e sal 45 min; escorra, retire a carne e desfie, guardando o caldo.",
+      "Refogue cebola, alho e metade do chouriço em azeite 10 min; junte o vinho branco.",
+      "Adicione o arroz e 3 medidas do caldo quente.",
+      "Cozinhe 12 min e junte a carne desfiada.",
+      "Transfira para uma travessa, cubra com o restante chouriço em rodelas e leve ao forno a 220 ºC 10 min.",
+      "Sirva com gomos de laranja.",
+      "Dica do chef: Guarde o caldo do pato: é o segredo do sabor do arroz."
      ],
-     "imageQuery": "とんかつ (Tonkatsu) Japonesa",
-     "image": "/meals/lib-katsu-porco-32b62c63.webp",
+     "imageQuery": "Arroz de Pato Portuguesa",
+     "image": "/meals/lib-arroz-pato-1c64bf09.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
@@ -21908,186 +21599,11 @@
     }
    ],
    "check": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "result": "sem-novo"
    },
    "readVersion": 3,
    "plan": [
-    {
-     "date": "2026-12-05",
-     "recipes": [
-      {
-       "id": "strogonoff",
-       "slot": 1,
-       "meal": "Almoço",
-       "name": "Strogonoff de Frango com Arroz e Batata Palha",
-       "original": "Estrogonofe de Frango",
-       "cuisine": "Brasileira",
-       "description": "Frango em molho cremoso de tomate e natas, com arroz branco e batata palha.",
-       "servings": "4 pessoas",
-       "time": "35 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "lactose"
-       ],
-       "est": 3.6,
-       "imgDesc": "Chicken stroganoff in creamy sauce with white rice and straw potato sticks",
-       "mainCost": 3.14,
-       "ingredients": [
-        {
-         "item": "Peito de frango em cubos",
-         "qty": "700 g",
-         "price": 4.49,
-         "per": "kg",
-         "amount": 0.7,
-         "label": "4,49 € (kg )",
-         "note": "folheto: Asas de Frango Picantes",
-         "promoId": "asas-de-frango-picantes"
-        },
-        {
-         "item": "Arroz branco",
-         "qty": "300 g"
-        },
-        {
-         "item": "Batata palha",
-         "qty": "150 g"
-        },
-        {
-         "item": "Natas",
-         "qty": "200 ml"
-        },
-        {
-         "item": "Cogumelos",
-         "qty": "200 g"
-        },
-        {
-         "item": "Cebola",
-         "qty": "1"
-        },
-        {
-         "item": "Alho",
-         "qty": "2 dentes"
-        },
-        {
-         "item": "Ketchup",
-         "qty": "2 c. sopa"
-        },
-        {
-         "item": "Mostarda",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Conhaque (opcional)",
-         "qty": "1 c. sopa"
-        },
-        {
-         "item": "Azeite",
-         "qty": "3 c. sopa"
-        }
-       ],
-       "steps": [
-        "Tempere o frango com sal, pimenta e alho.",
-        "Doure em azeite; reserve.",
-        "Refogue a cebola, junte os cogumelos laminados e salteie 5 min.",
-        "Regresse o frango, adicione ketchup, mostarda e conhaque; cozinhe 5 min.",
-        "Junte as natas em lume brando e aqueça sem ferver, 3 min.",
-        "Sirva com arroz e batata palha.",
-        "Dica do chef: Junte as natas fora do lume forte para não talhar."
-       ],
-       "imageQuery": "Estrogonofe de Frango Brasileira",
-       "image": "/meals/lib-strogonoff-1d5e3d48.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      },
-      {
-       "id": "katsu-porco",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Tonkatsu com Arroz e Repolho",
-       "original": "とんかつ (Tonkatsu)",
-       "cuisine": "Japonesa",
-       "description": "Costeleta de porco panada com panko, servida com repolho e molho tonkatsu.",
-       "servings": "4 pessoas",
-       "time": "35 min",
-       "difficulty": "Média",
-       "veg": false,
-       "allergens": [
-        "gluten",
-        "ovos",
-        "soja"
-       ],
-       "est": 3.55,
-       "imgDesc": "Tonkatsu breaded pork cutlet sliced with shredded cabbage, rice and tonkatsu sauce",
-       "mainCost": 2.39,
-       "ingredients": [
-        {
-         "item": "Lombo ou costeletas de porco",
-         "qty": "600 g",
-         "price": 3.99,
-         "per": "kg",
-         "amount": 0.6,
-         "label": "3,99 € (kg)",
-         "note": "folheto: Perna de Porco sem Osso",
-         "promoId": "perna-de-porco-sem-osso"
-        },
-        {
-         "item": "Arroz de sushi",
-         "qty": "300 g"
-        },
-        {
-         "item": "Panko ou pão ralado",
-         "qty": "120 g"
-        },
-        {
-         "item": "Ovos",
-         "qty": "2"
-        },
-        {
-         "item": "Farinha",
-         "qty": "4 c. sopa"
-        },
-        {
-         "item": "Repolho",
-         "qty": "1/4"
-        },
-        {
-         "item": "Ketchup",
-         "qty": "2 c. sopa"
-        },
-        {
-         "item": "Molho Worcestershire",
-         "qty": "2 c. sopa"
-        },
-        {
-         "item": "Molho de soja",
-         "qty": "1 c. sopa"
-        },
-        {
-         "item": "Óleo para fritar",
-         "qty": "400 ml"
-        }
-       ],
-       "steps": [
-        "Bata as costeletas até 1,5 cm e tempere.",
-        "Passe por farinha, ovo e panko.",
-        "Frite em óleo a 170 ºC 4 a 5 min de cada lado.",
-        "Misture ketchup, Worcestershire e soja para o molho.",
-        "Corte o repolho em tiras finíssimas.",
-        "Corte o tonkatsu em tiras e sirva com arroz, repolho e molho.",
-        "Dica do chef: O repolho cru fresco equilibra a fritura."
-       ],
-       "imageQuery": "とんかつ (Tonkatsu) Japonesa",
-       "image": "/meals/lib-katsu-porco-32b62c63.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      }
-     ]
-    },
     {
      "date": "2026-12-06",
      "recipes": [
@@ -22266,13 +21782,6 @@
    ],
    "hist": [
     {
-     "date": "2026-11-20",
-     "ids": [
-      "frango-agridoce",
-      "mac-cheese"
-     ]
-    },
-    {
      "date": "2026-11-21",
      "ids": [
       "entrecosto-forno",
@@ -22361,6 +21870,13 @@
      "ids": [
       "strogonoff",
       "katsu-porco"
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "ids": [
+      "tikka-masala",
+      "arroz-pato"
      ]
     }
    ],
@@ -22757,7 +22273,7 @@
     }
    ],
    "check": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "result": "sem-folheto"
    },
    "plan": [],
@@ -23073,10 +22589,10 @@
    }
   },
   {
-   "id": "gambas-ajillo",
-   "name": "Gambas ao Alhilho com Arroz de Tomate",
-   "cuisine": "Espanhola",
-   "original": "Gambas al Ajillo",
+   "id": "arroz-marisco",
+   "name": "Arroz de Marisco",
+   "cuisine": "Portuguesa",
+   "original": "Arroz de Marisco",
    "rows": [
     {
      "market": "Continente",
@@ -23097,27 +22613,27 @@
    ],
    "market": "Continente",
    "recipe": {
-    "id": "gambas-ajillo",
+    "id": "arroz-marisco",
     "slot": 2,
     "meal": "Jantar",
-    "name": "Gambas ao Alhilho com Arroz de Tomate",
-    "original": "Gambas al Ajillo",
-    "cuisine": "Espanhola",
-    "description": "Camarões salteados em azeite com alho e piri-piri, servidos com pão para molhar.",
+    "name": "Arroz de Marisco",
+    "original": "Arroz de Marisco",
+    "cuisine": "Portuguesa",
+    "description": "Arroz malandrinho com camarão e mexilhão, num caldo de tomate e coentros.",
     "servings": "4 pessoas",
-    "time": "25 min",
-    "difficulty": "Fácil",
+    "time": "50 min",
+    "difficulty": "Média",
     "veg": false,
     "allergens": [
      "marisco"
     ],
-    "est": 4,
-    "imgDesc": "Gambas al ajillo, garlic prawns sizzling in olive oil with chili in a clay dish, with bread",
+    "est": 6.15,
+    "imgDesc": "Portuguese seafood rice, wet rice with prawns and mussels and fresh coriander in a pot",
     "mainCost": 3.49,
     "ingredients": [
      {
-      "item": "Camarão",
-      "qty": "700 g",
+      "item": "Marisco (camarão/mexilhão)",
+      "qty": "800 g",
       "price": 3.49,
       "per": "un",
       "amount": 1,
@@ -23125,44 +22641,60 @@
       "promoId": "miolo-de-camarao-80-100-ultracongelado-continente"
      },
      {
+      "item": "Arroz carolino",
+      "qty": "300 g"
+     },
+     {
+      "item": "Cebola",
+      "qty": "1"
+     },
+     {
       "item": "Alho",
-      "qty": "8 dentes"
+      "qty": "3 dentes"
      },
      {
-      "item": "Azeite",
-      "qty": "8 c. sopa"
+      "item": "Tomate maduro",
+      "qty": "3"
      },
      {
-      "item": "Piri-piri seco",
-      "qty": "2"
+      "item": "Polpa de tomate",
+      "qty": "2 c. sopa"
      },
      {
-      "item": "Vinho branco ou xerez",
-      "qty": "3 c. sopa"
+      "item": "Vinho branco",
+      "qty": "1 copo"
      },
      {
-      "item": "Salsa",
+      "item": "Coentros",
       "qty": "1 molho"
      },
      {
-      "item": "Pão rústico",
-      "qty": "8 fatias"
+      "item": "Louro",
+      "qty": "1 folha"
      },
      {
-      "item": "Arroz de tomate",
-      "qty": "300 g de arroz"
+      "item": "Azeite",
+      "qty": "4 c. sopa"
+     },
+     {
+      "item": "Piri-piri",
+      "qty": "a gosto"
+     },
+     {
+      "item": "Caldo de peixe",
+      "qty": "1,2 l"
      }
     ],
     "steps": [
-     "Descasque os camarões, deixando a cauda, e seque com papel.",
-     "Aqueça o azeite com o alho laminado e o piri-piri em lume brando 3 min, sem queimar.",
-     "Aumente o lume, junte os camarões e salteie 2 a 3 min até ficarem rosados.",
-     "Deite o vinho, deixe evaporar 30 segundos e retire do lume.",
-     "Polvilhe com salsa e sal.",
-     "Sirva com pão e arroz de tomate.",
-     "Dica do chef: Retire do lume logo que fiquem rosados: o camarão cozinha em segundos."
+     "Lave o marisco. Aqueça o caldo de peixe com o louro.",
+     "Refogue cebola e alho no azeite 8 min; junte o tomate sem pele e a polpa e cozinhe 10 min.",
+     "Adicione o vinho branco e deixe evaporar 2 min.",
+     "Junte o arroz, mexa 1 min e adicione o caldo quente, cerca de 3 vezes o volume do arroz.",
+     "Cozinhe 10 min em lume médio; junte o marisco e cozinhe mais 6 a 8 min até o arroz ficar cremoso.",
+     "Retire do lume, junte coentros picados e deixe repousar 3 min antes de servir.",
+     "Dica do chef: Junte o marisco só na segunda metade da cozedura para não ficar duro."
     ],
-    "imageQuery": "Gambas al Ajillo Espanhola",
+    "imageQuery": "Arroz de Marisco Portuguesa",
     "compare": [
      {
       "market": "Continente",
@@ -23181,7 +22713,7 @@
       "promoId": "camarao-bt-aquac-20-30-kg-cong"
      }
     ],
-    "image": "/meals/lib-gambas-ajillo-cee5e421.webp",
+    "image": "/meals/lib-arroz-marisco-e4d6ae47.webp",
     "imageCredit": {
      "name": "Imagem gerada por IA",
      "url": ""
@@ -23329,10 +22861,10 @@
    }
   },
   {
-   "id": "arroz-marisco",
-   "name": "Arroz de Marisco",
-   "cuisine": "Portuguesa",
-   "original": "Arroz de Marisco",
+   "id": "gambas-ajillo",
+   "name": "Gambas ao Alhilho com Arroz de Tomate",
+   "cuisine": "Espanhola",
+   "original": "Gambas al Ajillo",
    "rows": [
     {
      "market": "Continente",
@@ -23353,27 +22885,27 @@
    ],
    "market": "Continente",
    "recipe": {
-    "id": "arroz-marisco",
+    "id": "gambas-ajillo",
     "slot": 2,
     "meal": "Jantar",
-    "name": "Arroz de Marisco",
-    "original": "Arroz de Marisco",
-    "cuisine": "Portuguesa",
-    "description": "Arroz malandrinho com camarão e mexilhão, num caldo de tomate e coentros.",
+    "name": "Gambas ao Alhilho com Arroz de Tomate",
+    "original": "Gambas al Ajillo",
+    "cuisine": "Espanhola",
+    "description": "Camarões salteados em azeite com alho e piri-piri, servidos com pão para molhar.",
     "servings": "4 pessoas",
-    "time": "50 min",
-    "difficulty": "Média",
+    "time": "25 min",
+    "difficulty": "Fácil",
     "veg": false,
     "allergens": [
      "marisco"
     ],
-    "est": 6.15,
-    "imgDesc": "Portuguese seafood rice, wet rice with prawns and mussels and fresh coriander in a pot",
+    "est": 4,
+    "imgDesc": "Gambas al ajillo, garlic prawns sizzling in olive oil with chili in a clay dish, with bread",
     "mainCost": 3.49,
     "ingredients": [
      {
-      "item": "Marisco (camarão/mexilhão)",
-      "qty": "800 g",
+      "item": "Camarão",
+      "qty": "700 g",
       "price": 3.49,
       "per": "un",
       "amount": 1,
@@ -23381,60 +22913,44 @@
       "promoId": "miolo-de-camarao-80-100-ultracongelado-continente"
      },
      {
-      "item": "Arroz carolino",
-      "qty": "300 g"
-     },
-     {
-      "item": "Cebola",
-      "qty": "1"
-     },
-     {
       "item": "Alho",
-      "qty": "3 dentes"
-     },
-     {
-      "item": "Tomate maduro",
-      "qty": "3"
-     },
-     {
-      "item": "Polpa de tomate",
-      "qty": "2 c. sopa"
-     },
-     {
-      "item": "Vinho branco",
-      "qty": "1 copo"
-     },
-     {
-      "item": "Coentros",
-      "qty": "1 molho"
-     },
-     {
-      "item": "Louro",
-      "qty": "1 folha"
+      "qty": "8 dentes"
      },
      {
       "item": "Azeite",
-      "qty": "4 c. sopa"
+      "qty": "8 c. sopa"
      },
      {
-      "item": "Piri-piri",
-      "qty": "a gosto"
+      "item": "Piri-piri seco",
+      "qty": "2"
      },
      {
-      "item": "Caldo de peixe",
-      "qty": "1,2 l"
+      "item": "Vinho branco ou xerez",
+      "qty": "3 c. sopa"
+     },
+     {
+      "item": "Salsa",
+      "qty": "1 molho"
+     },
+     {
+      "item": "Pão rústico",
+      "qty": "8 fatias"
+     },
+     {
+      "item": "Arroz de tomate",
+      "qty": "300 g de arroz"
      }
     ],
     "steps": [
-     "Lave o marisco. Aqueça o caldo de peixe com o louro.",
-     "Refogue cebola e alho no azeite 8 min; junte o tomate sem pele e a polpa e cozinhe 10 min.",
-     "Adicione o vinho branco e deixe evaporar 2 min.",
-     "Junte o arroz, mexa 1 min e adicione o caldo quente, cerca de 3 vezes o volume do arroz.",
-     "Cozinhe 10 min em lume médio; junte o marisco e cozinhe mais 6 a 8 min até o arroz ficar cremoso.",
-     "Retire do lume, junte coentros picados e deixe repousar 3 min antes de servir.",
-     "Dica do chef: Junte o marisco só na segunda metade da cozedura para não ficar duro."
+     "Descasque os camarões, deixando a cauda, e seque com papel.",
+     "Aqueça o azeite com o alho laminado e o piri-piri em lume brando 3 min, sem queimar.",
+     "Aumente o lume, junte os camarões e salteie 2 a 3 min até ficarem rosados.",
+     "Deite o vinho, deixe evaporar 30 segundos e retire do lume.",
+     "Polvilhe com salsa e sal.",
+     "Sirva com pão e arroz de tomate.",
+     "Dica do chef: Retire do lume logo que fiquem rosados: o camarão cozinha em segundos."
     ],
-    "imageQuery": "Arroz de Marisco Portuguesa",
+    "imageQuery": "Gambas al Ajillo Espanhola",
     "compare": [
      {
       "market": "Continente",
@@ -23453,7 +22969,7 @@
       "promoId": "camarao-bt-aquac-20-30-kg-cong"
      }
     ],
-    "image": "/meals/lib-arroz-marisco-e4d6ae47.webp",
+    "image": "/meals/lib-gambas-ajillo-cee5e421.webp",
     "imageCredit": {
      "name": "Imagem gerada por IA",
      "url": ""
