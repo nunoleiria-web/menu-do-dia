@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T10:39:11.562Z",
+ "updatedAt": "2026-12-19T10:09:33.874Z",
  "markets": [
   {
    "name": "Continente",
@@ -18,159 +18,192 @@
    ],
    "recipes": [
     {
-     "id": "pasta-atum",
+     "id": "dal",
      "slot": 1,
      "meal": "Almoço",
-     "name": "Massa com Atum, Tomate e Alcaparras",
-     "original": "Pasta al Tonno",
-     "cuisine": "Italiana",
-     "description": "Esparguete com tomate, atum e alcaparras: rápido e cheio de sabor.",
+     "name": "Dal de Lentilhas com Arroz e Pão Naan",
+     "original": "Tadka Dal",
+     "cuisine": "Indiana",
+     "description": "Papa de lentilhas vermelhas cremosa, temperada com cominhos, alho e malagueta.",
      "servings": "4 pessoas",
-     "time": "25 min",
+     "time": "40 min",
      "difficulty": "Fácil",
-     "veg": false,
+     "veg": true,
      "allergens": [
-      "gluten",
-      "peixe"
+      "gluten"
      ],
-     "est": 3.1,
-     "imgDesc": "Spaghetti with tuna, tomato sauce, capers and parsley on a plate",
-     "mainCost": 1.7,
+     "est": 6.05,
+     "imgDesc": "Red lentil dal with basmati rice and naan bread",
+     "mainCost": 2.72,
      "ingredients": [
       {
-       "item": "Atum",
+       "item": "Lentilhas vermelhas",
        "qty": "400 g",
-       "price": 0.85,
+       "price": 2.72,
        "per": "un",
-       "amount": 2,
-       "note": "folheto: Atum em Óleo Tritão",
-       "promoId": "atum-em-oleo-tritao"
+       "amount": 1,
+       "note": "folheto: Lentilhas Cozidas Bonduelle",
+       "promoId": "lentilhas-cozidas-bonduelle"
       },
       {
-       "item": "Esparguete",
-       "qty": "350 g"
+       "item": "Arroz basmati",
+       "qty": "300 g"
       },
       {
-       "item": "Tomate pelado",
-       "qty": "400 g"
+       "item": "Cebola",
+       "qty": "1"
       },
       {
-       "item": "Alho",
-       "qty": "2 dentes"
-      },
-      {
-       "item": "Alcaparras",
-       "qty": "1 c. sopa"
-      },
-      {
-       "item": "Azeitonas",
-       "qty": "50 g"
-      },
-      {
-       "item": "Piri-piri",
-       "qty": "a gosto"
-      },
-      {
-       "item": "Azeite",
-       "qty": "4 c. sopa"
-      },
-      {
-       "item": "Salsa",
-       "qty": "1 molho"
-      }
-     ],
-     "steps": [
-      "Cozinhe o esparguete al dente.",
-      "Refogue o alho e o piri-piri em azeite.",
-      "Junte o tomate e cozinhe 10 min.",
-      "Adicione o atum, alcaparras e azeitonas; aqueça 2 min.",
-      "Envolva a massa no molho.",
-      "Finalize com salsa.",
-      "Dica do chef: Junte o atum no fim para não secar."
-     ],
-     "imageQuery": "Pasta al Tonno Italiana",
-     "image": "/meals/lib-pasta-atum-fe5702f9.webp",
-     "imageCredit": {
-      "name": "Imagem gerada por IA",
-      "url": ""
-     }
-    },
-    {
-     "id": "porco-alentejana",
-     "slot": 2,
-     "meal": "Jantar",
-     "name": "Carne de Porco à Alentejana",
-     "original": "Carne de Porco à Alentejana",
-     "cuisine": "Portuguesa",
-     "description": "Cubos de porco marinados com amêijoas, batata frita e coentros: a mais famosa mistura de mar e serra.",
-     "servings": "4 pessoas",
-     "time": "50 min",
-     "difficulty": "Média",
-     "veg": false,
-     "allergens": [
-      "marisco"
-     ],
-     "est": 7.55,
-     "imgDesc": "Carne de porco à alentejana, pork cubes with clams, fried potato cubes and coriander",
-     "mainCost": 2.51,
-     "ingredients": [
-      {
-       "item": "Porco em cubos",
-       "qty": "700 g",
-       "price": 3.59,
-       "per": "kg",
-       "amount": 0.7,
-       "note": "folheto: Lombo Extra Noel",
-       "promoId": "lombo-extra-noel"
-      },
-      {
-       "item": "Amêijoas",
-       "qty": "500 g"
-      },
-      {
-       "item": "Batata",
-       "qty": "600 g"
+       "item": "Tomate",
+       "qty": "2"
       },
       {
        "item": "Alho",
-       "qty": "4 dentes"
+       "qty": "3 dentes"
       },
       {
-       "item": "Colorau",
+       "item": "Gengibre",
        "qty": "1 c. sopa"
       },
       {
-       "item": "Vinho branco",
-       "qty": "1 copo"
+       "item": "Cúrcuma",
+       "qty": "1 c. chá"
       },
       {
-       "item": "Louro",
-       "qty": "2 folhas"
+       "item": "Cominhos",
+       "qty": "1 c. chá"
+      },
+      {
+       "item": "Malagueta",
+       "qty": "1"
+      },
+      {
+       "item": "Pão naan",
+       "qty": "4"
       },
       {
        "item": "Coentros",
        "qty": "1 molho"
       },
       {
-       "item": "Limão",
-       "qty": "1"
-      },
-      {
-       "item": "Azeite e óleo",
-       "qty": "a gosto"
+       "item": "Óleo",
+       "qty": "3 c. sopa"
       }
      ],
      "steps": [
-      "Marine o porco em cubos com alho, colorau, louro, vinho, sal e pimenta, 3 horas.",
-      "Deixe as amêijoas em água com sal 1 hora para largarem a areia.",
-      "Corte a batata em cubos e frite até dourar.",
-      "Frite o porco escorrido em azeite quente até ficar dourado; reduza o lume e cozinhe 15 min.",
-      "Junte as amêijoas, tape e cozinhe 4 min até abrirem; descarte as que ficarem fechadas.",
-      "Misture a batata, coentros e sirva com limão.",
-      "Dica do chef: Frite o porco em lume forte para selar o sumo."
+      "Lave as lentilhas e cozinhe com cúrcuma e 1 l de água 20 min.",
+      "Refogue cebola, gengibre e tomate 10 min e junte às lentilhas.",
+      "Faça o tadka: aqueça óleo e frite cominhos, alho e malagueta 1 min.",
+      "Junte o tadka às lentilhas.",
+      "Cozinhe o arroz e aqueça o pão.",
+      "Sirva com coentros.",
+      "Dica do chef: O tadka final dá o aroma característico do dal."
      ],
-     "imageQuery": "Carne de Porco à Alentejana Portuguesa",
-     "image": "/meals/lib-porco-alentejana-d2352674.webp",
+     "imageQuery": "Tadka Dal Indiana",
+     "image": "/meals/lib-dal-cd3e0370.webp",
+     "imageCredit": {
+      "name": "Imagem gerada por IA",
+      "url": ""
+     }
+    },
+    {
+     "id": "strogonoff",
+     "slot": 2,
+     "meal": "Jantar",
+     "name": "Strogonoff de Frango com Arroz e Batata Palha",
+     "original": "Estrogonofe de Frango",
+     "cuisine": "Brasileira",
+     "description": "Frango em molho cremoso de tomate e natas, com arroz branco e batata palha.",
+     "servings": "4 pessoas",
+     "time": "35 min",
+     "difficulty": "Fácil",
+     "veg": false,
+     "allergens": [
+      "lactose"
+     ],
+     "est": 3.6,
+     "imgDesc": "Chicken stroganoff in creamy sauce with white rice and straw potato sticks",
+     "mainCost": 1.74,
+     "ingredients": [
+      {
+       "item": "Peito de frango em cubos",
+       "qty": "700 g",
+       "price": 2.49,
+       "per": "kg",
+       "amount": 0.7,
+       "note": "folheto: Frango Inteiro com Miúdos Continente",
+       "promoId": "frango-inteiro-com-miudos-continente"
+      },
+      {
+       "item": "Arroz branco",
+       "qty": "300 g"
+      },
+      {
+       "item": "Batata palha",
+       "qty": "150 g"
+      },
+      {
+       "item": "Natas",
+       "qty": "200 ml"
+      },
+      {
+       "item": "Cogumelos",
+       "qty": "200 g"
+      },
+      {
+       "item": "Cebola",
+       "qty": "1"
+      },
+      {
+       "item": "Alho",
+       "qty": "2 dentes"
+      },
+      {
+       "item": "Ketchup",
+       "qty": "2 c. sopa"
+      },
+      {
+       "item": "Mostarda",
+       "qty": "1 c. chá"
+      },
+      {
+       "item": "Conhaque (opcional)",
+       "qty": "1 c. sopa"
+      },
+      {
+       "item": "Azeite",
+       "qty": "3 c. sopa"
+      }
+     ],
+     "steps": [
+      "Tempere o frango com sal, pimenta e alho.",
+      "Doure em azeite; reserve.",
+      "Refogue a cebola, junte os cogumelos laminados e salteie 5 min.",
+      "Regresse o frango, adicione ketchup, mostarda e conhaque; cozinhe 5 min.",
+      "Junte as natas em lume brando e aqueça sem ferver, 3 min.",
+      "Sirva com arroz e batata palha.",
+      "Dica do chef: Junte as natas fora do lume forte para não talhar."
+     ],
+     "imageQuery": "Estrogonofe de Frango Brasileira",
+     "compare": [
+      {
+       "market": "Continente",
+       "product": "Frango Inteiro com Miúdos Continente",
+       "price": 2.49,
+       "per": "kg",
+       "total": 1.74,
+       "promoId": "frango-inteiro-com-miudos-continente"
+      },
+      {
+       "market": "Aldi",
+       "product": "Perninhas de Frango em Vácuo",
+       "price": 3.99,
+       "per": "kg",
+       "total": 2.79,
+       "promoId": "perninhas-de-frango-em-vacuo"
+      }
+     ],
+     "image": "/meals/lib-strogonoff-1d5e3d48.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
@@ -12263,175 +12296,11 @@
     }
    ],
    "check": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "result": "sem-novo"
    },
    "readVersion": 3,
    "plan": [
-    {
-     "date": "2026-12-18",
-     "recipes": [
-      {
-       "id": "pasta-atum",
-       "slot": 1,
-       "meal": "Almoço",
-       "name": "Massa com Atum, Tomate e Alcaparras",
-       "original": "Pasta al Tonno",
-       "cuisine": "Italiana",
-       "description": "Esparguete com tomate, atum e alcaparras: rápido e cheio de sabor.",
-       "servings": "4 pessoas",
-       "time": "25 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "gluten",
-        "peixe"
-       ],
-       "est": 3.1,
-       "imgDesc": "Spaghetti with tuna, tomato sauce, capers and parsley on a plate",
-       "mainCost": 1.7,
-       "ingredients": [
-        {
-         "item": "Atum",
-         "qty": "400 g",
-         "price": 0.85,
-         "per": "un",
-         "amount": 2,
-         "note": "folheto: Atum em Óleo Tritão",
-         "promoId": "atum-em-oleo-tritao"
-        },
-        {
-         "item": "Esparguete",
-         "qty": "350 g"
-        },
-        {
-         "item": "Tomate pelado",
-         "qty": "400 g"
-        },
-        {
-         "item": "Alho",
-         "qty": "2 dentes"
-        },
-        {
-         "item": "Alcaparras",
-         "qty": "1 c. sopa"
-        },
-        {
-         "item": "Azeitonas",
-         "qty": "50 g"
-        },
-        {
-         "item": "Piri-piri",
-         "qty": "a gosto"
-        },
-        {
-         "item": "Azeite",
-         "qty": "4 c. sopa"
-        },
-        {
-         "item": "Salsa",
-         "qty": "1 molho"
-        }
-       ],
-       "steps": [
-        "Cozinhe o esparguete al dente.",
-        "Refogue o alho e o piri-piri em azeite.",
-        "Junte o tomate e cozinhe 10 min.",
-        "Adicione o atum, alcaparras e azeitonas; aqueça 2 min.",
-        "Envolva a massa no molho.",
-        "Finalize com salsa.",
-        "Dica do chef: Junte o atum no fim para não secar."
-       ],
-       "imageQuery": "Pasta al Tonno Italiana",
-       "image": "/meals/lib-pasta-atum-fe5702f9.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      },
-      {
-       "id": "porco-alentejana",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Carne de Porco à Alentejana",
-       "original": "Carne de Porco à Alentejana",
-       "cuisine": "Portuguesa",
-       "description": "Cubos de porco marinados com amêijoas, batata frita e coentros: a mais famosa mistura de mar e serra.",
-       "servings": "4 pessoas",
-       "time": "50 min",
-       "difficulty": "Média",
-       "veg": false,
-       "allergens": [
-        "marisco"
-       ],
-       "est": 7.55,
-       "imgDesc": "Carne de porco à alentejana, pork cubes with clams, fried potato cubes and coriander",
-       "mainCost": 2.51,
-       "ingredients": [
-        {
-         "item": "Porco em cubos",
-         "qty": "700 g",
-         "price": 3.59,
-         "per": "kg",
-         "amount": 0.7,
-         "note": "folheto: Lombo Extra Noel",
-         "promoId": "lombo-extra-noel"
-        },
-        {
-         "item": "Amêijoas",
-         "qty": "500 g"
-        },
-        {
-         "item": "Batata",
-         "qty": "600 g"
-        },
-        {
-         "item": "Alho",
-         "qty": "4 dentes"
-        },
-        {
-         "item": "Colorau",
-         "qty": "1 c. sopa"
-        },
-        {
-         "item": "Vinho branco",
-         "qty": "1 copo"
-        },
-        {
-         "item": "Louro",
-         "qty": "2 folhas"
-        },
-        {
-         "item": "Coentros",
-         "qty": "1 molho"
-        },
-        {
-         "item": "Limão",
-         "qty": "1"
-        },
-        {
-         "item": "Azeite e óleo",
-         "qty": "a gosto"
-        }
-       ],
-       "steps": [
-        "Marine o porco em cubos com alho, colorau, louro, vinho, sal e pimenta, 3 horas.",
-        "Deixe as amêijoas em água com sal 1 hora para largarem a areia.",
-        "Corte a batata em cubos e frite até dourar.",
-        "Frite o porco escorrido em azeite quente até ficar dourado; reduza o lume e cozinhe 15 min.",
-        "Junte as amêijoas, tape e cozinhe 4 min até abrirem; descarte as que ficarem fechadas.",
-        "Misture a batata, coentros e sirva com limão.",
-        "Dica do chef: Frite o porco em lume forte para selar o sumo."
-       ],
-       "imageQuery": "Carne de Porco à Alentejana Portuguesa",
-       "image": "/meals/lib-porco-alentejana-d2352674.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      }
-     ]
-    },
     {
      "date": "2026-12-19",
      "recipes": [
@@ -12633,100 +12502,109 @@
      "date": "2026-12-20",
      "recipes": [
       {
-       "id": "souvlaki",
+       "id": "bacalhau-bras",
        "slot": 1,
        "meal": "Almoço",
-       "name": "Souvlaki de Frango com Tzatziki e Pita",
-       "original": "Σουβλάκι (Souvlaki)",
-       "cuisine": "Grega",
-       "description": "Espetadas de frango marinado em limão e orégãos, em pão pita com tzatziki.",
+       "name": "Bacalhau à Brás",
+       "original": "Bacalhau à Brás",
+       "cuisine": "Portuguesa",
+       "description": "O clássico lisboeta: bacalhau desfiado, batata palha dourada e ovos cremosos, servido com azeitonas e salsa.",
        "servings": "4 pessoas",
        "time": "40 min",
-       "difficulty": "Fácil",
+       "difficulty": "Média",
        "veg": false,
        "allergens": [
-        "lactose",
-        "gluten"
+        "peixe",
+        "ovos"
        ],
-       "est": 5,
-       "imgDesc": "Chicken souvlaki skewers with tzatziki and warm pita bread, tomato and red onion",
-       "mainCost": 1.74,
+       "est": 4.55,
+       "imgDesc": "Bacalhau à Brás, Portuguese shredded salt cod with egg and thin straw fries, black olives and parsley, served on a white plate",
+       "mainCost": 8.99,
        "ingredients": [
         {
-         "item": "Peito de frango em cubos",
-         "qty": "700 g",
-         "price": 2.49,
+         "item": "Bacalhau demolhado e desfiado",
+         "qty": "600 g",
+         "price": 14.99,
          "per": "kg",
-         "amount": 0.7,
-         "note": "folheto: Frango Inteiro com Miúdos Continente",
-         "promoId": "frango-inteiro-com-miudos-continente"
+         "amount": 0.6,
+         "note": "folheto: Lombos de Bacalhau sem Espinhas Sublime Riberalves",
+         "promoId": "lombos-de-bacalhau-sem-espinhas-sublime-riberalves"
         },
         {
-         "item": "Pães pita",
-         "qty": "4"
+         "item": "Batata palha",
+         "qty": "200 g"
         },
         {
-         "item": "Iogurte grego",
-         "qty": "300 g"
+         "item": "Ovos",
+         "qty": "6"
         },
         {
-         "item": "Pepino",
-         "qty": "1"
+         "item": "Cebola",
+         "qty": "2 grandes"
         },
         {
          "item": "Alho",
          "qty": "3 dentes"
         },
         {
-         "item": "Limão",
-         "qty": "2"
-        },
-        {
-         "item": "Orégãos",
-         "qty": "1 c. sopa"
-        },
-        {
          "item": "Azeite",
-         "qty": "4 c. sopa"
+         "qty": "5 c. sopa"
         },
         {
-         "item": "Tomate",
-         "qty": "2"
+         "item": "Salsa picada",
+         "qty": "2 c. sopa"
         },
         {
-         "item": "Cebola roxa",
-         "qty": "1"
+         "item": "Azeitonas pretas",
+         "qty": "12"
+        },
+        {
+         "item": "Pimenta",
+         "qty": "a gosto"
+        },
+        {
+         "item": "Salada de alface e tomate (acompanhamento)",
+         "qty": "1 prato"
         }
        ],
        "steps": [
-        "Marine o frango com limão, azeite, orégãos, alho, sal e pimenta, 1 hora.",
-        "Faça o tzatziki: iogurte, pepino ralado e espremido, alho, azeite e sal.",
-        "Enfie o frango em espetos.",
-        "Grelhe 10 a 12 min, virando.",
-        "Aqueça as pitas.",
-        "Sirva com tomate, cebola roxa e tzatziki.",
-        "Dica do chef: Esprema o pepino ralado para o tzatziki não ficar aguado."
+        "Demolhe o bacalhau com antecedência (48 h, mudando a água) e desfie-o em lascas, retirando peles e espinhas.",
+        "Corte a cebola em tiras finas e o alho em lâminas.",
+        "Numa frigideira larga, aqueça o azeite em lume médio e refogue a cebola e o alho 8 a 10 min, até ficarem macios e translúcidos, sem escurecer.",
+        "Junte o bacalhau e mexa 5 min para aquecer e libertar sabor.",
+        "Bata os ovos com pimenta, junte à frigideira e mexa em lume brando 2 a 3 min, só até ficarem cremosos (devem ficar húmidos, não secos).",
+        "Retire do lume, envolva a batata palha e rectifique o sal só no fim (o bacalhau já salga).",
+        "Sirva polvilhado com salsa e azeitonas, com uma salada de alface e tomate ao lado.",
+        "Dica do chef: Junte a batata palha mesmo no fim para se manter estaladiça."
        ],
-       "imageQuery": "Σουβλάκι (Souvlaki) Grega",
+       "imageQuery": "Bacalhau à Brás Portuguesa",
        "compare": [
         {
          "market": "Continente",
-         "product": "Frango Inteiro com Miúdos Continente",
-         "price": 2.49,
+         "product": "Lombos de Bacalhau sem Espinhas Sublime Riberalves",
+         "price": 14.99,
          "per": "kg",
-         "total": 1.74,
-         "promoId": "frango-inteiro-com-miudos-continente"
+         "total": 8.99,
+         "promoId": "lombos-de-bacalhau-sem-espinhas-sublime-riberalves"
+        },
+        {
+         "market": "Pingo Doce",
+         "product": "Supremas bacalhau ponto de sal pd 360g",
+         "price": 18.86,
+         "per": "kg",
+         "total": 11.32,
+         "promoId": "supremas-bacalhau-ponto-de-sal-pd-360g"
         },
         {
          "market": "Aldi",
-         "product": "Perninhas de Frango em Vácuo",
-         "price": 3.99,
+         "product": "Lombo de Bacalhau",
+         "price": 19.15,
          "per": "kg",
-         "total": 2.79,
-         "promoId": "perninhas-de-frango-em-vacuo"
+         "total": 11.49,
+         "promoId": "lombo-de-bacalhau"
         }
        ],
-       "image": "/meals/lib-souvlaki-c700deca.webp",
+       "image": "/meals/lib-bacalhau-bras-19e4792f.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -12930,79 +12808,101 @@
        }
       },
       {
-       "id": "teriyaki-salmao",
+       "id": "frango-parmegiana",
        "slot": 2,
        "meal": "Jantar",
-       "name": "Salmão Teriyaki com Arroz",
-       "original": "鮭の照り焼き (Sake no Teriyaki)",
-       "cuisine": "Japonesa",
-       "description": "Salmão glaceado em molho teriyaki, com arroz japonês e legumes ao vapor.",
+       "name": "Frango à Parmegiana com Esparguete",
+       "original": "Pollo alla Parmigiana",
+       "cuisine": "Italiana",
+       "description": "Peito de frango panado, coberto de molho de tomate e queijo derretido.",
        "servings": "4 pessoas",
-       "time": "30 min",
+       "time": "50 min",
        "difficulty": "Fácil",
        "veg": false,
        "allergens": [
-        "peixe",
-        "soja",
-        "gluten"
+        "gluten",
+        "ovos",
+        "lactose"
        ],
-       "est": 2.8,
-       "imgDesc": "Teriyaki glazed salmon fillet with sushi rice, broccoli and sesame seeds",
-       "mainCost": 3.95,
+       "est": 5.1,
+       "imgDesc": "Chicken parmigiana, breaded chicken breast with tomato sauce and melted mozzarella, with spaghetti",
+       "mainCost": 1.74,
        "ingredients": [
         {
-         "item": "Lombos de salmão",
-         "qty": "600 g",
-         "price": 6.59,
+         "item": "Peito de frango",
+         "qty": "700 g",
+         "price": 2.49,
          "per": "kg",
-         "amount": 0.6,
-         "note": "folheto: Lombinhos de Salmão Fumado Ubago",
-         "promoId": "lombinhos-de-salmao-fumado-ubago"
+         "amount": 0.7,
+         "note": "folheto: Frango Inteiro com Miúdos Continente",
+         "promoId": "frango-inteiro-com-miudos-continente"
         },
         {
-         "item": "Arroz de sushi",
-         "qty": "300 g"
+         "item": "Esparguete",
+         "qty": "350 g"
         },
         {
-         "item": "Molho de soja",
+         "item": "Pão ralado",
+         "qty": "120 g"
+        },
+        {
+         "item": "Ovos",
+         "qty": "2"
+        },
+        {
+         "item": "Farinha",
          "qty": "4 c. sopa"
         },
         {
-         "item": "Mirin ou vinho branco",
-         "qty": "3 c. sopa"
+         "item": "Molho de tomate",
+         "qty": "400 g"
         },
         {
-         "item": "Açúcar",
-         "qty": "1 c. sopa"
+         "item": "Mozzarella",
+         "qty": "200 g"
         },
         {
-         "item": "Gengibre",
-         "qty": "1 c. chá"
+         "item": "Parmesão",
+         "qty": "40 g"
         },
         {
-         "item": "Brócolos",
-         "qty": "300 g"
+         "item": "Azeite",
+         "qty": "5 c. sopa"
         },
         {
-         "item": "Sementes de sésamo",
-         "qty": "1 c. sopa"
-        },
-        {
-         "item": "Óleo",
-         "qty": "1 c. sopa"
+         "item": "Manjericão",
+         "qty": "algumas folhas"
         }
        ],
        "steps": [
-        "Cozinhe o arroz de sushi segundo as instruções.",
-        "Misture soja, mirin, açúcar e gengibre.",
-        "Doure o salmão em óleo, 3 min por lado.",
-        "Junte o molho e cozinhe 3 min, regando até glacear.",
-        "Cozinhe os brócolos ao vapor 4 min.",
-        "Sirva sobre arroz com sésamo.",
-        "Dica do chef: Regue o salmão várias vezes com o molho para ficar brilhante."
+        "Corte o frango em bifes finos e bata levemente com um martelo.",
+        "Passe por farinha, ovo batido e pão ralado com parmesão.",
+        "Frite em azeite 3 min de cada lado, até dourar.",
+        "Pré-aqueça o forno a 200 ºC. Disponha os bifes num tabuleiro, cubra com molho de tomate e mozzarella.",
+        "Gratine 12 a 15 min.",
+        "Cozinhe o esparguete al dente e sirva com o frango e manjericão.",
+        "Dica do chef: Pressione bem o pão ralado para que fique colado."
        ],
-       "imageQuery": "鮭の照り焼き (Sake no Teriyaki) Japonesa",
-       "image": "/meals/lib-teriyaki-salmao-e23cd147.webp",
+       "imageQuery": "Pollo alla Parmigiana Italiana",
+       "compare": [
+        {
+         "market": "Continente",
+         "product": "Frango Inteiro com Miúdos Continente",
+         "price": 2.49,
+         "per": "kg",
+         "total": 1.74,
+         "promoId": "frango-inteiro-com-miudos-continente"
+        },
+        {
+         "market": "Aldi",
+         "product": "Perninhas de Frango em Vácuo",
+         "price": 3.99,
+         "per": "kg",
+         "total": 2.79,
+         "promoId": "perninhas-de-frango-em-vacuo"
+        }
+       ],
+       "image": "/meals/lib-frango-parmegiana-cec0b18c.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -13012,13 +12912,6 @@
     }
    ],
    "hist": [
-    {
-     "date": "2026-12-04",
-     "ids": [
-      "cuscuz-grao",
-      "porco-alentejana"
-     ]
-    },
     {
      "date": "2026-12-05",
      "ids": [
@@ -13108,6 +13001,13 @@
      "ids": [
       "pasta-atum",
       "porco-alentejana"
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "ids": [
+      "dal",
+      "strogonoff"
      ]
     }
    ],
@@ -13745,171 +13645,183 @@
    ],
    "recipes": [
     {
-     "id": "bulgogi",
+     "id": "almondegas",
      "slot": 1,
      "meal": "Almoço",
-     "name": "Bulgogi com Arroz e Pickles",
-     "original": "불고기 (Bulgogi)",
-     "cuisine": "Coreana",
-     "description": "Carne em fatias finas marinada em soja, pera e alho, salteada e servida com arroz.",
+     "name": "Almôndegas em Molho de Tomate com Arroz",
+     "original": "Almôndegas",
+     "cuisine": "Portuguesa",
+     "description": "Bolinhas de carne temperadas, estufadas em molho de tomate, com arroz branco.",
      "servings": "4 pessoas",
-     "time": "40 min",
+     "time": "50 min",
      "difficulty": "Fácil",
      "veg": false,
      "allergens": [
-      "soja",
-      "frutos-secos"
+      "gluten",
+      "ovos"
      ],
-     "est": 3.2,
-     "imgDesc": "Korean bulgogi beef with steamed rice, cucumber pickles and lettuce leaves",
-     "mainCost": 6.29,
+     "est": 3.4,
+     "imgDesc": "Meatballs in tomato sauce served with white rice and parsley",
+     "mainCost": 6.99,
      "ingredients": [
       {
-       "item": "Carne em fatias finas",
-       "qty": "600 g",
-       "price": 10.48,
-       "per": "kg",
-       "amount": 0.6,
-       "label": "4,19 € a embalagem de 400 g",
-       "note": "folheto: Lombos de pangasius pescanova 400g",
-       "promoId": "lombos-de-pangasius-pescanova-400g"
+       "item": "Carne picada",
+       "qty": "700 g",
+       "price": 6.99,
+       "per": "un",
+       "amount": 1,
+       "note": "folheto: Hambúrguer de vaca s/glúten cap iglo 4un",
+       "promoId": "hamburguer-de-vaca-s-gluten-cap-iglo-4un"
       },
       {
-       "item": "Arroz",
+       "item": "Arroz branco",
        "qty": "300 g"
       },
       {
-       "item": "Molho de soja",
-       "qty": "5 c. sopa"
+       "item": "Pão duro",
+       "qty": "2 fatias"
       },
       {
-       "item": "Açúcar",
-       "qty": "2 c. sopa"
+       "item": "Leite",
+       "qty": "100 ml"
       },
       {
-       "item": "Alho",
-       "qty": "4 dentes"
-      },
-      {
-       "item": "Pera",
-       "qty": "1/2"
-      },
-      {
-       "item": "Óleo de sésamo",
-       "qty": "1 c. sopa"
-      },
-      {
-       "item": "Cebolinho",
-       "qty": "4"
-      },
-      {
-       "item": "Sementes de sésamo",
-       "qty": "1 c. sopa"
-      },
-      {
-       "item": "Pepino",
+       "item": "Ovo",
        "qty": "1"
       },
       {
-       "item": "Vinagre",
-       "qty": "2 c. sopa"
+       "item": "Cebola",
+       "qty": "2"
       },
       {
-       "item": "Alface",
-       "qty": "8 folhas"
+       "item": "Alho",
+       "qty": "3 dentes"
+      },
+      {
+       "item": "Tomate pelado",
+       "qty": "400 g"
+      },
+      {
+       "item": "Salsa",
+       "qty": "1 molho"
+      },
+      {
+       "item": "Azeite",
+       "qty": "3 c. sopa"
+      },
+      {
+       "item": "Noz-moscada",
+       "qty": "1 pitada"
       }
      ],
      "steps": [
-      "Triture a pera com alho, soja, açúcar e óleo de sésamo para a marinada.",
-      "Marine as fatias finas de carne 1 hora (ou mais).",
-      "Prepare pickles: pepino em rodelas com vinagre, açúcar e sal.",
-      "Cozinhe o arroz.",
-      "Salteie a carne em frigideira muito quente, em duas vezes, 3 min.",
-      "Sirva com arroz, pickles, alface (para enrolar) e sésamo.",
-      "Dica do chef: A pera amacia a carne e equilibra o sabor."
+      "Demolhe o pão no leite e esprema.",
+      "Misture carne, pão, ovo, metade da cebola ralada, alho, salsa, sal, pimenta e noz-moscada.",
+      "Forme bolinhas do tamanho de uma noz.",
+      "Refogue o resto da cebola, junte o tomate pelado e cozinhe 10 min.",
+      "Junte as almôndegas ao molho e cozinhe tapadas em lume brando 20 min.",
+      "Sirva com arroz branco cozido (18 min).",
+      "Dica do chef: Molhe as mãos para modelar as bolinhas sem que se colem."
      ],
-     "imageQuery": "불고기 (Bulgogi) Coreana",
-     "image": "/meals/lib-bulgogi-31bfb9d6.webp",
+     "imageQuery": "Almôndegas Portuguesa",
+     "image": "/meals/lib-almondegas-e55e1b5f.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
      }
     },
     {
-     "id": "teriyaki-salmao",
+     "id": "pad-thai",
      "slot": 2,
      "meal": "Jantar",
-     "name": "Salmão Teriyaki com Arroz",
-     "original": "鮭の照り焼き (Sake no Teriyaki)",
-     "cuisine": "Japonesa",
-     "description": "Salmão glaceado em molho teriyaki, com arroz japonês e legumes ao vapor.",
+     "name": "Pad Thai de Camarão",
+     "original": "ผัดไทย (Pad Thai)",
+     "cuisine": "Tailandesa",
+     "description": "Noodles de arroz salteados com camarão, ovo, rebentos de soja e amendoim.",
      "servings": "4 pessoas",
-     "time": "30 min",
-     "difficulty": "Fácil",
+     "time": "35 min",
+     "difficulty": "Média",
      "veg": false,
      "allergens": [
-      "peixe",
+      "marisco",
+      "ovos",
+      "frutos-secos",
       "soja",
-      "gluten"
+      "peixe"
      ],
-     "est": 2.8,
-     "imgDesc": "Teriyaki glazed salmon fillet with sushi rice, broccoli and sesame seeds",
-     "mainCost": 13.34,
+     "est": 4.9,
+     "imgDesc": "Shrimp pad thai with rice noodles, egg, bean sprouts, crushed peanuts and lime",
+     "mainCost": 5,
      "ingredients": [
       {
-       "item": "Lombos de salmão",
-       "qty": "600 g",
-       "price": 22.23,
+       "item": "Camarão",
+       "qty": "500 g",
+       "price": 9.99,
        "per": "kg",
-       "amount": 0.6,
-       "label": "8,89 € a embalagem de 400 g",
-       "note": "folheto: Filetes salmão sem pele pescanova 400g",
-       "promoId": "filetes-salmao-sem-pele-pescanova-400g"
+       "amount": 0.5,
+       "note": "folheto: Camarão cozido 30/50 emb. kg pd",
+       "promoId": "camarao-cozido-30-50-emb-kg-pd"
       },
       {
-       "item": "Arroz de sushi",
-       "qty": "300 g"
+       "item": "Noodles de arroz",
+       "qty": "250 g"
+      },
+      {
+       "item": "Ovos",
+       "qty": "2"
+      },
+      {
+       "item": "Rebentos de soja",
+       "qty": "150 g"
+      },
+      {
+       "item": "Cebolinho",
+       "qty": "4"
+      },
+      {
+       "item": "Alho",
+       "qty": "2 dentes"
+      },
+      {
+       "item": "Molho de peixe",
+       "qty": "2 c. sopa"
       },
       {
        "item": "Molho de soja",
-       "qty": "4 c. sopa"
-      },
-      {
-       "item": "Mirin ou vinho branco",
-       "qty": "3 c. sopa"
+       "qty": "1 c. sopa"
       },
       {
        "item": "Açúcar",
        "qty": "1 c. sopa"
       },
       {
-       "item": "Gengibre",
-       "qty": "1 c. chá"
+       "item": "Tamarindo ou lima",
+       "qty": "2 c. sopa"
       },
       {
-       "item": "Brócolos",
-       "qty": "300 g"
-      },
-      {
-       "item": "Sementes de sésamo",
-       "qty": "1 c. sopa"
+       "item": "Amendoim torrado",
+       "qty": "50 g"
       },
       {
        "item": "Óleo",
-       "qty": "1 c. sopa"
+       "qty": "3 c. sopa"
+      },
+      {
+       "item": "Lima",
+       "qty": "1"
       }
      ],
      "steps": [
-      "Cozinhe o arroz de sushi segundo as instruções.",
-      "Misture soja, mirin, açúcar e gengibre.",
-      "Doure o salmão em óleo, 3 min por lado.",
-      "Junte o molho e cozinhe 3 min, regando até glacear.",
-      "Cozinhe os brócolos ao vapor 4 min.",
-      "Sirva sobre arroz com sésamo.",
-      "Dica do chef: Regue o salmão várias vezes com o molho para ficar brilhante."
+      "Demolhe os noodles em água morna 20 min e escorra.",
+      "Misture o molho: peixe, soja, açúcar e tamarindo.",
+      "Salteie o alho e os camarões em óleo bem quente 2 min; reserve.",
+      "Junte os noodles e o molho e salteie 3 min.",
+      "Faça um canto, mexa os ovos, misture tudo.",
+      "Junte rebentos, cebolinho e camarão; sirva com amendoim e lima.",
+      "Dica do chef: Frite em lume muito forte e em pequenas quantidades."
      ],
-     "imageQuery": "鮭の照り焼き (Sake no Teriyaki) Japonesa",
-     "image": "/meals/lib-teriyaki-salmao-e23cd147.webp",
+     "imageQuery": "ผัดไทย (Pad Thai) Tailandesa",
+     "image": "/meals/lib-pad-thai-072caa11.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
@@ -22542,186 +22454,10 @@
     }
    ],
    "check": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "result": "sem-novo"
    },
    "plan": [
-    {
-     "date": "2026-12-18",
-     "recipes": [
-      {
-       "id": "bulgogi",
-       "slot": 1,
-       "meal": "Almoço",
-       "name": "Bulgogi com Arroz e Pickles",
-       "original": "불고기 (Bulgogi)",
-       "cuisine": "Coreana",
-       "description": "Carne em fatias finas marinada em soja, pera e alho, salteada e servida com arroz.",
-       "servings": "4 pessoas",
-       "time": "40 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "soja",
-        "frutos-secos"
-       ],
-       "est": 3.2,
-       "imgDesc": "Korean bulgogi beef with steamed rice, cucumber pickles and lettuce leaves",
-       "mainCost": 6.29,
-       "ingredients": [
-        {
-         "item": "Carne em fatias finas",
-         "qty": "600 g",
-         "price": 10.48,
-         "per": "kg",
-         "amount": 0.6,
-         "label": "4,19 € a embalagem de 400 g",
-         "note": "folheto: Lombos de pangasius pescanova 400g",
-         "promoId": "lombos-de-pangasius-pescanova-400g"
-        },
-        {
-         "item": "Arroz",
-         "qty": "300 g"
-        },
-        {
-         "item": "Molho de soja",
-         "qty": "5 c. sopa"
-        },
-        {
-         "item": "Açúcar",
-         "qty": "2 c. sopa"
-        },
-        {
-         "item": "Alho",
-         "qty": "4 dentes"
-        },
-        {
-         "item": "Pera",
-         "qty": "1/2"
-        },
-        {
-         "item": "Óleo de sésamo",
-         "qty": "1 c. sopa"
-        },
-        {
-         "item": "Cebolinho",
-         "qty": "4"
-        },
-        {
-         "item": "Sementes de sésamo",
-         "qty": "1 c. sopa"
-        },
-        {
-         "item": "Pepino",
-         "qty": "1"
-        },
-        {
-         "item": "Vinagre",
-         "qty": "2 c. sopa"
-        },
-        {
-         "item": "Alface",
-         "qty": "8 folhas"
-        }
-       ],
-       "steps": [
-        "Triture a pera com alho, soja, açúcar e óleo de sésamo para a marinada.",
-        "Marine as fatias finas de carne 1 hora (ou mais).",
-        "Prepare pickles: pepino em rodelas com vinagre, açúcar e sal.",
-        "Cozinhe o arroz.",
-        "Salteie a carne em frigideira muito quente, em duas vezes, 3 min.",
-        "Sirva com arroz, pickles, alface (para enrolar) e sésamo.",
-        "Dica do chef: A pera amacia a carne e equilibra o sabor."
-       ],
-       "imageQuery": "불고기 (Bulgogi) Coreana",
-       "image": "/meals/lib-bulgogi-31bfb9d6.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      },
-      {
-       "id": "teriyaki-salmao",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Salmão Teriyaki com Arroz",
-       "original": "鮭の照り焼き (Sake no Teriyaki)",
-       "cuisine": "Japonesa",
-       "description": "Salmão glaceado em molho teriyaki, com arroz japonês e legumes ao vapor.",
-       "servings": "4 pessoas",
-       "time": "30 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "peixe",
-        "soja",
-        "gluten"
-       ],
-       "est": 2.8,
-       "imgDesc": "Teriyaki glazed salmon fillet with sushi rice, broccoli and sesame seeds",
-       "mainCost": 13.34,
-       "ingredients": [
-        {
-         "item": "Lombos de salmão",
-         "qty": "600 g",
-         "price": 22.23,
-         "per": "kg",
-         "amount": 0.6,
-         "label": "8,89 € a embalagem de 400 g",
-         "note": "folheto: Filetes salmão sem pele pescanova 400g",
-         "promoId": "filetes-salmao-sem-pele-pescanova-400g"
-        },
-        {
-         "item": "Arroz de sushi",
-         "qty": "300 g"
-        },
-        {
-         "item": "Molho de soja",
-         "qty": "4 c. sopa"
-        },
-        {
-         "item": "Mirin ou vinho branco",
-         "qty": "3 c. sopa"
-        },
-        {
-         "item": "Açúcar",
-         "qty": "1 c. sopa"
-        },
-        {
-         "item": "Gengibre",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Brócolos",
-         "qty": "300 g"
-        },
-        {
-         "item": "Sementes de sésamo",
-         "qty": "1 c. sopa"
-        },
-        {
-         "item": "Óleo",
-         "qty": "1 c. sopa"
-        }
-       ],
-       "steps": [
-        "Cozinhe o arroz de sushi segundo as instruções.",
-        "Misture soja, mirin, açúcar e gengibre.",
-        "Doure o salmão em óleo, 3 min por lado.",
-        "Junte o molho e cozinhe 3 min, regando até glacear.",
-        "Cozinhe os brócolos ao vapor 4 min.",
-        "Sirva sobre arroz com sésamo.",
-        "Dica do chef: Regue o salmão várias vezes com o molho para ficar brilhante."
-       ],
-       "imageQuery": "鮭の照り焼き (Sake no Teriyaki) Japonesa",
-       "image": "/meals/lib-teriyaki-salmao-e23cd147.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      }
-     ]
-    },
     {
      "date": "2026-12-19",
      "recipes": [
@@ -23100,79 +22836,84 @@
      "date": "2026-12-21",
      "recipes": [
       {
-       "id": "mac-cheese",
+       "id": "katsu-porco",
        "slot": 1,
        "meal": "Almoço",
-       "name": "Mac and Cheese Gratinado",
-       "original": "Baked Mac and Cheese",
-       "cuisine": "Americana",
-       "description": "Massa cotovelos em molho cremoso de queijo, gratinada, com salada verde.",
+       "name": "Tonkatsu com Arroz e Repolho",
+       "original": "とんかつ (Tonkatsu)",
+       "cuisine": "Japonesa",
+       "description": "Costeleta de porco panada com panko, servida com repolho e molho tonkatsu.",
        "servings": "4 pessoas",
-       "time": "45 min",
-       "difficulty": "Fácil",
-       "veg": true,
+       "time": "35 min",
+       "difficulty": "Média",
+       "veg": false,
        "allergens": [
         "gluten",
-        "lactose"
+        "ovos",
+        "soja"
        ],
-       "est": 2.85,
-       "imgDesc": "Baked macaroni and cheese in a casserole dish with golden cheesy crust and a green salad",
-       "mainCost": 1.69,
+       "est": 3.55,
+       "imgDesc": "Tonkatsu breaded pork cutlet sliced with shredded cabbage, rice and tonkatsu sauce",
+       "mainCost": 6.29,
        "ingredients": [
         {
-         "item": "Queijo ralado/fatiado",
-         "qty": "300 g",
-         "price": 5.63,
+         "item": "Lombo ou costeletas de porco",
+         "qty": "600 g",
+         "price": 10.48,
          "per": "kg",
-         "amount": 0.3,
-         "label": "1,69 € a embalagem de 300 g",
-         "note": "folheto: Queijo fundido ralado mr. cheese 300g",
-         "promoId": "queijo-fundido-ralado-mr-cheese-300g"
+         "amount": 0.6,
+         "label": "4,19 € a embalagem de 400 g",
+         "note": "folheto: Lombos de pangasius pescanova 400g",
+         "promoId": "lombos-de-pangasius-pescanova-400g"
         },
         {
-         "item": "Massa cotovelos",
-         "qty": "350 g"
+         "item": "Arroz de sushi",
+         "qty": "300 g"
         },
         {
-         "item": "Leite",
-         "qty": "600 ml"
+         "item": "Panko ou pão ralado",
+         "qty": "120 g"
         },
         {
-         "item": "Manteiga",
-         "qty": "50 g"
+         "item": "Ovos",
+         "qty": "2"
         },
         {
          "item": "Farinha",
-         "qty": "40 g"
+         "qty": "4 c. sopa"
         },
         {
-         "item": "Mostarda",
-         "qty": "1 c. chá"
+         "item": "Repolho",
+         "qty": "1/4"
         },
         {
-         "item": "Noz-moscada",
-         "qty": "1 pitada"
+         "item": "Ketchup",
+         "qty": "2 c. sopa"
         },
         {
-         "item": "Pão ralado",
-         "qty": "3 c. sopa"
+         "item": "Molho Worcestershire",
+         "qty": "2 c. sopa"
         },
         {
-         "item": "Salada verde",
-         "qty": "1 prato"
+         "item": "Molho de soja",
+         "qty": "1 c. sopa"
+        },
+        {
+         "item": "Óleo para fritar",
+         "qty": "400 ml"
         }
        ],
        "steps": [
-        "Cozinhe a massa 2 min menos do que indica a embalagem.",
-        "Faça o molho: manteiga, farinha, leite em fio, até engrossar (6 min).",
-        "Retire do lume, junte 250 g de queijo, mostarda e noz-moscada.",
-        "Misture a massa no molho.",
-        "Transfira para travessa, cubra com queijo restante e pão ralado.",
-        "Gratine a 200 ºC 15 min e sirva com salada.",
-        "Dica do chef: Misture dois queijos para ter sabor e cremosidade."
+        "Bata as costeletas até 1,5 cm e tempere.",
+        "Passe por farinha, ovo e panko.",
+        "Frite em óleo a 170 ºC 4 a 5 min de cada lado.",
+        "Misture ketchup, Worcestershire e soja para o molho.",
+        "Corte o repolho em tiras finíssimas.",
+        "Corte o tonkatsu em tiras e sirva com arroz, repolho e molho.",
+        "Dica do chef: O repolho cru fresco equilibra a fritura."
        ],
-       "imageQuery": "Baked Mac and Cheese Americana",
-       "image": "/meals/lib-mac-cheese-4ada9ac5.webp",
+       "imageQuery": "とんかつ (Tonkatsu) Japonesa",
+       "image": "/meals/lib-katsu-porco-32b62c63.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -23454,28 +23195,107 @@
      "date": "2026-12-23",
      "recipes": [
       {
-       "id": "bacalhau-natas",
+       "id": "calamares",
        "slot": 1,
        "meal": "Almoço",
-       "name": "Bacalhau com Natas",
-       "original": "Bacalhau com Natas",
-       "cuisine": "Portuguesa",
-       "description": "Lascas de bacalhau e batata em molho cremoso de natas, gratinado no forno até ficar dourado.",
+       "name": "Calamares à Romana com Salada",
+       "original": "Calamares a la Romana",
+       "cuisine": "Espanhola",
+       "description": "Anéis de lula em polme leve, fritos até ficarem crocantes, com limão e maionese de alho.",
        "servings": "4 pessoas",
-       "time": "1h",
+       "time": "35 min",
        "difficulty": "Fácil",
        "veg": false,
        "allergens": [
-        "peixe",
-        "lactose",
-        "gluten"
+        "marisco",
+        "gluten",
+        "ovos"
        ],
-       "est": 4.8,
-       "imgDesc": "Portuguese bacalhau com natas, golden baked casserole of creamy salt cod and potatoes in a ceramic dish",
+       "est": 4.9,
+       "imgDesc": "Fried calamari rings a la romana with lemon wedges, garlic mayonnaise and french fries",
+       "mainCost": 9.32,
+       "ingredients": [
+        {
+         "item": "Lulas em anéis",
+         "qty": "700 g",
+         "price": 13.31,
+         "per": "kg",
+         "amount": 0.7,
+         "label": "5,99 € a embalagem de 450 g",
+         "note": "folheto: Lulas limpas 20/40 pescanova 450g",
+         "promoId": "lulas-limpas-20-40-pescanova-450g"
+        },
+        {
+         "item": "Farinha",
+         "qty": "150 g"
+        },
+        {
+         "item": "Ovos",
+         "qty": "2"
+        },
+        {
+         "item": "Cerveja",
+         "qty": "100 ml"
+        },
+        {
+         "item": "Óleo para fritar",
+         "qty": "500 ml"
+        },
+        {
+         "item": "Limão",
+         "qty": "2"
+        },
+        {
+         "item": "Maionese",
+         "qty": "4 c. sopa"
+        },
+        {
+         "item": "Alho",
+         "qty": "1 dente"
+        },
+        {
+         "item": "Batata frita",
+         "qty": "600 g"
+        }
+       ],
+       "steps": [
+        "Seque bem os anéis de lula e tempere com sal.",
+        "Misture farinha, ovos, cerveja e uma pitada de sal para um polme espesso.",
+        "Aqueça o óleo a 180 ºC.",
+        "Passe os anéis pelo polme e frite em pequenas doses 2 a 3 min.",
+        "Escorra em papel absorvente.",
+        "Misture maionese com alho ralado e sirva com limão e batata frita.",
+        "Dica do chef: Frite em pequenas porções para o óleo não arrefecer."
+       ],
+       "imageQuery": "Calamares a la Romana Espanhola",
+       "image": "/meals/lib-calamares-5715a1e2.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      },
+      {
+       "id": "bacalhau-gomes-sa",
+       "slot": 2,
+       "meal": "Jantar",
+       "name": "Bacalhau à Gomes de Sá",
+       "original": "Bacalhau à Gomes de Sá",
+       "cuisine": "Portuguesa",
+       "description": "Bacalhau cozido em lascas, camadas de batata em rodelas e cebola, finalizado no forno com ovo cozido e azeitonas.",
+       "servings": "4 pessoas",
+       "time": "1h 15min",
+       "difficulty": "Média",
+       "veg": false,
+       "allergens": [
+        "peixe",
+        "ovos"
+       ],
+       "est": 5.1,
+       "imgDesc": "Bacalhau à Gomes de Sá, baked salt cod with sliced potatoes, onions, boiled egg and black olives in a ceramic dish",
        "mainCost": 11.32,
        "ingredients": [
         {
-         "item": "Bacalhau demolhado em lascas",
+         "item": "Bacalhau demolhado",
          "qty": "600 g",
          "price": 18.86,
          "per": "kg",
@@ -23489,52 +23309,48 @@
          "qty": "800 g"
         },
         {
-         "item": "Natas",
-         "qty": "400 ml"
-        },
-        {
-         "item": "Leite",
-         "qty": "300 ml"
-        },
-        {
-         "item": "Farinha",
-         "qty": "3 c. sopa"
-        },
-        {
-         "item": "Manteiga",
-         "qty": "40 g"
-        },
-        {
          "item": "Cebola",
-         "qty": "2"
+         "qty": "3"
         },
         {
          "item": "Alho",
-         "qty": "2 dentes"
+         "qty": "3 dentes"
         },
         {
-         "item": "Noz-moscada",
-         "qty": "1 pitada"
+         "item": "Ovos cozidos",
+         "qty": "4"
+        },
+        {
+         "item": "Azeitonas pretas",
+         "qty": "16"
         },
         {
          "item": "Azeite",
-         "qty": "4 c. sopa"
+         "qty": "8 c. sopa"
         },
         {
-         "item": "Salada verde (acompanhamento)",
-         "qty": "1 prato"
+         "item": "Louro",
+         "qty": "1 folha"
+        },
+        {
+         "item": "Salsa",
+         "qty": "1 molho"
+        },
+        {
+         "item": "Leite (para escaldar)",
+         "qty": "500 ml"
         }
        ],
        "steps": [
-        "Pré-aqueça o forno a 200 ºC. Corte a batata em cubos pequenos e frite-a em azeite até ficar dourada por fora; escorra em papel absorvente.",
-        "Refogue a cebola e o alho em azeite 8 min até ficarem translúcidos.",
-        "Faça o molho: derreta a manteiga, junte a farinha, mexa 1 min, adicione o leite e as natas aos poucos, mexendo, e cozinhe 6 a 8 min até espessar. Tempere com noz-moscada e pimenta.",
-        "Misture o bacalhau em lascas, a batata e a cebola e envolva no molho.",
-        "Transfira para uma travessa e leve ao forno 20 a 25 min até gratinar.",
-        "Deixe repousar 5 min e sirva com salada verde.",
-        "Dica do chef: Se o molho ficar espesso demais, aligeire com um pouco de leite."
+        "Cozinhe o bacalhau em lume brando 10 min em leite com água; escorra, retire pele e espinhas e lasque.",
+        "Cozinhe a batata com casca 20 min; descasque e corte em rodelas.",
+        "Refogue a cebola em meias-luas e o alho no azeite com o louro 15 min, em lume brando.",
+        "Pré-aqueça o forno a 200 ºC. Numa travessa, alterne camadas de batata, bacalhau e cebola refogada.",
+        "Regue com azeite e leve ao forno 15 min.",
+        "Decore com ovo cozido em quartos, azeitonas e salsa picada.",
+        "Dica do chef: Deixe a cebola cozinhar devagar: é ela que dá doçura ao prato."
        ],
-       "imageQuery": "Bacalhau com Natas Portuguesa",
+       "imageQuery": "Bacalhau à Gomes de Sá Portuguesa",
        "compare": [
         {
          "market": "Continente",
@@ -23561,80 +23377,7 @@
          "promoId": "lombo-de-bacalhau"
         }
        ],
-       "image": "/meals/lib-bacalhau-natas-d96bb432.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      },
-      {
-       "id": "gambas-ajillo",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Gambas ao Alhilho com Arroz de Tomate",
-       "original": "Gambas al Ajillo",
-       "cuisine": "Espanhola",
-       "description": "Camarões salteados em azeite com alho e piri-piri, servidos com pão para molhar.",
-       "servings": "4 pessoas",
-       "time": "25 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "marisco"
-       ],
-       "est": 4,
-       "imgDesc": "Gambas al ajillo, garlic prawns sizzling in olive oil with chili in a clay dish, with bread",
-       "mainCost": 6.99,
-       "ingredients": [
-        {
-         "item": "Camarão",
-         "qty": "700 g",
-         "price": 9.99,
-         "per": "kg",
-         "amount": 0.7,
-         "note": "folheto: Camarão cozido 30/50 emb. kg pd",
-         "promoId": "camarao-cozido-30-50-emb-kg-pd"
-        },
-        {
-         "item": "Alho",
-         "qty": "8 dentes"
-        },
-        {
-         "item": "Azeite",
-         "qty": "8 c. sopa"
-        },
-        {
-         "item": "Piri-piri seco",
-         "qty": "2"
-        },
-        {
-         "item": "Vinho branco ou xerez",
-         "qty": "3 c. sopa"
-        },
-        {
-         "item": "Salsa",
-         "qty": "1 molho"
-        },
-        {
-         "item": "Pão rústico",
-         "qty": "8 fatias"
-        },
-        {
-         "item": "Arroz de tomate",
-         "qty": "300 g de arroz"
-        }
-       ],
-       "steps": [
-        "Descasque os camarões, deixando a cauda, e seque com papel.",
-        "Aqueça o azeite com o alho laminado e o piri-piri em lume brando 3 min, sem queimar.",
-        "Aumente o lume, junte os camarões e salteie 2 a 3 min até ficarem rosados.",
-        "Deite o vinho, deixe evaporar 30 segundos e retire do lume.",
-        "Polvilhe com salsa e sal.",
-        "Sirva com pão e arroz de tomate.",
-        "Dica do chef: Retire do lume logo que fiquem rosados: o camarão cozinha em segundos."
-       ],
-       "imageQuery": "Gambas al Ajillo Espanhola",
-       "image": "/meals/lib-gambas-ajillo-cee5e421.webp",
+       "image": "/meals/lib-bacalhau-gomes-sa-95729af6.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -23646,9 +23389,88 @@
      "date": "2026-12-24",
      "recipes": [
       {
-       "id": "caldeirada",
+       "id": "mac-cheese",
        "slot": 1,
        "meal": "Almoço",
+       "name": "Mac and Cheese Gratinado",
+       "original": "Baked Mac and Cheese",
+       "cuisine": "Americana",
+       "description": "Massa cotovelos em molho cremoso de queijo, gratinada, com salada verde.",
+       "servings": "4 pessoas",
+       "time": "45 min",
+       "difficulty": "Fácil",
+       "veg": true,
+       "allergens": [
+        "gluten",
+        "lactose"
+       ],
+       "est": 2.85,
+       "imgDesc": "Baked macaroni and cheese in a casserole dish with golden cheesy crust and a green salad",
+       "mainCost": 1.69,
+       "ingredients": [
+        {
+         "item": "Queijo ralado/fatiado",
+         "qty": "300 g",
+         "price": 5.63,
+         "per": "kg",
+         "amount": 0.3,
+         "label": "1,69 € a embalagem de 300 g",
+         "note": "folheto: Queijo fundido ralado mr. cheese 300g",
+         "promoId": "queijo-fundido-ralado-mr-cheese-300g"
+        },
+        {
+         "item": "Massa cotovelos",
+         "qty": "350 g"
+        },
+        {
+         "item": "Leite",
+         "qty": "600 ml"
+        },
+        {
+         "item": "Manteiga",
+         "qty": "50 g"
+        },
+        {
+         "item": "Farinha",
+         "qty": "40 g"
+        },
+        {
+         "item": "Mostarda",
+         "qty": "1 c. chá"
+        },
+        {
+         "item": "Noz-moscada",
+         "qty": "1 pitada"
+        },
+        {
+         "item": "Pão ralado",
+         "qty": "3 c. sopa"
+        },
+        {
+         "item": "Salada verde",
+         "qty": "1 prato"
+        }
+       ],
+       "steps": [
+        "Cozinhe a massa 2 min menos do que indica a embalagem.",
+        "Faça o molho: manteiga, farinha, leite em fio, até engrossar (6 min).",
+        "Retire do lume, junte 250 g de queijo, mostarda e noz-moscada.",
+        "Misture a massa no molho.",
+        "Transfira para travessa, cubra com queijo restante e pão ralado.",
+        "Gratine a 200 ºC 15 min e sirva com salada.",
+        "Dica do chef: Misture dois queijos para ter sabor e cremosidade."
+       ],
+       "imageQuery": "Baked Mac and Cheese Americana",
+       "image": "/meals/lib-mac-cheese-4ada9ac5.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      },
+      {
+       "id": "caldeirada",
+       "slot": 2,
+       "meal": "Jantar",
        "name": "Caldeirada de Peixe",
        "original": "Caldeirada",
        "cuisine": "Portuguesa",
@@ -23748,86 +23570,163 @@
         "name": "Imagem gerada por IA",
         "url": ""
        }
-      },
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "recipes": [
       {
-       "id": "katsu-porco",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Tonkatsu com Arroz e Repolho",
-       "original": "とんかつ (Tonkatsu)",
-       "cuisine": "Japonesa",
-       "description": "Costeleta de porco panada com panko, servida com repolho e molho tonkatsu.",
+       "id": "puttanesca",
+       "slot": 1,
+       "meal": "Almoço",
+       "name": "Esparguete alla Puttanesca",
+       "original": "Spaghetti alla Puttanesca",
+       "cuisine": "Italiana",
+       "description": "Massa picante com tomate, azeitonas, alcaparras e anchovas: despensa e sabor.",
        "servings": "4 pessoas",
-       "time": "35 min",
-       "difficulty": "Média",
+       "time": "25 min",
+       "difficulty": "Fácil",
        "veg": false,
        "allergens": [
         "gluten",
-        "ovos",
-        "soja"
+        "peixe"
        ],
-       "est": 3.55,
-       "imgDesc": "Tonkatsu breaded pork cutlet sliced with shredded cabbage, rice and tonkatsu sauce",
-       "mainCost": 6.29,
+       "est": 4.75,
+       "imgDesc": "Spaghetti alla puttanesca with tomato sauce, black olives, capers and parsley",
+       "mainCost": 0.57,
        "ingredients": [
         {
-         "item": "Lombo ou costeletas de porco",
-         "qty": "600 g",
-         "price": 10.48,
+         "item": "Esparguete",
+         "qty": "400 g",
+         "price": 1.43,
          "per": "kg",
-         "amount": 0.6,
-         "label": "4,19 € a embalagem de 400 g",
-         "note": "folheto: Lombos de pangasius pescanova 400g",
-         "promoId": "lombos-de-pangasius-pescanova-400g"
+         "amount": 0.4,
+         "label": "1,43 € a embalagem de 1 kg",
+         "note": "folheto: Massa couscous pingo doce 1kg",
+         "promoId": "massa-couscous-pingo-doce-1kg"
         },
         {
-         "item": "Arroz de sushi",
-         "qty": "300 g"
+         "item": "Tomate pelado",
+         "qty": "400 g"
         },
         {
-         "item": "Panko ou pão ralado",
-         "qty": "120 g"
+         "item": "Azeitonas pretas",
+         "qty": "100 g"
         },
         {
-         "item": "Ovos",
-         "qty": "2"
+         "item": "Alcaparras",
+         "qty": "2 c. sopa"
         },
         {
-         "item": "Farinha",
+         "item": "Anchovas",
+         "qty": "6 filetes"
+        },
+        {
+         "item": "Alho",
+         "qty": "3 dentes"
+        },
+        {
+         "item": "Piri-piri",
+         "qty": "1"
+        },
+        {
+         "item": "Azeite",
          "qty": "4 c. sopa"
         },
         {
-         "item": "Repolho",
-         "qty": "1/4"
+         "item": "Salsa",
+         "qty": "1 molho"
         },
         {
-         "item": "Ketchup",
-         "qty": "2 c. sopa"
-        },
-        {
-         "item": "Molho Worcestershire",
-         "qty": "2 c. sopa"
-        },
-        {
-         "item": "Molho de soja",
-         "qty": "1 c. sopa"
-        },
-        {
-         "item": "Óleo para fritar",
-         "qty": "400 ml"
+         "item": "Parmesão",
+         "qty": "40 g"
         }
        ],
        "steps": [
-        "Bata as costeletas até 1,5 cm e tempere.",
-        "Passe por farinha, ovo e panko.",
-        "Frite em óleo a 170 ºC 4 a 5 min de cada lado.",
-        "Misture ketchup, Worcestershire e soja para o molho.",
-        "Corte o repolho em tiras finíssimas.",
-        "Corte o tonkatsu em tiras e sirva com arroz, repolho e molho.",
-        "Dica do chef: O repolho cru fresco equilibra a fritura."
+        "Cozinhe o esparguete em água com sal até ficar al dente.",
+        "Aqueça azeite com alho e anchovas e desfaça-as 2 min.",
+        "Junte o piri-piri, o tomate e cozinhe 10 min.",
+        "Adicione azeitonas e alcaparras.",
+        "Envolva a massa no molho com um pouco da água de cozedura 1 min.",
+        "Sirva com salsa e parmesão.",
+        "Dica do chef: As anchovas dissolvem-se e dão profundidade sem sabor a peixe."
        ],
-       "imageQuery": "とんかつ (Tonkatsu) Japonesa",
-       "image": "/meals/lib-katsu-porco-32b62c63.webp",
+       "imageQuery": "Spaghetti alla Puttanesca Italiana",
+       "image": "/meals/lib-puttanesca-bbc571c1.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      },
+      {
+       "id": "gambas-ajillo",
+       "slot": 2,
+       "meal": "Jantar",
+       "name": "Gambas ao Alhilho com Arroz de Tomate",
+       "original": "Gambas al Ajillo",
+       "cuisine": "Espanhola",
+       "description": "Camarões salteados em azeite com alho e piri-piri, servidos com pão para molhar.",
+       "servings": "4 pessoas",
+       "time": "25 min",
+       "difficulty": "Fácil",
+       "veg": false,
+       "allergens": [
+        "marisco"
+       ],
+       "est": 4,
+       "imgDesc": "Gambas al ajillo, garlic prawns sizzling in olive oil with chili in a clay dish, with bread",
+       "mainCost": 6.99,
+       "ingredients": [
+        {
+         "item": "Camarão",
+         "qty": "700 g",
+         "price": 9.99,
+         "per": "kg",
+         "amount": 0.7,
+         "note": "folheto: Camarão cozido 30/50 emb. kg pd",
+         "promoId": "camarao-cozido-30-50-emb-kg-pd"
+        },
+        {
+         "item": "Alho",
+         "qty": "8 dentes"
+        },
+        {
+         "item": "Azeite",
+         "qty": "8 c. sopa"
+        },
+        {
+         "item": "Piri-piri seco",
+         "qty": "2"
+        },
+        {
+         "item": "Vinho branco ou xerez",
+         "qty": "3 c. sopa"
+        },
+        {
+         "item": "Salsa",
+         "qty": "1 molho"
+        },
+        {
+         "item": "Pão rústico",
+         "qty": "8 fatias"
+        },
+        {
+         "item": "Arroz de tomate",
+         "qty": "300 g de arroz"
+        }
+       ],
+       "steps": [
+        "Descasque os camarões, deixando a cauda, e seque com papel.",
+        "Aqueça o azeite com o alho laminado e o piri-piri em lume brando 3 min, sem queimar.",
+        "Aumente o lume, junte os camarões e salteie 2 a 3 min até ficarem rosados.",
+        "Deite o vinho, deixe evaporar 30 segundos e retire do lume.",
+        "Polvilhe com salsa e sal.",
+        "Sirva com pão e arroz de tomate.",
+        "Dica do chef: Retire do lume logo que fiquem rosados: o camarão cozinha em segundos."
+       ],
+       "imageQuery": "Gambas al Ajillo Espanhola",
+       "image": "/meals/lib-gambas-ajillo-cee5e421.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -23837,13 +23736,6 @@
     }
    ],
    "hist": [
-    {
-     "date": "2026-12-04",
-     "ids": [
-      "tortilha",
-      "katsu-porco"
-     ]
-    },
     {
      "date": "2026-12-05",
      "ids": [
@@ -23933,6 +23825,13 @@
      "ids": [
       "bulgogi",
       "teriyaki-salmao"
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "ids": [
+      "almondegas",
+      "pad-thai"
      ]
     }
    ],
@@ -24688,7 +24587,7 @@
     }
    ],
    "check": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "result": "sem-folheto"
    },
    "plan": [],
@@ -24810,196 +24709,167 @@
    ],
    "recipes": [
     {
-     "id": "frango-agridoce",
+     "id": "almondegas",
      "slot": 1,
      "meal": "Almoço",
-     "name": "Frango Agridoce com Arroz Chau-chau",
-     "original": "糖醋鸡 (Frango Agridoce)",
-     "cuisine": "Chinesa",
-     "description": "Frango crocante em molho agridoce com pimento e ananás, com arroz salteado.",
+     "name": "Almôndegas em Molho de Tomate com Arroz",
+     "original": "Almôndegas",
+     "cuisine": "Portuguesa",
+     "description": "Bolinhas de carne temperadas, estufadas em molho de tomate, com arroz branco.",
      "servings": "4 pessoas",
-     "time": "45 min",
+     "time": "50 min",
      "difficulty": "Fácil",
      "veg": false,
      "allergens": [
-      "soja",
-      "ovos",
-      "gluten"
+      "gluten",
+      "ovos"
      ],
-     "est": 3.8,
-     "imgDesc": "Sweet and sour crispy chicken with peppers and pineapple, with fried rice",
-     "mainCost": 1.74,
+     "est": 3.4,
+     "imgDesc": "Meatballs in tomato sauce served with white rice and parsley",
+     "mainCost": 9.31,
      "ingredients": [
       {
-       "item": "Peito de frango em cubos",
+       "item": "Carne picada",
        "qty": "700 g",
-       "price": 2.49,
+       "price": 13.3,
        "per": "kg",
        "amount": 0.7,
-       "label": "2,49 € (kg)",
-       "note": "folheto: Pernas de Frango com Costa",
-       "promoId": "pernas-de-frango-com-costa"
+       "label": "3,99 € (300 g embalagem)",
+       "note": "folheto: Hambúrgueres de Bovino com Queijo e Bacon",
+       "promoId": "hamburgueres-de-bovino-com-queijo-e-bacon"
       },
       {
-       "item": "Arroz",
+       "item": "Arroz branco",
        "qty": "300 g"
       },
       {
-       "item": "Ovos",
-       "qty": "3"
+       "item": "Pão duro",
+       "qty": "2 fatias"
       },
       {
-       "item": "Fécula de milho",
-       "qty": "5 c. sopa"
+       "item": "Leite",
+       "qty": "100 ml"
       },
       {
-       "item": "Pimento",
+       "item": "Ovo",
        "qty": "1"
       },
       {
        "item": "Cebola",
-       "qty": "1"
+       "qty": "2"
       },
       {
-       "item": "Ananás em calda",
-       "qty": "150 g"
+       "item": "Alho",
+       "qty": "3 dentes"
       },
       {
-       "item": "Vinagre",
+       "item": "Tomate pelado",
+       "qty": "400 g"
+      },
+      {
+       "item": "Salsa",
+       "qty": "1 molho"
+      },
+      {
+       "item": "Azeite",
        "qty": "3 c. sopa"
       },
       {
-       "item": "Ketchup",
-       "qty": "4 c. sopa"
-      },
-      {
-       "item": "Açúcar",
-       "qty": "3 c. sopa"
-      },
-      {
-       "item": "Molho de soja",
-       "qty": "2 c. sopa"
-      },
-      {
-       "item": "Óleo",
-       "qty": "300 ml"
+       "item": "Noz-moscada",
+       "qty": "1 pitada"
       }
      ],
      "steps": [
-      "Passe o frango por ovo e fécula e frite em óleo quente 5 a 6 min até dourar.",
-      "Misture vinagre, ketchup, açúcar, soja e água com fécula para o molho.",
-      "Salteie pimento e cebola 3 min; junte o molho e deixe engrossar.",
-      "Envolva o frango no molho.",
-      "Cozinhe o arroz, salteie com ovo mexido, soja e cebolinho.",
-      "Sirva o frango com arroz.",
-      "Dica do chef: Sirva logo após envolver no molho para manter o crocante."
+      "Demolhe o pão no leite e esprema.",
+      "Misture carne, pão, ovo, metade da cebola ralada, alho, salsa, sal, pimenta e noz-moscada.",
+      "Forme bolinhas do tamanho de uma noz.",
+      "Refogue o resto da cebola, junte o tomate pelado e cozinhe 10 min.",
+      "Junte as almôndegas ao molho e cozinhe tapadas em lume brando 20 min.",
+      "Sirva com arroz branco cozido (18 min).",
+      "Dica do chef: Molhe as mãos para modelar as bolinhas sem que se colem."
      ],
-     "imageQuery": "糖醋鸡 (Frango Agridoce) Chinesa",
-     "compare": [
-      {
-       "market": "Aldi",
-       "product": "Pernas de Frango com Costa",
-       "price": 2.49,
-       "per": "kg",
-       "total": 1.74,
-       "promoId": "pernas-de-frango-com-costa"
-      },
-      {
-       "market": "Continente",
-       "product": "Perna de Frango em Vácuo Continente",
-       "price": 2.99,
-       "per": "kg",
-       "total": 2.09,
-       "promoId": "perna-de-frango-em-vacuo-continente"
-      }
-     ],
-     "image": "/meals/lib-frango-agridoce-51f04a89.webp",
+     "imageQuery": "Almôndegas Portuguesa",
+     "image": "/meals/lib-almondegas-e55e1b5f.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
      }
     },
     {
-     "id": "tacos-porco",
+     "id": "teriyaki-salmao",
      "slot": 2,
      "meal": "Jantar",
-     "name": "Tacos de Porco com Salsa Fresca",
-     "original": "Tacos de Carnitas",
-     "cuisine": "Mexicana",
-     "description": "Porco desfiado e crocante em tortilhas de milho, com cebola roxa, coentros e lima.",
+     "name": "Salmão Teriyaki com Arroz",
+     "original": "鮭の照り焼き (Sake no Teriyaki)",
+     "cuisine": "Japonesa",
+     "description": "Salmão glaceado em molho teriyaki, com arroz japonês e legumes ao vapor.",
      "servings": "4 pessoas",
-     "time": "50 min",
+     "time": "30 min",
      "difficulty": "Fácil",
      "veg": false,
      "allergens": [
+      "peixe",
+      "soja",
       "gluten"
      ],
-     "est": 8,
-     "imgDesc": "Pulled pork carnitas tacos on corn tortillas with fresh salsa, red onion, cilantro, lime and avocado",
-     "mainCost": 2.23,
+     "est": 2.8,
+     "imgDesc": "Teriyaki glazed salmon fillet with sushi rice, broccoli and sesame seeds",
+     "mainCost": 23.94,
      "ingredients": [
       {
-       "item": "Porco em pedaços",
-       "qty": "800 g",
-       "price": 2.79,
+       "item": "Lombos de salmão",
+       "qty": "600 g",
+       "price": 39.9,
        "per": "kg",
-       "amount": 0.8,
-       "label": "2,79 € (Kg)",
-       "note": "folheto: Pernil de Porco",
-       "promoId": "pernil-de-porco"
+       "amount": 0.6,
+       "label": "3,99 € (100 g unidade)",
+       "note": "folheto: Salmão Fumado em Fatias Longas",
+       "promoId": "salmao-fumado-em-fatias-longas"
       },
       {
-       "item": "Tortilhas",
-       "qty": "12"
+       "item": "Arroz de sushi",
+       "qty": "300 g"
       },
       {
-       "item": "Cebola roxa",
-       "qty": "1"
+       "item": "Molho de soja",
+       "qty": "4 c. sopa"
       },
       {
-       "item": "Coentros",
-       "qty": "1 molho"
+       "item": "Mirin ou vinho branco",
+       "qty": "3 c. sopa"
       },
       {
-       "item": "Lima",
-       "qty": "2"
+       "item": "Açúcar",
+       "qty": "1 c. sopa"
       },
       {
-       "item": "Cominhos",
+       "item": "Gengibre",
        "qty": "1 c. chá"
       },
       {
-       "item": "Orégãos",
-       "qty": "1 c. chá"
+       "item": "Brócolos",
+       "qty": "300 g"
       },
       {
-       "item": "Laranja",
-       "qty": "1"
+       "item": "Sementes de sésamo",
+       "qty": "1 c. sopa"
       },
       {
-       "item": "Tomate",
-       "qty": "3"
-      },
-      {
-       "item": "Abacate",
-       "qty": "1"
-      },
-      {
-       "item": "Azeite",
-       "qty": "2 c. sopa"
+       "item": "Óleo",
+       "qty": "1 c. sopa"
       }
      ],
      "steps": [
-      "Tempere o porco com sal, cominhos, orégãos e sumo de laranja.",
-      "Cozinhe em lume brando, tapado, 40 min.",
-      "Desfie e doure numa frigideira com azeite até ficar crocante nas pontas.",
-      "Prepare a salsa com tomate, cebola, coentros, lima e sal.",
-      "Aqueça as tortilhas.",
-      "Monte os tacos e sirva com abacate e lima.",
-      "Dica do chef: Doure a carne no fim para ficar crocante."
+      "Cozinhe o arroz de sushi segundo as instruções.",
+      "Misture soja, mirin, açúcar e gengibre.",
+      "Doure o salmão em óleo, 3 min por lado.",
+      "Junte o molho e cozinhe 3 min, regando até glacear.",
+      "Cozinhe os brócolos ao vapor 4 min.",
+      "Sirva sobre arroz com sésamo.",
+      "Dica do chef: Regue o salmão várias vezes com o molho para ficar brilhante."
      ],
-     "imageQuery": "Tacos de Carnitas Mexicana",
-     "image": "/meals/lib-tacos-porco-f8bb3168.webp",
+     "imageQuery": "鮭の照り焼き (Sake no Teriyaki) Japonesa",
+     "image": "/meals/lib-teriyaki-salmao-e23cd147.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
@@ -25846,215 +25716,38 @@
      "per": "un",
      "label": "Vaso",
      "note": "folheto oficial"
+    },
+    {
+     "id": "despertador-gaming",
+     "name": "Despertador Gaming",
+     "price": 9.99,
+     "per": "un",
+     "label": "unidade",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "barra-de-som-bluetooth",
+     "name": "Barra de Som Bluetooth",
+     "price": 17.99,
+     "per": "un",
+     "label": "unidade",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "projector-led-hd",
+     "name": "Projector LED HD",
+     "price": 49.99,
+     "per": "un",
+     "label": "unidade",
+     "note": "folheto oficial"
     }
    ],
    "check": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "result": "sem-novo"
    },
    "readVersion": 3,
    "plan": [
-    {
-     "date": "2026-12-18",
-     "recipes": [
-      {
-       "id": "frango-agridoce",
-       "slot": 1,
-       "meal": "Almoço",
-       "name": "Frango Agridoce com Arroz Chau-chau",
-       "original": "糖醋鸡 (Frango Agridoce)",
-       "cuisine": "Chinesa",
-       "description": "Frango crocante em molho agridoce com pimento e ananás, com arroz salteado.",
-       "servings": "4 pessoas",
-       "time": "45 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "soja",
-        "ovos",
-        "gluten"
-       ],
-       "est": 3.8,
-       "imgDesc": "Sweet and sour crispy chicken with peppers and pineapple, with fried rice",
-       "mainCost": 1.74,
-       "ingredients": [
-        {
-         "item": "Peito de frango em cubos",
-         "qty": "700 g",
-         "price": 2.49,
-         "per": "kg",
-         "amount": 0.7,
-         "label": "2,49 € (kg)",
-         "note": "folheto: Pernas de Frango com Costa",
-         "promoId": "pernas-de-frango-com-costa"
-        },
-        {
-         "item": "Arroz",
-         "qty": "300 g"
-        },
-        {
-         "item": "Ovos",
-         "qty": "3"
-        },
-        {
-         "item": "Fécula de milho",
-         "qty": "5 c. sopa"
-        },
-        {
-         "item": "Pimento",
-         "qty": "1"
-        },
-        {
-         "item": "Cebola",
-         "qty": "1"
-        },
-        {
-         "item": "Ananás em calda",
-         "qty": "150 g"
-        },
-        {
-         "item": "Vinagre",
-         "qty": "3 c. sopa"
-        },
-        {
-         "item": "Ketchup",
-         "qty": "4 c. sopa"
-        },
-        {
-         "item": "Açúcar",
-         "qty": "3 c. sopa"
-        },
-        {
-         "item": "Molho de soja",
-         "qty": "2 c. sopa"
-        },
-        {
-         "item": "Óleo",
-         "qty": "300 ml"
-        }
-       ],
-       "steps": [
-        "Passe o frango por ovo e fécula e frite em óleo quente 5 a 6 min até dourar.",
-        "Misture vinagre, ketchup, açúcar, soja e água com fécula para o molho.",
-        "Salteie pimento e cebola 3 min; junte o molho e deixe engrossar.",
-        "Envolva o frango no molho.",
-        "Cozinhe o arroz, salteie com ovo mexido, soja e cebolinho.",
-        "Sirva o frango com arroz.",
-        "Dica do chef: Sirva logo após envolver no molho para manter o crocante."
-       ],
-       "imageQuery": "糖醋鸡 (Frango Agridoce) Chinesa",
-       "compare": [
-        {
-         "market": "Aldi",
-         "product": "Pernas de Frango com Costa",
-         "price": 2.49,
-         "per": "kg",
-         "total": 1.74,
-         "promoId": "pernas-de-frango-com-costa"
-        },
-        {
-         "market": "Continente",
-         "product": "Perna de Frango em Vácuo Continente",
-         "price": 2.99,
-         "per": "kg",
-         "total": 2.09,
-         "promoId": "perna-de-frango-em-vacuo-continente"
-        }
-       ],
-       "image": "/meals/lib-frango-agridoce-51f04a89.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      },
-      {
-       "id": "tacos-porco",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Tacos de Porco com Salsa Fresca",
-       "original": "Tacos de Carnitas",
-       "cuisine": "Mexicana",
-       "description": "Porco desfiado e crocante em tortilhas de milho, com cebola roxa, coentros e lima.",
-       "servings": "4 pessoas",
-       "time": "50 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "gluten"
-       ],
-       "est": 8,
-       "imgDesc": "Pulled pork carnitas tacos on corn tortillas with fresh salsa, red onion, cilantro, lime and avocado",
-       "mainCost": 2.23,
-       "ingredients": [
-        {
-         "item": "Porco em pedaços",
-         "qty": "800 g",
-         "price": 2.79,
-         "per": "kg",
-         "amount": 0.8,
-         "label": "2,79 € (Kg)",
-         "note": "folheto: Pernil de Porco",
-         "promoId": "pernil-de-porco"
-        },
-        {
-         "item": "Tortilhas",
-         "qty": "12"
-        },
-        {
-         "item": "Cebola roxa",
-         "qty": "1"
-        },
-        {
-         "item": "Coentros",
-         "qty": "1 molho"
-        },
-        {
-         "item": "Lima",
-         "qty": "2"
-        },
-        {
-         "item": "Cominhos",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Orégãos",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Laranja",
-         "qty": "1"
-        },
-        {
-         "item": "Tomate",
-         "qty": "3"
-        },
-        {
-         "item": "Abacate",
-         "qty": "1"
-        },
-        {
-         "item": "Azeite",
-         "qty": "2 c. sopa"
-        }
-       ],
-       "steps": [
-        "Tempere o porco com sal, cominhos, orégãos e sumo de laranja.",
-        "Cozinhe em lume brando, tapado, 40 min.",
-        "Desfie e doure numa frigideira com azeite até ficar crocante nas pontas.",
-        "Prepare a salsa com tomate, cebola, coentros, lima e sal.",
-        "Aqueça as tortilhas.",
-        "Monte os tacos e sirva com abacate e lima.",
-        "Dica do chef: Doure a carne no fim para ficar crocante."
-       ],
-       "imageQuery": "Tacos de Carnitas Mexicana",
-       "image": "/meals/lib-tacos-porco-f8bb3168.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      }
-     ]
-    },
     {
      "date": "2026-12-19",
      "recipes": [
@@ -26411,13 +26104,6 @@
    ],
    "hist": [
     {
-     "date": "2026-12-04",
-     "ids": [
-      "kebab-frango",
-      "tacos-porco"
-     ]
-    },
-    {
      "date": "2026-12-05",
      "ids": [
       "strogonoff",
@@ -26506,6 +26192,13 @@
      "ids": [
       "frango-agridoce",
       "tacos-porco"
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "ids": [
+      "almondegas",
+      "teriyaki-salmao"
      ]
     }
    ],
@@ -26990,7 +26683,7 @@
     }
    ],
    "check": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "result": "sem-folheto"
    },
    "plan": [],
@@ -27434,141 +27127,128 @@
    }
   },
   {
-   "id": "bacalhau-bras",
-   "name": "Bacalhau à Brás",
-   "cuisine": "Portuguesa",
-   "original": "Bacalhau à Brás",
+   "id": "gyros-porco",
+   "name": "Gyros de Porco no Pão Pita",
+   "cuisine": "Grega",
+   "original": "Γύρος (Gyros)",
    "rows": [
     {
      "market": "Continente",
-     "product": "Lombos de Bacalhau sem Espinhas Sublime Riberalves",
-     "price": 14.99,
+     "product": "Rojões de Porco Continente",
+     "price": 4.99,
      "per": "kg",
-     "total": 8.99,
-     "promoId": "lombos-de-bacalhau-sem-espinhas-sublime-riberalves"
+     "total": 3.49,
+     "promoId": "rojoes-de-porco-continente"
     },
     {
      "market": "Pingo Doce",
-     "product": "Supremas bacalhau ponto de sal pd 360g",
-     "price": 18.86,
+     "product": "Porções pescada do cabo pescanova 700g",
+     "price": 11.27,
      "per": "kg",
-     "total": 11.32,
-     "promoId": "supremas-bacalhau-ponto-de-sal-pd-360g"
-    },
-    {
-     "market": "Aldi",
-     "product": "Lombo de Bacalhau",
-     "price": 19.15,
-     "per": "kg",
-     "total": 11.49,
-     "promoId": "lombo-de-bacalhau"
+     "total": 7.89,
+     "promoId": "porcoes-pescada-do-cabo-pescanova-700g"
     }
    ],
    "market": "Continente",
    "recipe": {
-    "id": "bacalhau-bras",
+    "id": "gyros-porco",
     "slot": 2,
     "meal": "Jantar",
-    "name": "Bacalhau à Brás",
-    "original": "Bacalhau à Brás",
-    "cuisine": "Portuguesa",
-    "description": "O clássico lisboeta: bacalhau desfiado, batata palha dourada e ovos cremosos, servido com azeitonas e salsa.",
+    "name": "Gyros de Porco no Pão Pita",
+    "original": "Γύρος (Gyros)",
+    "cuisine": "Grega",
+    "description": "Tiras de porco temperadas e salteadas em pita com tzatziki, tomate e batata frita.",
     "servings": "4 pessoas",
     "time": "40 min",
-    "difficulty": "Média",
+    "difficulty": "Fácil",
     "veg": false,
     "allergens": [
-     "peixe",
-     "ovos"
+     "lactose",
+     "gluten"
     ],
-    "est": 4.55,
-    "imgDesc": "Bacalhau à Brás, Portuguese shredded salt cod with egg and thin straw fries, black olives and parsley, served on a white plate",
-    "mainCost": 8.99,
+    "est": 5.55,
+    "imgDesc": "Pork gyros in pita bread with tzatziki, tomato, red onion and french fries",
+    "mainCost": 3.49,
     "ingredients": [
      {
-      "item": "Bacalhau demolhado e desfiado",
-      "qty": "600 g",
-      "price": 14.99,
+      "item": "Porco em tiras",
+      "qty": "700 g",
+      "price": 4.99,
       "per": "kg",
-      "amount": 0.6,
-      "note": "folheto: Lombos de Bacalhau sem Espinhas Sublime Riberalves",
-      "promoId": "lombos-de-bacalhau-sem-espinhas-sublime-riberalves"
+      "amount": 0.7,
+      "note": "folheto: Rojões de Porco Continente",
+      "promoId": "rojoes-de-porco-continente"
      },
      {
-      "item": "Batata palha",
-      "qty": "200 g"
+      "item": "Pães pita",
+      "qty": "4"
      },
      {
-      "item": "Ovos",
-      "qty": "6"
+      "item": "Iogurte grego",
+      "qty": "250 g"
      },
      {
-      "item": "Cebola",
-      "qty": "2 grandes"
+      "item": "Pepino",
+      "qty": "1/2"
      },
      {
       "item": "Alho",
       "qty": "3 dentes"
      },
      {
+      "item": "Orégãos",
+      "qty": "1 c. sopa"
+     },
+     {
+      "item": "Paprika",
+      "qty": "1 c. chá"
+     },
+     {
+      "item": "Tomate",
+      "qty": "2"
+     },
+     {
+      "item": "Cebola roxa",
+      "qty": "1"
+     },
+     {
+      "item": "Batata frita",
+      "qty": "500 g"
+     },
+     {
       "item": "Azeite",
-      "qty": "5 c. sopa"
-     },
-     {
-      "item": "Salsa picada",
-      "qty": "2 c. sopa"
-     },
-     {
-      "item": "Azeitonas pretas",
-      "qty": "12"
-     },
-     {
-      "item": "Pimenta",
-      "qty": "a gosto"
-     },
-     {
-      "item": "Salada de alface e tomate (acompanhamento)",
-      "qty": "1 prato"
+      "qty": "3 c. sopa"
      }
     ],
     "steps": [
-     "Demolhe o bacalhau com antecedência (48 h, mudando a água) e desfie-o em lascas, retirando peles e espinhas.",
-     "Corte a cebola em tiras finas e o alho em lâminas.",
-     "Numa frigideira larga, aqueça o azeite em lume médio e refogue a cebola e o alho 8 a 10 min, até ficarem macios e translúcidos, sem escurecer.",
-     "Junte o bacalhau e mexa 5 min para aquecer e libertar sabor.",
-     "Bata os ovos com pimenta, junte à frigideira e mexa em lume brando 2 a 3 min, só até ficarem cremosos (devem ficar húmidos, não secos).",
-     "Retire do lume, envolva a batata palha e rectifique o sal só no fim (o bacalhau já salga).",
-     "Sirva polvilhado com salsa e azeitonas, com uma salada de alface e tomate ao lado.",
-     "Dica do chef: Junte a batata palha mesmo no fim para se manter estaladiça."
+     "Corte o porco em tiras finas e tempere com orégãos, paprika, alho, sal e azeite, 30 min.",
+     "Faça um molho de iogurte com pepino e alho.",
+     "Salteie o porco em frigideira muito quente, em duas vezes, 6 min.",
+     "Aqueça as pitas.",
+     "Recheie com porco, tomate, cebola, batata frita e molho.",
+     "Sirva de imediato.",
+     "Dica do chef: Frigideira muito quente: a carne deve dourar, não cozer."
     ],
-    "imageQuery": "Bacalhau à Brás Portuguesa",
+    "imageQuery": "Γύρος (Gyros) Grega",
     "compare": [
      {
       "market": "Continente",
-      "product": "Lombos de Bacalhau sem Espinhas Sublime Riberalves",
-      "price": 14.99,
+      "product": "Rojões de Porco Continente",
+      "price": 4.99,
       "per": "kg",
-      "total": 8.99,
-      "promoId": "lombos-de-bacalhau-sem-espinhas-sublime-riberalves"
+      "total": 3.49,
+      "promoId": "rojoes-de-porco-continente"
      },
      {
       "market": "Pingo Doce",
-      "product": "Supremas bacalhau ponto de sal pd 360g",
-      "price": 18.86,
+      "product": "Porções pescada do cabo pescanova 700g",
+      "price": 11.27,
       "per": "kg",
-      "total": 11.32,
-      "promoId": "supremas-bacalhau-ponto-de-sal-pd-360g"
-     },
-     {
-      "market": "Aldi",
-      "product": "Lombo de Bacalhau",
-      "price": 19.15,
-      "per": "kg",
-      "total": 11.49,
-      "promoId": "lombo-de-bacalhau"
+      "total": 7.89,
+      "promoId": "porcoes-pescada-do-cabo-pescanova-700g"
      }
     ],
-    "image": "/meals/lib-bacalhau-bras-19e4792f.webp",
+    "image": "/meals/lib-gyros-porco-886aaec4.webp",
     "imageCredit": {
      "name": "Imagem gerada por IA",
      "url": ""
