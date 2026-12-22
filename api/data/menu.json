@@ -1,191 +1,186 @@
 {
- "updatedAt": "2026-12-21T11:41:10.458Z",
+ "updatedAt": "2026-12-22T11:21:33.455Z",
  "markets": [
   {
    "name": "Continente",
    "from": "2026-12-15",
-   "to": "2026-12-21",
-   "flyer": "Folheto 15/12–21/12",
+   "to": "2026-12-25",
+   "flyer": "Folheto 15/12–25/12",
    "sources": [
     {
-     "title": "Continente — Semanal: Melhor do que perfeito, é o Natal ao nosso jeito",
+     "title": "Continente — ras. Folhetos Semanais Semanal: Melhor do que perfeito, é o Natal ao nosso jeito",
      "url": "https://folhetos.continente.pt/2026/12/semanal-51-hh56/"
-    },
-    {
-     "title": "Continente — Folhetos Semanais Fim de Semana",
-     "url": "https://folhetos.continente.pt/2026/12/fim-de-semana-s51-wv11/"
     }
    ],
    "recipes": [
     {
-     "id": "cogumelos-ovo",
+     "id": "bulgogi",
      "slot": 1,
      "meal": "Almoço",
-     "name": "Cogumelos Salteados com Alho e Ovo Estrelado",
-     "original": "Cogumelos Salteados",
-     "cuisine": "Portuguesa",
-     "description": "Cogumelos dourados com alho e salsa, com ovo estrelado e pão tostado.",
+     "name": "Bulgogi com Arroz e Pickles",
+     "original": "불고기 (Bulgogi)",
+     "cuisine": "Coreana",
+     "description": "Carne em fatias finas marinada em soja, pera e alho, salteada e servida com arroz.",
      "servings": "4 pessoas",
-     "time": "25 min",
+     "time": "40 min",
      "difficulty": "Fácil",
-     "veg": true,
+     "veg": false,
      "allergens": [
-      "ovos"
+      "soja",
+      "frutos-secos"
      ],
-     "est": 4.25,
-     "imgDesc": "Sautéed garlic mushrooms on toasted bread with a fried egg and arugula salad",
-     "mainCost": 0.89,
+     "est": 3.2,
+     "imgDesc": "Korean bulgogi beef with steamed rice, cucumber pickles and lettuce leaves",
+     "mainCost": 2.15,
      "ingredients": [
       {
-       "item": "Cogumelos laminados",
+       "item": "Carne em fatias finas",
        "qty": "600 g",
-       "price": 1.49,
+       "price": 3.59,
        "per": "kg",
        "amount": 0.6,
-       "note": "folheto: Cogumelo Branco Fresco Continente",
-       "promoId": "cogumelo-branco-fresco-continente"
+       "note": "folheto: Lombo Extra Noel",
+       "promoId": "lombo-extra-noel"
       },
       {
-       "item": "Ovos",
-       "qty": "4"
+       "item": "Arroz",
+       "qty": "300 g"
+      },
+      {
+       "item": "Molho de soja",
+       "qty": "5 c. sopa"
+      },
+      {
+       "item": "Açúcar",
+       "qty": "2 c. sopa"
       },
       {
        "item": "Alho",
        "qty": "4 dentes"
       },
       {
-       "item": "Salsa",
-       "qty": "1 molho"
-      },
-      {
-       "item": "Pão rústico",
-       "qty": "4 fatias"
-      },
-      {
-       "item": "Azeite",
-       "qty": "5 c. sopa"
-      },
-      {
-       "item": "Limão",
+       "item": "Pera",
        "qty": "1/2"
       },
       {
-       "item": "Salada de rúcula",
-       "qty": "1 prato"
+       "item": "Óleo de sésamo",
+       "qty": "1 c. sopa"
+      },
+      {
+       "item": "Cebolinho",
+       "qty": "4"
+      },
+      {
+       "item": "Sementes de sésamo",
+       "qty": "1 c. sopa"
+      },
+      {
+       "item": "Pepino",
+       "qty": "1"
+      },
+      {
+       "item": "Vinagre",
+       "qty": "2 c. sopa"
+      },
+      {
+       "item": "Alface",
+       "qty": "8 folhas"
       }
      ],
      "steps": [
-      "Limpe os cogumelos com um pano húmido e lamine.",
-      "Aqueça uma frigideira larga sem gordura, em lume forte, e salteie os cogumelos em duas vezes, sem encher, 5 min até dourar.",
-      "Junte azeite e alho laminado e salteie 1 min.",
-      "Tempere com sal, pimenta, limão e salsa picada.",
-      "Estrele os ovos em azeite.",
-      "Sirva os cogumelos sobre pão tostado, com o ovo por cima e salada de rúcula.",
-      "Dica do chef: Não lave os cogumelos em água: absorvem-na e não douram."
+      "Triture a pera com alho, soja, açúcar e óleo de sésamo para a marinada.",
+      "Marine as fatias finas de carne 1 hora (ou mais).",
+      "Prepare pickles: pepino em rodelas com vinagre, açúcar e sal.",
+      "Cozinhe o arroz.",
+      "Salteie a carne em frigideira muito quente, em duas vezes, 3 min.",
+      "Sirva com arroz, pickles, alface (para enrolar) e sésamo.",
+      "Dica do chef: A pera amacia a carne e equilibra o sabor."
      ],
-     "imageQuery": "Cogumelos Salteados Portuguesa",
-     "image": "/meals/lib-cogumelos-ovo-6ed96bfc.webp",
+     "imageQuery": "불고기 (Bulgogi) Coreana",
+     "image": "/meals/lib-bulgogi-31bfb9d6.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
      }
     },
     {
-     "id": "frango-parmegiana",
+     "id": "hamburguer",
      "slot": 2,
      "meal": "Jantar",
-     "name": "Frango à Parmegiana com Esparguete",
-     "original": "Pollo alla Parmigiana",
-     "cuisine": "Italiana",
-     "description": "Peito de frango panado, coberto de molho de tomate e queijo derretido.",
+     "name": "Hambúrguer Caseiro com Batata Frita",
+     "original": "Classic Cheeseburger",
+     "cuisine": "Americana",
+     "description": "Hambúrguer sumarento com queijo derretido, no pão tostado, com batata frita.",
      "servings": "4 pessoas",
-     "time": "50 min",
+     "time": "35 min",
      "difficulty": "Fácil",
      "veg": false,
      "allergens": [
       "gluten",
-      "ovos",
-      "lactose"
+      "lactose",
+      "ovos"
      ],
-     "est": 5.1,
-     "imgDesc": "Chicken parmigiana, breaded chicken breast with tomato sauce and melted mozzarella, with spaghetti",
-     "mainCost": 1.74,
+     "est": 5.25,
+     "imgDesc": "Homemade cheeseburger in a toasted bun with lettuce, tomato and pickles, with french fries",
+     "mainCost": 2.99,
      "ingredients": [
       {
-       "item": "Peito de frango",
+       "item": "Carne picada",
        "qty": "700 g",
-       "price": 2.49,
-       "per": "kg",
-       "amount": 0.7,
-       "note": "folheto: Frango Inteiro com Miúdos Continente",
-       "promoId": "frango-inteiro-com-miudos-continente"
+       "price": 2.99,
+       "per": "un",
+       "amount": 1,
+       "note": "folheto: Hambúrguer de Pescada Capitão Iglo",
+       "promoId": "hamburguer-de-pescada-capitao-iglo"
       },
       {
-       "item": "Esparguete",
-       "qty": "350 g"
+       "item": "Pão de hambúrguer",
+       "qty": "4"
       },
       {
-       "item": "Pão ralado",
-       "qty": "120 g"
+       "item": "Queijo cheddar",
+       "qty": "4 fatias"
       },
       {
-       "item": "Ovos",
-       "qty": "2"
+       "item": "Alface",
+       "qty": "4 folhas"
       },
       {
-       "item": "Farinha",
-       "qty": "4 c. sopa"
+       "item": "Tomate",
+       "qty": "1"
       },
       {
-       "item": "Molho de tomate",
-       "qty": "400 g"
+       "item": "Cebola",
+       "qty": "1"
       },
       {
-       "item": "Mozzarella",
-       "qty": "200 g"
+       "item": "Pickles",
+       "qty": "8 rodelas"
       },
       {
-       "item": "Parmesão",
-       "qty": "40 g"
+       "item": "Ketchup e mostarda",
+       "qty": "a gosto"
       },
       {
-       "item": "Azeite",
-       "qty": "5 c. sopa"
+       "item": "Batata",
+       "qty": "800 g"
       },
       {
-       "item": "Manjericão",
-       "qty": "algumas folhas"
+       "item": "Óleo para fritar",
+       "qty": "400 ml"
       }
      ],
      "steps": [
-      "Corte o frango em bifes finos e bata levemente com um martelo.",
-      "Passe por farinha, ovo batido e pão ralado com parmesão.",
-      "Frite em azeite 3 min de cada lado, até dourar.",
-      "Pré-aqueça o forno a 200 ºC. Disponha os bifes num tabuleiro, cubra com molho de tomate e mozzarella.",
-      "Gratine 12 a 15 min.",
-      "Cozinhe o esparguete al dente e sirva com o frango e manjericão.",
-      "Dica do chef: Pressione bem o pão ralado para que fique colado."
+      "Tempere a carne com sal e pimenta e forme 4 hambúrgueres.",
+      "Grelhe em frigideira muito quente 3 a 4 min por lado.",
+      "Coloque queijo no último minuto e tape.",
+      "Toste os pães.",
+      "Frite a batata em palitos.",
+      "Monte com alface, tomate, cebola, pickles e molhos.",
+      "Dica do chef: Não pressione o hambúrguer na frigideira."
      ],
-     "imageQuery": "Pollo alla Parmigiana Italiana",
-     "compare": [
-      {
-       "market": "Continente",
-       "product": "Frango Inteiro com Miúdos Continente",
-       "price": 2.49,
-       "per": "kg",
-       "total": 1.74,
-       "promoId": "frango-inteiro-com-miudos-continente"
-      },
-      {
-       "market": "Aldi",
-       "product": "Frango Campestre com Miúdos",
-       "price": 4.49,
-       "per": "kg",
-       "total": 3.14,
-       "promoId": "frango-campestre-com-miudos"
-      }
-     ],
-     "image": "/meals/lib-frango-parmegiana-cec0b18c.webp",
+     "imageQuery": "Classic Cheeseburger Americana",
+     "image": "/meals/lib-hamburguer-b26ea0f0.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
@@ -224,7 +219,7 @@
     {
      "id": "the-famous-grouse-whisky-scotch",
      "name": "The Famous Grouse Whisky Scotch",
-     "price": 13.99,
+     "price": 14.19,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -336,7 +331,7 @@
     {
      "id": "abacaxi-continente",
      "name": "Abacaxi Continente",
-     "price": 0.99,
+     "price": 1.26,
      "per": "kg",
      "note": "folheto oficial"
     },
@@ -420,7 +415,7 @@
     {
      "id": "bacalhau-desfiado-12-meses-de-cura-msc-congelado-riberalves",
      "name": "Bacalhau Desfiado 12 Meses de Cura MSC Congelado Riberalves",
-     "price": 9.29,
+     "price": 10.79,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -455,21 +450,21 @@
     {
      "id": "caldeirada-de-bacalhau-msc-congelado-riberalves",
      "name": "Caldeirada de Bacalhau MSC Congelado Riberalves",
-     "price": 6.39,
+     "price": 6.59,
      "per": "un",
      "note": "folheto oficial"
     },
     {
      "id": "caras-de-bacalhau-ultracongelado-riberalves",
      "name": "Caras de Bacalhau Ultracongelado Riberalves",
-     "price": 7.29,
+     "price": 8.29,
      "per": "un",
      "note": "folheto oficial"
     },
     {
      "id": "cachacos-de-bacalhau-12-meses-de-cura-msc-congelado-riberalves",
      "name": "Cachaços de Bacalhau 12 Meses de Cura MSC Congelado Riberalves",
-     "price": 12.89,
+     "price": 13.49,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -490,14 +485,14 @@
     {
      "id": "postas-de-bacalhau-msc-ultracongelado-riberalves",
      "name": "Postas de Bacalhau MSC Ultracongelado Riberalves",
-     "price": 14.79,
+     "price": 16.19,
      "per": "un",
      "note": "folheto oficial"
     },
     {
      "id": "bacalhau-desfiado-9-meses-de-cura-msc-congelado-riberalves",
      "name": "Bacalhau Desfiado 9 Meses de Cura MSC Congelado Riberalves",
-     "price": 8.39,
+     "price": 9.39,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -525,7 +520,7 @@
     {
      "id": "linguas-de-bacalhau-12-meses-de-cura-congelado-riberalves",
      "name": "Línguas de Bacalhau 12 Meses de Cura Congelado Riberalves",
-     "price": 11.79,
+     "price": 13.29,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -574,7 +569,7 @@
     {
      "id": "chocos-com-tinta-frescos",
      "name": "Chocos com Tinta Frescos",
-     "price": 9.99,
+     "price": 10.99,
      "per": "kg",
      "note": "folheto oficial"
     },
@@ -623,7 +618,7 @@
     {
      "id": "lombos-de-salmao-asc-ultracongelado-continente",
      "name": "Lombos de Salmão ASC Ultracongelado Continente",
-     "price": 5.99,
+     "price": 10.99,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -1023,7 +1018,7 @@
     {
      "id": "camarao-vannamei-gigante-8-16-ultracongelado-pescanova",
      "name": "Camarão Vannamei Gigante 8/16 Ultracongelado Pescanova",
-     "price": 17.39,
+     "price": 18.99,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -1065,21 +1060,21 @@
     {
      "id": "camarao-vannamei-24-40-ultracongelado-pescanova",
      "name": "Camarão Vannamei 24/40 Ultracongelado Pescanova",
-     "price": 9.79,
+     "price": 10.49,
      "per": "un",
      "note": "folheto oficial"
     },
     {
      "id": "camarao-mocambique-medio-48-64-ultracongelado-pescanova",
      "name": "Camarão Moçambique Médio 48/64 Ultracongelado Pescanova",
-     "price": 14.89,
+     "price": 15.99,
      "per": "un",
      "note": "folheto oficial"
     },
     {
      "id": "preparado-para-mariscada-sem-gluten-ultracongelado-pescanova",
      "name": "Preparado para Mariscada sem Glúten Ultracongelado Pescanova",
-     "price": 8.89,
+     "price": 9.49,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -1107,7 +1102,7 @@
     {
      "id": "miolo-de-camarao-grande-40-60-ultracongelado-pescanova",
      "name": "Miolo de Camarão Grande 40/60 Ultracongelado Pescanova",
-     "price": 3.99,
+     "price": 4.59,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -1205,7 +1200,7 @@
     {
      "id": "couve-portuguesa-penca-continente",
      "name": "Couve Portuguesa / Penca Continente",
-     "price": 1.59,
+     "price": 1.99,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -1779,14 +1774,14 @@
     {
      "id": "queijo-camembert-president",
      "name": "Queijo Camembert Président",
-     "price": 3.85,
+     "price": 4.29,
      "per": "un",
      "note": "folheto oficial"
     },
     {
      "id": "queijo-brie-balcao-president",
      "name": "Queijo Brie Balcão Président",
-     "price": 16.89,
+     "price": 18.79,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -1821,7 +1816,7 @@
     {
      "id": "queijo-brie-gourmet-president",
      "name": "Queijo Brie Gourmet Président",
-     "price": 3.95,
+     "price": 4.39,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -1835,7 +1830,7 @@
     {
      "id": "queijo-brie-president",
      "name": "Queijo Brie Président",
-     "price": 3.75,
+     "price": 4.19,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -1849,7 +1844,7 @@
     {
      "id": "queijo-emmental-president",
      "name": "Queijo Emmental Président",
-     "price": 4.35,
+     "price": 4.85,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -1891,7 +1886,7 @@
     {
      "id": "queijo-tapas-espanholas-president",
      "name": "Queijo Tapas Espanholas Président",
-     "price": 4.94,
+     "price": 5.49,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -4348,7 +4343,7 @@
     {
      "id": "farinha-de-trigo-extra-fina-t65-sem-fermento-nacional",
      "name": "Farinha de Trigo Extra Fina T65 Sem Fermento Nacional",
-     "price": 0.97,
+     "price": 1.49,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -4432,7 +4427,7 @@
     {
      "id": "farinha-de-trigo-t65-sem-fermento-nacional",
      "name": "Farinha de Trigo T65 Sem Fermento Nacional",
-     "price": 0.99,
+     "price": 1.45,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -4544,7 +4539,7 @@
     {
      "id": "mostarda-top-down-paladin",
      "name": "Mostarda Top Down Paladin",
-     "price": 1.46,
+     "price": 1.56,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -4747,7 +4742,7 @@
     {
      "id": "maionese-top-down-sem-gluten-hellmann-s",
      "name": "Maionese Top Down sem Glúten Hellmann's",
-     "price": 3.14,
+     "price": 4.84,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -4768,7 +4763,7 @@
     {
      "id": "maionese-top-down-xxl-paladin",
      "name": "Maionese Top Down XXL Paladin",
-     "price": 2.65,
+     "price": 2.84,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -6756,7 +6751,7 @@
     {
      "id": "tablete-de-chocolate-negro-com-mel-e-amendoas-toblerone",
      "name": "Tablete de Chocolate Negro com Mel e Amêndoas Toblerone",
-     "price": 8.39,
+     "price": 8.99,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -6875,7 +6870,7 @@
     {
      "id": "tablete-de-chocolate-de-leite-com-amendoas-toblerone",
      "name": "Tablete de Chocolate de Leite com Amêndoas Toblerone",
-     "price": 8.39,
+     "price": 8.99,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -8961,7 +8956,7 @@
     {
      "id": "taboadella-jaen-reserva-dao-vinho-tinto",
      "name": "Taboadella Jaen Reserva Dão Vinho Tinto",
-     "price": 14.59,
+     "price": 19.49,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -9003,7 +8998,7 @@
     {
      "id": "herdade-dos-grous-reserva-alentejano-vinho-branco",
      "name": "Herdade dos Grous Reserva Alentejano Vinho Branco",
-     "price": 14.25,
+     "price": 19.99,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -9031,14 +9026,14 @@
     {
      "id": "cartuxa-alentejo-vinho-tinto",
      "name": "Cartuxa Alentejo Vinho Tinto",
-     "price": 16.49,
+     "price": 18.99,
      "per": "un",
      "note": "folheto oficial"
     },
     {
      "id": "soalheiro-alvarinho-vinho-verde-branco",
      "name": "Soalheiro Alvarinho Vinho Verde Branco",
-     "price": 8.99,
+     "price": 11.99,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -9108,7 +9103,7 @@
     {
      "id": "monte-velho-alentejano-vinho-tinto",
      "name": "Monte Velho Alentejano Vinho Tinto",
-     "price": 3.99,
+     "price": 8.99,
      "per": "un",
      "note": "folheto oficial"
     },
@@ -11848,487 +11843,416 @@
      "price": 44.99,
      "per": "un",
      "note": "folheto oficial"
-    },
-    {
-     "id": "maminha-de-bovino",
-     "name": "Maminha de Bovino",
-     "price": 19.99,
-     "per": "kg",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "batata-vermelha-continente",
-     "name": "Batata Vermelha Continente",
-     "price": 1.49,
-     "per": "kg",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "rolo-de-carne-de-porco-com-queijo-e-fiambre-continente",
-     "name": "Rolo de Carne de Porco com Queijo e Fiambre Continente",
-     "price": 7.59,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "cavaco-de-mocambique-congelado",
-     "name": "Cavaco de Moçambique Congelado",
-     "price": 34.99,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "mostarda-top-down-calve",
-     "name": "Mostarda Top Down Calvé",
-     "price": 2.59,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "monte-velho-alentejano-vinho-branco",
-     "name": "Monte Velho Alentejano Vinho Branco",
-     "price": 3.99,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "tentaculos-de-polvo-congelados-continente",
-     "name": "Tentáculos de Polvo Congelados Continente",
-     "price": 17.99,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "polvo-limpo-nacional-ultracongelado-continente",
-     "name": "Polvo Limpo Nacional Ultracongelado Continente",
-     "price": 12.99,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "ameijoa-vietnamita-castanha-congelada",
-     "name": "Amêijoa Vietnamita Castanha Congelada",
-     "price": 4.49,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "bacalhau-crescido-1-noruega-seco",
-     "name": "Bacalhau Crescido 1ª Noruega Seco",
-     "price": 20.99,
-     "per": "kg",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "pernas-de-caranguejo-real-cozidas-congeladas",
-     "name": "Pernas de Caranguejo Real Cozidas Congeladas",
-     "price": 99.99,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "camarao-selvagem-de-madagascar-40-60-congelado",
-     "name": "Camarão Selvagem de Madagáscar 40/60 Congelado",
-     "price": 17.99,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "carabineiro-de-mocambique-congelado",
-     "name": "Carabineiro de Moçambique Congelado",
-     "price": 99.99,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "monte-velho-alentejano-vinho-rose",
-     "name": "Monte Velho Alentejano Vinho Rosé",
-     "price": 3.99,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "camarao-cozido-25-35-fresco",
-     "name": "Camarão Cozido 25/35 Fresco",
-     "price": 11.99,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "camarao-black-tiger-20-30-congelado",
-     "name": "Camarão Black Tiger 20/30 Congelado",
-     "price": 9.99,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "lombos-de-salmao-fresco-continente",
-     "name": "Lombos de Salmão Fresco Continente",
-     "price": 19.99,
-     "per": "kg",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "lichia-continente",
-     "name": "Lichia Continente",
-     "price": 5.09,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "maca-gala-sem-residuos-de-pesticidas-continente",
-     "name": "Maçã Gala Sem Resíduos de Pesticidas Continente",
-     "price": 1.89,
-     "per": "kg",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "escalopes-de-bovino-continente",
-     "name": "Escalopes de Bovino Continente",
-     "price": 17.99,
-     "per": "kg",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "morango-premium-continente",
-     "name": "Morango Premium Continente",
-     "price": 4.99,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "filetes-de-salmao-selvagem-msc-congelado-continente",
-     "name": "Filetes de Salmão Selvagem MSC Congelado Continente",
-     "price": 11.49,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "entrecosto-de-porco-duroc-continente-selecao",
-     "name": "Entrecosto de Porco Duroc Continente Seleção",
-     "price": 6.49,
-     "per": "kg",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "lombo-de-porco-duroc-para-assar-continente-selecao",
-     "name": "Lombo de Porco Duroc para Assar Continente Seleção",
-     "price": 6.49,
-     "per": "kg",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "posta-de-salmao-msc-higienizada-congelada-continente",
-     "name": "Posta de Salmão MSC Higienizada Congelada Continente",
-     "price": 11.99,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "lombos-de-salmao-selvagem-msc-congelado-continente",
-     "name": "Lombos de Salmão Selvagem MSC Congelado Continente",
-     "price": 11.89,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "metades-de-cabrito-balcao-continente",
-     "name": "Metades de Cabrito Balcão Continente",
-     "price": 16.99,
-     "per": "kg",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "rolo-de-carne-de-porco-com-farinheira-continente",
-     "name": "Rolo de Carne de Porco com Farinheira Continente",
-     "price": 7.59,
-     "per": "kg",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "quartos-de-cabrito-balcao-continente",
-     "name": "Quartos de Cabrito Balcão Continente",
-     "price": 16.99,
-     "per": "kg",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "posta-de-salmao-asc-congelado",
-     "name": "Posta de Salmão ASC Congelado",
-     "price": 8.99,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "azeite-virgem-extra-superior-cinco-soldos",
-     "name": "Azeite Virgem Extra Superior Cinco Soldos",
-     "price": 3.99,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "massa-aletria-nacional",
-     "name": "Massa Aletria Nacional",
-     "price": 1.66,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "arroz-agulha-extra-longo-cacarola",
-     "name": "Arroz Agulha Extra Longo Caçarola",
-     "price": 2.63,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "esparguete-a-carbonara-cozinha-continente",
-     "name": "Esparguete à Carbonara Cozinha Continente",
-     "price": 2.99,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "pao-de-lo-cremoso-continente-selecao",
-     "name": "Pão de Ló Cremoso Continente Seleção",
-     "price": 4.99,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "canela-moida-em-frasco-margao",
-     "name": "Canela Moída em Frasco Margão",
-     "price": 1.86,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "pao-rustico-trigo-alentejo-massa-mae-fatiado-continente",
-     "name": "Pão Rústico Trigo Alentejo Massa Mãe Fatiado Continente",
-     "price": 2.19,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "queijo-fresco-para-barrar-matinal",
-     "name": "Queijo Fresco para Barrar Matinal",
-     "price": 2.19,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "bisnaguinha-bauducco",
-     "name": "Bisnaguinha Bauducco",
-     "price": 2.65,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "bombons-de-chocolate-praline-morango-from-the-heart-milka",
-     "name": "Bombons de Chocolate Praliné Morango From The Heart Milka",
-     "price": 3.49,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "panettone-tiramissu-continente",
-     "name": "Panettone Tiramissu Continente",
-     "price": 7.19,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "bombons-de-chocolate-de-leite-favourites-com-biscoff-milka",
-     "name": "Bombons de Chocolate de Leite Favourites com Biscoff Milka",
-     "price": 3.49,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "pao-rustico-centeio-continente",
-     "name": "Pão Rústico Centeio Continente",
-     "price": 2.19,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "queijo-fresco-light-para-barrar-matinal",
-     "name": "Queijo Fresco Light para Barrar Matinal",
-     "price": 2.19,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "azeite-virgem-extra-dop-moura",
-     "name": "Azeite Virgem Extra DOP Moura",
-     "price": 7.89,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "queijo-curado-com-trufa-president",
-     "name": "Queijo Curado com Trufa Président",
-     "price": 5.39,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "farinha-rainha-para-bolos-t55-com-fermento-nacional",
-     "name": "Farinha Rainha para Bolos T55 com Fermento Nacional",
-     "price": 1.13,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "pao-de-forma-bauducco",
-     "name": "Pão de Forma Bauducco",
-     "price": 1.99,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "panettone-pistacio-continente",
-     "name": "Panettone Pistácio Continente",
-     "price": 7.19,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "pao-rustico-mistura-massa-mae-fatiado-continente",
-     "name": "Pão Rústico Mistura Massa Mãe Fatiado Continente",
-     "price": 2.19,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "licor-beirao",
-     "name": "Licor Beirão",
-     "price": 11.99,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "batom-do-cieiro-original-duopack-labello",
-     "name": "Batom do Cieiro Original Duopack Labello",
-     "price": 4.49,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "sidra-com-alcool-em-lata-maca-somersby",
-     "name": "Sidra com Álcool em Lata Maçã Somersby",
-     "price": 1.29,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "batom-do-cieiro-black-berry-labello",
-     "name": "Batom do Cieiro Black Berry Labello",
-     "price": 3.79,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "bebida-energetica-em-lata-gaseificada-red-bull",
-     "name": "Bebida Energética em Lata Gaseificada Red Bull",
-     "price": 6.36,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "murganheira-espumante-tavora-varosa-bruto-rose",
-     "name": "Murganheira Espumante Távora-Varosa Bruto Rosé",
-     "price": 13.29,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "bebida-energetica-em-lata-gaseificada-sem-acucar-red-bull",
-     "name": "Bebida Energética em Lata Gaseificada sem Açúcar Red Bull",
-     "price": 6.36,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "murganheira-super-reserva-espumante-tavora-varosa-bruto-branco",
-     "name": "Murganheira Super Reserva Espumante Távora-Varosa Bruto Branco",
-     "price": 13.29,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "murganheira-super-reserva-espumante-tavora-varosa-meio-seco-branco",
-     "name": "Murganheira Super Reserva Espumante Távora-Varosa Meio Seco Branco",
-     "price": 13.29,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "batom-do-cieiro-original-labello",
-     "name": "Batom do Cieiro Original Labello",
-     "price": 2.99,
-     "per": "un",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "batom-do-cieiro-cereja-labello",
-     "name": "Batom do Cieiro Cereja Labello",
-     "price": 3.79,
-     "per": "un",
-     "note": "folheto oficial"
     }
    ],
    "check": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "result": "sem-novo"
    },
    "readVersion": 3,
    "plan": [
     {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "recipes": [
       {
-       "id": "cogumelos-ovo",
+       "id": "bulgogi",
        "slot": 1,
        "meal": "Almoço",
-       "name": "Cogumelos Salteados com Alho e Ovo Estrelado",
-       "original": "Cogumelos Salteados",
-       "cuisine": "Portuguesa",
-       "description": "Cogumelos dourados com alho e salsa, com ovo estrelado e pão tostado.",
+       "name": "Bulgogi com Arroz e Pickles",
+       "original": "불고기 (Bulgogi)",
+       "cuisine": "Coreana",
+       "description": "Carne em fatias finas marinada em soja, pera e alho, salteada e servida com arroz.",
        "servings": "4 pessoas",
-       "time": "25 min",
+       "time": "40 min",
        "difficulty": "Fácil",
-       "veg": true,
+       "veg": false,
        "allergens": [
-        "ovos"
+        "soja",
+        "frutos-secos"
        ],
-       "est": 4.25,
-       "imgDesc": "Sautéed garlic mushrooms on toasted bread with a fried egg and arugula salad",
-       "mainCost": 0.89,
+       "est": 3.2,
+       "imgDesc": "Korean bulgogi beef with steamed rice, cucumber pickles and lettuce leaves",
+       "mainCost": 2.15,
        "ingredients": [
         {
-         "item": "Cogumelos laminados",
+         "item": "Carne em fatias finas",
          "qty": "600 g",
-         "price": 1.49,
+         "price": 3.59,
          "per": "kg",
          "amount": 0.6,
-         "note": "folheto: Cogumelo Branco Fresco Continente",
-         "promoId": "cogumelo-branco-fresco-continente"
+         "note": "folheto: Lombo Extra Noel",
+         "promoId": "lombo-extra-noel"
         },
         {
-         "item": "Ovos",
-         "qty": "4"
+         "item": "Arroz",
+         "qty": "300 g"
+        },
+        {
+         "item": "Molho de soja",
+         "qty": "5 c. sopa"
+        },
+        {
+         "item": "Açúcar",
+         "qty": "2 c. sopa"
         },
         {
          "item": "Alho",
          "qty": "4 dentes"
         },
         {
-         "item": "Salsa",
-         "qty": "1 molho"
+         "item": "Pera",
+         "qty": "1/2"
         },
         {
-         "item": "Pão rústico",
+         "item": "Óleo de sésamo",
+         "qty": "1 c. sopa"
+        },
+        {
+         "item": "Cebolinho",
+         "qty": "4"
+        },
+        {
+         "item": "Sementes de sésamo",
+         "qty": "1 c. sopa"
+        },
+        {
+         "item": "Pepino",
+         "qty": "1"
+        },
+        {
+         "item": "Vinagre",
+         "qty": "2 c. sopa"
+        },
+        {
+         "item": "Alface",
+         "qty": "8 folhas"
+        }
+       ],
+       "steps": [
+        "Triture a pera com alho, soja, açúcar e óleo de sésamo para a marinada.",
+        "Marine as fatias finas de carne 1 hora (ou mais).",
+        "Prepare pickles: pepino em rodelas com vinagre, açúcar e sal.",
+        "Cozinhe o arroz.",
+        "Salteie a carne em frigideira muito quente, em duas vezes, 3 min.",
+        "Sirva com arroz, pickles, alface (para enrolar) e sésamo.",
+        "Dica do chef: A pera amacia a carne e equilibra o sabor."
+       ],
+       "imageQuery": "불고기 (Bulgogi) Coreana",
+       "image": "/meals/lib-bulgogi-31bfb9d6.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      },
+      {
+       "id": "hamburguer",
+       "slot": 2,
+       "meal": "Jantar",
+       "name": "Hambúrguer Caseiro com Batata Frita",
+       "original": "Classic Cheeseburger",
+       "cuisine": "Americana",
+       "description": "Hambúrguer sumarento com queijo derretido, no pão tostado, com batata frita.",
+       "servings": "4 pessoas",
+       "time": "35 min",
+       "difficulty": "Fácil",
+       "veg": false,
+       "allergens": [
+        "gluten",
+        "lactose",
+        "ovos"
+       ],
+       "est": 5.25,
+       "imgDesc": "Homemade cheeseburger in a toasted bun with lettuce, tomato and pickles, with french fries",
+       "mainCost": 2.99,
+       "ingredients": [
+        {
+         "item": "Carne picada",
+         "qty": "700 g",
+         "price": 2.99,
+         "per": "un",
+         "amount": 1,
+         "note": "folheto: Hambúrguer de Pescada Capitão Iglo",
+         "promoId": "hamburguer-de-pescada-capitao-iglo"
+        },
+        {
+         "item": "Pão de hambúrguer",
+         "qty": "4"
+        },
+        {
+         "item": "Queijo cheddar",
          "qty": "4 fatias"
+        },
+        {
+         "item": "Alface",
+         "qty": "4 folhas"
+        },
+        {
+         "item": "Tomate",
+         "qty": "1"
+        },
+        {
+         "item": "Cebola",
+         "qty": "1"
+        },
+        {
+         "item": "Pickles",
+         "qty": "8 rodelas"
+        },
+        {
+         "item": "Ketchup e mostarda",
+         "qty": "a gosto"
+        },
+        {
+         "item": "Batata",
+         "qty": "800 g"
+        },
+        {
+         "item": "Óleo para fritar",
+         "qty": "400 ml"
+        }
+       ],
+       "steps": [
+        "Tempere a carne com sal e pimenta e forme 4 hambúrgueres.",
+        "Grelhe em frigideira muito quente 3 a 4 min por lado.",
+        "Coloque queijo no último minuto e tape.",
+        "Toste os pães.",
+        "Frite a batata em palitos.",
+        "Monte com alface, tomate, cebola, pickles e molhos.",
+        "Dica do chef: Não pressione o hambúrguer na frigideira."
+       ],
+       "imageQuery": "Classic Cheeseburger Americana",
+       "image": "/meals/lib-hamburguer-b26ea0f0.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "recipes": [
+      {
+       "id": "grao-espinafres",
+       "slot": 1,
+       "meal": "Almoço",
+       "name": "Grão com Espinafres e Ovos Escalfados",
+       "original": "Grão com Espinafres",
+       "cuisine": "Portuguesa",
+       "description": "Prato rústico de grão, espinafres e ovos escalfados, perfumado com cominhos e alho.",
+       "servings": "4 pessoas",
+       "time": "35 min",
+       "difficulty": "Fácil",
+       "veg": true,
+       "allergens": [
+        "ovos"
+       ],
+       "est": 5.35,
+       "imgDesc": "Chickpeas with spinach and poached eggs in a rustic pan, with bread",
+       "mainCost": 1.09,
+       "ingredients": [
+        {
+         "item": "Grão cozido",
+         "qty": "800 g",
+         "price": 1.09,
+         "per": "un",
+         "amount": 1,
+         "note": "folheto: Grão de Bico Cozido Continente",
+         "promoId": "grao-de-bico-cozido-continente"
+        },
+        {
+         "item": "Espinafres",
+         "qty": "500 g"
+        },
+        {
+         "item": "Ovos",
+         "qty": "4"
+        },
+        {
+         "item": "Cebola",
+         "qty": "1"
+        },
+        {
+         "item": "Alho",
+         "qty": "3 dentes"
+        },
+        {
+         "item": "Cominhos",
+         "qty": "1 c. chá"
+        },
+        {
+         "item": "Colorau",
+         "qty": "1 c. chá"
+        },
+        {
+         "item": "Vinagre",
+         "qty": "1 c. sopa"
+        },
+        {
+         "item": "Azeite",
+         "qty": "4 c. sopa"
+        },
+        {
+         "item": "Pão",
+         "qty": "4 fatias"
+        }
+       ],
+       "steps": [
+        "Refogue cebola e alho em azeite 6 min.",
+        "Junte cominhos e colorau e mexa 1 min.",
+        "Adicione o grão escorrido e meio copo de água; cozinhe 10 min.",
+        "Junte os espinafres e cozinhe 3 min até murcharem.",
+        "Abra 4 covas no preparado e escalfe os ovos tapados 4 a 5 min.",
+        "Finalize com vinagre e sirva com pão.",
+        "Dica do chef: Esprema levemente metade do grão para engrossar o molho."
+       ],
+       "imageQuery": "Grão com Espinafres Portuguesa",
+       "image": "/meals/lib-grao-espinafres-30119195.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      },
+      {
+       "id": "espadarte-siciliana",
+       "slot": 2,
+       "meal": "Jantar",
+       "name": "Espadarte à Siciliana com Esparguete",
+       "original": "Pesce Spada alla Siciliana",
+       "cuisine": "Italiana",
+       "description": "Postas de peixe-espada em molho de tomate, azeitonas e alcaparras.",
+       "servings": "4 pessoas",
+       "time": "35 min",
+       "difficulty": "Média",
+       "veg": false,
+       "allergens": [
+        "peixe",
+        "gluten"
+       ],
+       "est": 3.45,
+       "imgDesc": "Sicilian swordfish steak in tomato, olive and caper sauce with spaghetti",
+       "mainCost": 4.99,
+       "ingredients": [
+        {
+         "item": "Postas de espadarte/atum",
+         "qty": "700 g",
+         "price": 4.99,
+         "per": "un",
+         "amount": 1,
+         "note": "folheto: Bife de Atum Ultracongelado Continente Seleção",
+         "promoId": "bife-de-atum-ultracongelado-continente-selecao"
+        },
+        {
+         "item": "Esparguete",
+         "qty": "350 g"
+        },
+        {
+         "item": "Tomate pelado",
+         "qty": "400 g"
+        },
+        {
+         "item": "Azeitonas",
+         "qty": "80 g"
+        },
+        {
+         "item": "Alcaparras",
+         "qty": "2 c. sopa"
+        },
+        {
+         "item": "Alho",
+         "qty": "2 dentes"
+        },
+        {
+         "item": "Azeite",
+         "qty": "4 c. sopa"
+        },
+        {
+         "item": "Orégãos",
+         "qty": "1 c. chá"
+        },
+        {
+         "item": "Salsa",
+         "qty": "1 molho"
+        }
+       ],
+       "steps": [
+        "Tempere as postas com sal e pimenta.",
+        "Aqueça azeite e sele o peixe 2 min por lado; reserve.",
+        "Na mesma frigideira, refogue o alho, junte tomate, azeitonas, alcaparras e orégãos; cozinhe 10 min.",
+        "Volte a colocar o peixe e cozinhe 4 a 5 min.",
+        "Cozinhe o esparguete al dente e envolva em parte do molho.",
+        "Sirva o peixe com o molho, a massa e salsa picada.",
+        "Dica do chef: Não cozinhe o peixe em excesso: deve ficar rosado e suculento."
+       ],
+       "imageQuery": "Pesce Spada alla Siciliana Italiana",
+       "image": "/meals/lib-espadarte-siciliana-a9b24904.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "recipes": [
+      {
+       "id": "paella",
+       "slot": 1,
+       "meal": "Almoço",
+       "name": "Paella de Frango e Legumes",
+       "original": "Paella Valenciana",
+       "cuisine": "Espanhola",
+       "description": "Arroz seco e soltinho com açafrão, frango, feijão-verde e pimento.",
+       "servings": "4 pessoas",
+       "time": "1h",
+       "difficulty": "Média",
+       "veg": false,
+       "allergens": [],
+       "est": 6.15,
+       "imgDesc": "Chicken paella with saffron rice, green beans and red pepper in a wide paella pan",
+       "mainCost": 2.24,
+       "ingredients": [
+        {
+         "item": "Frango aos pedaços",
+         "qty": "900 g",
+         "price": 2.49,
+         "per": "kg",
+         "amount": 0.9,
+         "note": "folheto: Frango Inteiro com Miúdos Continente",
+         "promoId": "frango-inteiro-com-miudos-continente"
+        },
+        {
+         "item": "Arroz bomba ou redondo",
+         "qty": "350 g"
+        },
+        {
+         "item": "Caldo de galinha",
+         "qty": "1 l"
+        },
+        {
+         "item": "Pimento vermelho",
+         "qty": "1"
+        },
+        {
+         "item": "Feijão-verde",
+         "qty": "200 g"
+        },
+        {
+         "item": "Tomate",
+         "qty": "2"
+        },
+        {
+         "item": "Alho",
+         "qty": "3 dentes"
+        },
+        {
+         "item": "Açafrão ou cúrcuma",
+         "qty": "1 pitada"
+        },
+        {
+         "item": "Paprika doce",
+         "qty": "1 c. chá"
         },
         {
          "item": "Azeite",
@@ -12336,113 +12260,26 @@
         },
         {
          "item": "Limão",
-         "qty": "1/2"
-        },
-        {
-         "item": "Salada de rúcula",
-         "qty": "1 prato"
+         "qty": "1"
         }
        ],
        "steps": [
-        "Limpe os cogumelos com um pano húmido e lamine.",
-        "Aqueça uma frigideira larga sem gordura, em lume forte, e salteie os cogumelos em duas vezes, sem encher, 5 min até dourar.",
-        "Junte azeite e alho laminado e salteie 1 min.",
-        "Tempere com sal, pimenta, limão e salsa picada.",
-        "Estrele os ovos em azeite.",
-        "Sirva os cogumelos sobre pão tostado, com o ovo por cima e salada de rúcula.",
-        "Dica do chef: Não lave os cogumelos em água: absorvem-na e não douram."
+        "Doure o frango temperado em azeite numa paellera ou frigideira larga, 10 min; reserve.",
+        "Refogue pimento, feijão-verde, alho e tomate ralado 8 min.",
+        "Junte paprika e arroz; mexa 1 min.",
+        "Adicione o caldo quente com açafrão e regresse o frango.",
+        "Cozinhe 18 min sem mexer, em lume médio.",
+        "Deixe repousar 5 min tapado com pano e sirva com limão.",
+        "Dica do chef: Não mexa depois de juntar o caldo: forma-se o socarrat (crosta) no fundo."
        ],
-       "imageQuery": "Cogumelos Salteados Portuguesa",
-       "image": "/meals/lib-cogumelos-ovo-6ed96bfc.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      },
-      {
-       "id": "frango-parmegiana",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Frango à Parmegiana com Esparguete",
-       "original": "Pollo alla Parmigiana",
-       "cuisine": "Italiana",
-       "description": "Peito de frango panado, coberto de molho de tomate e queijo derretido.",
-       "servings": "4 pessoas",
-       "time": "50 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "gluten",
-        "ovos",
-        "lactose"
-       ],
-       "est": 5.1,
-       "imgDesc": "Chicken parmigiana, breaded chicken breast with tomato sauce and melted mozzarella, with spaghetti",
-       "mainCost": 1.74,
-       "ingredients": [
-        {
-         "item": "Peito de frango",
-         "qty": "700 g",
-         "price": 2.49,
-         "per": "kg",
-         "amount": 0.7,
-         "note": "folheto: Frango Inteiro com Miúdos Continente",
-         "promoId": "frango-inteiro-com-miudos-continente"
-        },
-        {
-         "item": "Esparguete",
-         "qty": "350 g"
-        },
-        {
-         "item": "Pão ralado",
-         "qty": "120 g"
-        },
-        {
-         "item": "Ovos",
-         "qty": "2"
-        },
-        {
-         "item": "Farinha",
-         "qty": "4 c. sopa"
-        },
-        {
-         "item": "Molho de tomate",
-         "qty": "400 g"
-        },
-        {
-         "item": "Mozzarella",
-         "qty": "200 g"
-        },
-        {
-         "item": "Parmesão",
-         "qty": "40 g"
-        },
-        {
-         "item": "Azeite",
-         "qty": "5 c. sopa"
-        },
-        {
-         "item": "Manjericão",
-         "qty": "algumas folhas"
-        }
-       ],
-       "steps": [
-        "Corte o frango em bifes finos e bata levemente com um martelo.",
-        "Passe por farinha, ovo batido e pão ralado com parmesão.",
-        "Frite em azeite 3 min de cada lado, até dourar.",
-        "Pré-aqueça o forno a 200 ºC. Disponha os bifes num tabuleiro, cubra com molho de tomate e mozzarella.",
-        "Gratine 12 a 15 min.",
-        "Cozinhe o esparguete al dente e sirva com o frango e manjericão.",
-        "Dica do chef: Pressione bem o pão ralado para que fique colado."
-       ],
-       "imageQuery": "Pollo alla Parmigiana Italiana",
+       "imageQuery": "Paella Valenciana Espanhola",
        "compare": [
         {
          "market": "Continente",
          "product": "Frango Inteiro com Miúdos Continente",
          "price": 2.49,
          "per": "kg",
-         "total": 1.74,
+         "total": 2.24,
          "promoId": "frango-inteiro-com-miudos-continente"
         },
         {
@@ -12450,11 +12287,261 @@
          "product": "Frango Campestre com Miúdos",
          "price": 4.49,
          "per": "kg",
-         "total": 3.14,
+         "total": 4.04,
          "promoId": "frango-campestre-com-miudos"
         }
        ],
-       "image": "/meals/lib-frango-parmegiana-cec0b18c.webp",
+       "image": "/meals/lib-paella-51ff64b7.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      },
+      {
+       "id": "salmao-papillote",
+       "slot": 2,
+       "meal": "Jantar",
+       "name": "Salmão en Papillote com Legumes e Arroz",
+       "original": "Saumon en Papillote",
+       "cuisine": "Francesa",
+       "description": "Salmão cozinhado ao vapor dentro de papel vegetal, com legumes, limão e ervas.",
+       "servings": "4 pessoas",
+       "time": "35 min",
+       "difficulty": "Fácil",
+       "veg": false,
+       "allergens": [
+        "peixe"
+       ],
+       "est": 4.2,
+       "imgDesc": "Salmon fillet baked in parchment paper with vegetables and lemon, served with white rice",
+       "mainCost": 3.95,
+       "ingredients": [
+        {
+         "item": "Lombos de salmão",
+         "qty": "600 g",
+         "price": 6.59,
+         "per": "kg",
+         "amount": 0.6,
+         "note": "folheto: Lombinhos de Salmão Fumado Ubago",
+         "promoId": "lombinhos-de-salmao-fumado-ubago"
+        },
+        {
+         "item": "Courgette",
+         "qty": "2"
+        },
+        {
+         "item": "Cenoura",
+         "qty": "2"
+        },
+        {
+         "item": "Tomate cherry",
+         "qty": "200 g"
+        },
+        {
+         "item": "Limão",
+         "qty": "1"
+        },
+        {
+         "item": "Manteiga",
+         "qty": "40 g"
+        },
+        {
+         "item": "Vinho branco",
+         "qty": "4 c. sopa"
+        },
+        {
+         "item": "Endro ou salsa",
+         "qty": "1 molho"
+        },
+        {
+         "item": "Arroz branco",
+         "qty": "250 g"
+        }
+       ],
+       "steps": [
+        "Pré-aqueça o forno a 200 ºC. Corte os legumes em tiras finas.",
+        "Em 4 folhas de papel vegetal, coloque legumes e um lombo de salmão.",
+        "Tempere com sal, pimenta, manteiga, limão e vinho branco.",
+        "Feche bem os papéis, formando um saquinho.",
+        "Asse 15 a 18 min.",
+        "Cozinhe o arroz branco e sirva com o salmão aberto na hora.",
+        "Dica do chef: Feche bem as dobras para o vapor ficar retido."
+       ],
+       "imageQuery": "Saumon en Papillote Francesa",
+       "image": "/meals/lib-salmao-papillote-46e970a4.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "recipes": [
+      {
+       "id": "moqueca",
+       "slot": 1,
+       "meal": "Almoço",
+       "name": "Moqueca de Peixe com Arroz",
+       "original": "Moqueca Capixaba",
+       "cuisine": "Brasileira",
+       "description": "Peixe cozinhado em leite de coco, tomate e pimento, com coentros e arroz branco.",
+       "servings": "4 pessoas",
+       "time": "45 min",
+       "difficulty": "Fácil",
+       "veg": false,
+       "allergens": [
+        "peixe"
+       ],
+       "est": 5.15,
+       "imgDesc": "Brazilian fish moqueca stew in coconut milk with peppers and tomato, with white rice and cilantro",
+       "mainCost": 7.99,
+       "ingredients": [
+        {
+         "item": "Postas de peixe",
+         "qty": "800 g",
+         "price": 9.99,
+         "per": "kg",
+         "amount": 0.8,
+         "note": "folheto: Dourada Média Fresca Nacional",
+         "promoId": "dourada-media-fresca-nacional"
+        },
+        {
+         "item": "Arroz branco",
+         "qty": "300 g"
+        },
+        {
+         "item": "Leite de coco",
+         "qty": "400 ml"
+        },
+        {
+         "item": "Cebola",
+         "qty": "2"
+        },
+        {
+         "item": "Tomate",
+         "qty": "3"
+        },
+        {
+         "item": "Pimento",
+         "qty": "1"
+        },
+        {
+         "item": "Alho",
+         "qty": "3 dentes"
+        },
+        {
+         "item": "Coentros",
+         "qty": "1 molho"
+        },
+        {
+         "item": "Lima",
+         "qty": "1"
+        },
+        {
+         "item": "Azeite de dendê ou azeite",
+         "qty": "3 c. sopa"
+        },
+        {
+         "item": "Piri-piri",
+         "qty": "a gosto"
+        }
+       ],
+       "steps": [
+        "Tempere o peixe com lima, alho, sal e pimenta, 20 min.",
+        "Em panela larga, faça camadas de cebola, tomate e pimento em rodelas.",
+        "Coloque o peixe por cima e regue com azeite.",
+        "Junte o leite de coco e piri-piri; tape e cozinhe 15 a 20 min em lume brando.",
+        "Cozinhe o arroz branco.",
+        "Finalize com coentros e sirva com arroz.",
+        "Dica do chef: Não mexa o peixe: abane suavemente a panela."
+       ],
+       "imageQuery": "Moqueca Capixaba Brasileira",
+       "image": "/meals/lib-moqueca-425d828f.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      },
+      {
+       "id": "curry-grao",
+       "slot": 2,
+       "meal": "Jantar",
+       "name": "Curry de Grão e Espinafres",
+       "original": "Chana Saag",
+       "cuisine": "Indiana",
+       "description": "Grão em molho de tomate e especiarias, com espinafres frescos e arroz.",
+       "servings": "4 pessoas",
+       "time": "35 min",
+       "difficulty": "Fácil",
+       "veg": true,
+       "allergens": [],
+       "est": 5.3,
+       "imgDesc": "Chickpea and spinach curry with basmati rice",
+       "mainCost": 1.09,
+       "ingredients": [
+        {
+         "item": "Grão cozido",
+         "qty": "800 g",
+         "price": 1.09,
+         "per": "un",
+         "amount": 1,
+         "note": "folheto: Grão de Bico Cozido Continente",
+         "promoId": "grao-de-bico-cozido-continente"
+        },
+        {
+         "item": "Espinafres",
+         "qty": "300 g"
+        },
+        {
+         "item": "Arroz basmati",
+         "qty": "300 g"
+        },
+        {
+         "item": "Cebola",
+         "qty": "1"
+        },
+        {
+         "item": "Alho",
+         "qty": "3 dentes"
+        },
+        {
+         "item": "Gengibre",
+         "qty": "1 c. sopa"
+        },
+        {
+         "item": "Tomate pelado",
+         "qty": "400 g"
+        },
+        {
+         "item": "Garam masala",
+         "qty": "2 c. chá"
+        },
+        {
+         "item": "Cúrcuma",
+         "qty": "1/2 c. chá"
+        },
+        {
+         "item": "Leite de coco",
+         "qty": "200 ml"
+        },
+        {
+         "item": "Azeite",
+         "qty": "3 c. sopa"
+        }
+       ],
+       "steps": [
+        "Refogue cebola, alho e gengibre em azeite 8 min.",
+        "Junte as especiarias e mexa 1 min.",
+        "Adicione o tomate e cozinhe 10 min.",
+        "Junte o grão e o leite de coco; cozinhe 10 min.",
+        "Adicione os espinafres e cozinhe 2 min.",
+        "Sirva com arroz basmati.",
+        "Dica do chef: Esmague parte do grão para engrossar o molho."
+       ],
+       "imageQuery": "Chana Saag Indiana",
+       "image": "/meals/lib-curry-grao-6b8a0f38.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -12464,13 +12551,6 @@
     }
    ],
    "hist": [
-    {
-     "date": "2026-12-07",
-     "ids": [
-      "tikka-masala",
-      "estufado-novilho"
-     ]
-    },
     {
      "date": "2026-12-08",
      "ids": [
@@ -12561,10 +12641,17 @@
       "cogumelos-ovo",
       "frango-parmegiana"
      ]
+    },
+    {
+     "date": "2026-12-22",
+     "ids": [
+      "bulgogi",
+      "hamburguer"
+     ]
     }
    ],
    "officialId": "https://folhetos.continente.pt/2026/12/semanal-51-hh56/",
-   "source": "blog",
+   "source": "oficial",
    "pool": [
     {
      "id": "bacalhau-bras",
@@ -12629,7 +12716,7 @@
      "amounts": [
       0.8
      ],
-     "cost": 7.99,
+     "cost": 8.79,
      "est": 4.85
     },
     {
@@ -12893,7 +12980,7 @@
      "amounts": [
       1
      ],
-     "cost": 3.99,
+     "cost": 4.59,
      "est": 4
     },
     {
@@ -12904,7 +12991,7 @@
      "amounts": [
       0.7
      ],
-     "cost": 6.99,
+     "cost": 7.69,
      "est": 4.9
     },
     {
@@ -13047,7 +13134,7 @@
      "amounts": [
       1
      ],
-     "cost": 3.99,
+     "cost": 4.59,
      "est": 4.9
     },
     {
@@ -13197,167 +13284,192 @@
    ],
    "recipes": [
     {
-     "id": "hamburguer",
+     "id": "bacalhau-natas",
      "slot": 1,
      "meal": "Almoço",
-     "name": "Hambúrguer Caseiro com Batata Frita",
-     "original": "Classic Cheeseburger",
-     "cuisine": "Americana",
-     "description": "Hambúrguer sumarento com queijo derretido, no pão tostado, com batata frita.",
+     "name": "Bacalhau com Natas",
+     "original": "Bacalhau com Natas",
+     "cuisine": "Portuguesa",
+     "description": "Lascas de bacalhau e batata em molho cremoso de natas, gratinado no forno até ficar dourado.",
      "servings": "4 pessoas",
-     "time": "35 min",
+     "time": "1h",
      "difficulty": "Fácil",
      "veg": false,
      "allergens": [
-      "gluten",
+      "peixe",
       "lactose",
-      "ovos"
+      "gluten"
      ],
-     "est": 5.25,
-     "imgDesc": "Homemade cheeseburger in a toasted bun with lettuce, tomato and pickles, with french fries",
-     "mainCost": 6.99,
+     "est": 4.8,
+     "imgDesc": "Portuguese bacalhau com natas, golden baked casserole of creamy salt cod and potatoes in a ceramic dish",
+     "mainCost": 11.32,
      "ingredients": [
       {
-       "item": "Carne picada",
-       "qty": "700 g",
-       "price": 6.99,
-       "per": "un",
-       "amount": 1,
-       "note": "folheto: Hambúrguer de vaca s/glúten cap iglo 4un",
-       "promoId": "hamburguer-de-vaca-s-gluten-cap-iglo-4un"
-      },
-      {
-       "item": "Pão de hambúrguer",
-       "qty": "4"
-      },
-      {
-       "item": "Queijo cheddar",
-       "qty": "4 fatias"
-      },
-      {
-       "item": "Alface",
-       "qty": "4 folhas"
-      },
-      {
-       "item": "Tomate",
-       "qty": "1"
-      },
-      {
-       "item": "Cebola",
-       "qty": "1"
-      },
-      {
-       "item": "Pickles",
-       "qty": "8 rodelas"
-      },
-      {
-       "item": "Ketchup e mostarda",
-       "qty": "a gosto"
+       "item": "Bacalhau demolhado em lascas",
+       "qty": "600 g",
+       "price": 18.86,
+       "per": "kg",
+       "amount": 0.6,
+       "label": "6,79 € a embalagem de 360 g",
+       "note": "folheto: Supremas bacalhau ponto de sal pd 360g",
+       "promoId": "supremas-bacalhau-ponto-de-sal-pd-360g"
       },
       {
        "item": "Batata",
        "qty": "800 g"
       },
       {
-       "item": "Óleo para fritar",
+       "item": "Natas",
        "qty": "400 ml"
+      },
+      {
+       "item": "Leite",
+       "qty": "300 ml"
+      },
+      {
+       "item": "Farinha",
+       "qty": "3 c. sopa"
+      },
+      {
+       "item": "Manteiga",
+       "qty": "40 g"
+      },
+      {
+       "item": "Cebola",
+       "qty": "2"
+      },
+      {
+       "item": "Alho",
+       "qty": "2 dentes"
+      },
+      {
+       "item": "Noz-moscada",
+       "qty": "1 pitada"
+      },
+      {
+       "item": "Azeite",
+       "qty": "4 c. sopa"
+      },
+      {
+       "item": "Salada verde (acompanhamento)",
+       "qty": "1 prato"
       }
      ],
      "steps": [
-      "Tempere a carne com sal e pimenta e forme 4 hambúrgueres.",
-      "Grelhe em frigideira muito quente 3 a 4 min por lado.",
-      "Coloque queijo no último minuto e tape.",
-      "Toste os pães.",
-      "Frite a batata em palitos.",
-      "Monte com alface, tomate, cebola, pickles e molhos.",
-      "Dica do chef: Não pressione o hambúrguer na frigideira."
+      "Pré-aqueça o forno a 200 ºC. Corte a batata em cubos pequenos e frite-a em azeite até ficar dourada por fora; escorra em papel absorvente.",
+      "Refogue a cebola e o alho em azeite 8 min até ficarem translúcidos.",
+      "Faça o molho: derreta a manteiga, junte a farinha, mexa 1 min, adicione o leite e as natas aos poucos, mexendo, e cozinhe 6 a 8 min até espessar. Tempere com noz-moscada e pimenta.",
+      "Misture o bacalhau em lascas, a batata e a cebola e envolva no molho.",
+      "Transfira para uma travessa e leve ao forno 20 a 25 min até gratinar.",
+      "Deixe repousar 5 min e sirva com salada verde.",
+      "Dica do chef: Se o molho ficar espesso demais, aligeire com um pouco de leite."
      ],
-     "imageQuery": "Classic Cheeseburger Americana",
-     "image": "/meals/lib-hamburguer-b26ea0f0.webp",
+     "imageQuery": "Bacalhau com Natas Portuguesa",
+     "compare": [
+      {
+       "market": "Aldi",
+       "product": "Posta Média de Bacalhau",
+       "price": 10.61,
+       "per": "kg",
+       "total": 6.37,
+       "promoId": "posta-media-de-bacalhau"
+      },
+      {
+       "market": "Continente",
+       "product": "Lombos de Bacalhau sem Espinhas Sublime Riberalves",
+       "price": 14.99,
+       "per": "kg",
+       "total": 8.99,
+       "promoId": "lombos-de-bacalhau-sem-espinhas-sublime-riberalves"
+      },
+      {
+       "market": "Pingo Doce",
+       "product": "Supremas bacalhau ponto de sal pd 360g",
+       "price": 18.86,
+       "per": "kg",
+       "total": 11.32,
+       "promoId": "supremas-bacalhau-ponto-de-sal-pd-360g"
+      }
+     ],
+     "image": "/meals/lib-bacalhau-natas-d96bb432.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
      }
     },
     {
-     "id": "katsu-porco",
+     "id": "salmao-papillote",
      "slot": 2,
      "meal": "Jantar",
-     "name": "Tonkatsu com Arroz e Repolho",
-     "original": "とんかつ (Tonkatsu)",
-     "cuisine": "Japonesa",
-     "description": "Costeleta de porco panada com panko, servida com repolho e molho tonkatsu.",
+     "name": "Salmão en Papillote com Legumes e Arroz",
+     "original": "Saumon en Papillote",
+     "cuisine": "Francesa",
+     "description": "Salmão cozinhado ao vapor dentro de papel vegetal, com legumes, limão e ervas.",
      "servings": "4 pessoas",
      "time": "35 min",
-     "difficulty": "Média",
+     "difficulty": "Fácil",
      "veg": false,
      "allergens": [
-      "gluten",
-      "ovos",
-      "soja"
+      "peixe"
      ],
-     "est": 3.55,
-     "imgDesc": "Tonkatsu breaded pork cutlet sliced with shredded cabbage, rice and tonkatsu sauce",
-     "mainCost": 6.29,
+     "est": 4.2,
+     "imgDesc": "Salmon fillet baked in parchment paper with vegetables and lemon, served with white rice",
+     "mainCost": 13.34,
      "ingredients": [
       {
-       "item": "Lombo ou costeletas de porco",
+       "item": "Lombos de salmão",
        "qty": "600 g",
-       "price": 10.48,
+       "price": 22.23,
        "per": "kg",
        "amount": 0.6,
-       "label": "4,19 € a embalagem de 400 g",
-       "note": "folheto: Lombos de pangasius pescanova 400g",
-       "promoId": "lombos-de-pangasius-pescanova-400g"
+       "label": "8,89 € a embalagem de 400 g",
+       "note": "folheto: Filetes salmão sem pele pescanova 400g",
+       "promoId": "filetes-salmao-sem-pele-pescanova-400g"
       },
       {
-       "item": "Arroz de sushi",
-       "qty": "300 g"
-      },
-      {
-       "item": "Panko ou pão ralado",
-       "qty": "120 g"
-      },
-      {
-       "item": "Ovos",
+       "item": "Courgette",
        "qty": "2"
       },
       {
-       "item": "Farinha",
+       "item": "Cenoura",
+       "qty": "2"
+      },
+      {
+       "item": "Tomate cherry",
+       "qty": "200 g"
+      },
+      {
+       "item": "Limão",
+       "qty": "1"
+      },
+      {
+       "item": "Manteiga",
+       "qty": "40 g"
+      },
+      {
+       "item": "Vinho branco",
        "qty": "4 c. sopa"
       },
       {
-       "item": "Repolho",
-       "qty": "1/4"
+       "item": "Endro ou salsa",
+       "qty": "1 molho"
       },
       {
-       "item": "Ketchup",
-       "qty": "2 c. sopa"
-      },
-      {
-       "item": "Molho Worcestershire",
-       "qty": "2 c. sopa"
-      },
-      {
-       "item": "Molho de soja",
-       "qty": "1 c. sopa"
-      },
-      {
-       "item": "Óleo para fritar",
-       "qty": "400 ml"
+       "item": "Arroz branco",
+       "qty": "250 g"
       }
      ],
      "steps": [
-      "Bata as costeletas até 1,5 cm e tempere.",
-      "Passe por farinha, ovo e panko.",
-      "Frite em óleo a 170 ºC 4 a 5 min de cada lado.",
-      "Misture ketchup, Worcestershire e soja para o molho.",
-      "Corte o repolho em tiras finíssimas.",
-      "Corte o tonkatsu em tiras e sirva com arroz, repolho e molho.",
-      "Dica do chef: O repolho cru fresco equilibra a fritura."
+      "Pré-aqueça o forno a 200 ºC. Corte os legumes em tiras finas.",
+      "Em 4 folhas de papel vegetal, coloque legumes e um lombo de salmão.",
+      "Tempere com sal, pimenta, manteiga, limão e vinho branco.",
+      "Feche bem os papéis, formando um saquinho.",
+      "Asse 15 a 18 min.",
+      "Cozinhe o arroz branco e sirva com o salmão aberto na hora.",
+      "Dica do chef: Feche bem as dobras para o vapor ficar retido."
      ],
-     "imageQuery": "とんかつ (Tonkatsu) Japonesa",
-     "image": "/meals/lib-katsu-porco-32b62c63.webp",
+     "imageQuery": "Saumon en Papillote Francesa",
+     "image": "/meals/lib-salmao-papillote-46e970a4.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
@@ -21990,182 +22102,10 @@
     }
    ],
    "check": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "result": "sem-novo"
    },
    "plan": [
-    {
-     "date": "2026-12-21",
-     "recipes": [
-      {
-       "id": "hamburguer",
-       "slot": 1,
-       "meal": "Almoço",
-       "name": "Hambúrguer Caseiro com Batata Frita",
-       "original": "Classic Cheeseburger",
-       "cuisine": "Americana",
-       "description": "Hambúrguer sumarento com queijo derretido, no pão tostado, com batata frita.",
-       "servings": "4 pessoas",
-       "time": "35 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "gluten",
-        "lactose",
-        "ovos"
-       ],
-       "est": 5.25,
-       "imgDesc": "Homemade cheeseburger in a toasted bun with lettuce, tomato and pickles, with french fries",
-       "mainCost": 6.99,
-       "ingredients": [
-        {
-         "item": "Carne picada",
-         "qty": "700 g",
-         "price": 6.99,
-         "per": "un",
-         "amount": 1,
-         "note": "folheto: Hambúrguer de vaca s/glúten cap iglo 4un",
-         "promoId": "hamburguer-de-vaca-s-gluten-cap-iglo-4un"
-        },
-        {
-         "item": "Pão de hambúrguer",
-         "qty": "4"
-        },
-        {
-         "item": "Queijo cheddar",
-         "qty": "4 fatias"
-        },
-        {
-         "item": "Alface",
-         "qty": "4 folhas"
-        },
-        {
-         "item": "Tomate",
-         "qty": "1"
-        },
-        {
-         "item": "Cebola",
-         "qty": "1"
-        },
-        {
-         "item": "Pickles",
-         "qty": "8 rodelas"
-        },
-        {
-         "item": "Ketchup e mostarda",
-         "qty": "a gosto"
-        },
-        {
-         "item": "Batata",
-         "qty": "800 g"
-        },
-        {
-         "item": "Óleo para fritar",
-         "qty": "400 ml"
-        }
-       ],
-       "steps": [
-        "Tempere a carne com sal e pimenta e forme 4 hambúrgueres.",
-        "Grelhe em frigideira muito quente 3 a 4 min por lado.",
-        "Coloque queijo no último minuto e tape.",
-        "Toste os pães.",
-        "Frite a batata em palitos.",
-        "Monte com alface, tomate, cebola, pickles e molhos.",
-        "Dica do chef: Não pressione o hambúrguer na frigideira."
-       ],
-       "imageQuery": "Classic Cheeseburger Americana",
-       "image": "/meals/lib-hamburguer-b26ea0f0.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      },
-      {
-       "id": "katsu-porco",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Tonkatsu com Arroz e Repolho",
-       "original": "とんかつ (Tonkatsu)",
-       "cuisine": "Japonesa",
-       "description": "Costeleta de porco panada com panko, servida com repolho e molho tonkatsu.",
-       "servings": "4 pessoas",
-       "time": "35 min",
-       "difficulty": "Média",
-       "veg": false,
-       "allergens": [
-        "gluten",
-        "ovos",
-        "soja"
-       ],
-       "est": 3.55,
-       "imgDesc": "Tonkatsu breaded pork cutlet sliced with shredded cabbage, rice and tonkatsu sauce",
-       "mainCost": 6.29,
-       "ingredients": [
-        {
-         "item": "Lombo ou costeletas de porco",
-         "qty": "600 g",
-         "price": 10.48,
-         "per": "kg",
-         "amount": 0.6,
-         "label": "4,19 € a embalagem de 400 g",
-         "note": "folheto: Lombos de pangasius pescanova 400g",
-         "promoId": "lombos-de-pangasius-pescanova-400g"
-        },
-        {
-         "item": "Arroz de sushi",
-         "qty": "300 g"
-        },
-        {
-         "item": "Panko ou pão ralado",
-         "qty": "120 g"
-        },
-        {
-         "item": "Ovos",
-         "qty": "2"
-        },
-        {
-         "item": "Farinha",
-         "qty": "4 c. sopa"
-        },
-        {
-         "item": "Repolho",
-         "qty": "1/4"
-        },
-        {
-         "item": "Ketchup",
-         "qty": "2 c. sopa"
-        },
-        {
-         "item": "Molho Worcestershire",
-         "qty": "2 c. sopa"
-        },
-        {
-         "item": "Molho de soja",
-         "qty": "1 c. sopa"
-        },
-        {
-         "item": "Óleo para fritar",
-         "qty": "400 ml"
-        }
-       ],
-       "steps": [
-        "Bata as costeletas até 1,5 cm e tempere.",
-        "Passe por farinha, ovo e panko.",
-        "Frite em óleo a 170 ºC 4 a 5 min de cada lado.",
-        "Misture ketchup, Worcestershire e soja para o molho.",
-        "Corte o repolho em tiras finíssimas.",
-        "Corte o tonkatsu em tiras e sirva com arroz, repolho e molho.",
-        "Dica do chef: O repolho cru fresco equilibra a fritura."
-       ],
-       "imageQuery": "とんかつ (Tonkatsu) Japonesa",
-       "image": "/meals/lib-katsu-porco-32b62c63.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      }
-     ]
-    },
     {
      "date": "2026-12-22",
      "recipes": [
@@ -22940,9 +22880,88 @@
      "date": "2026-12-26",
      "recipes": [
       {
-       "id": "gyros-porco",
+       "id": "mac-cheese",
        "slot": 1,
        "meal": "Almoço",
+       "name": "Mac and Cheese Gratinado",
+       "original": "Baked Mac and Cheese",
+       "cuisine": "Americana",
+       "description": "Massa cotovelos em molho cremoso de queijo, gratinada, com salada verde.",
+       "servings": "4 pessoas",
+       "time": "45 min",
+       "difficulty": "Fácil",
+       "veg": true,
+       "allergens": [
+        "gluten",
+        "lactose"
+       ],
+       "est": 2.85,
+       "imgDesc": "Baked macaroni and cheese in a casserole dish with golden cheesy crust and a green salad",
+       "mainCost": 1.69,
+       "ingredients": [
+        {
+         "item": "Queijo ralado/fatiado",
+         "qty": "300 g",
+         "price": 5.63,
+         "per": "kg",
+         "amount": 0.3,
+         "label": "1,69 € a embalagem de 300 g",
+         "note": "folheto: Queijo fundido ralado mr. cheese 300g",
+         "promoId": "queijo-fundido-ralado-mr-cheese-300g"
+        },
+        {
+         "item": "Massa cotovelos",
+         "qty": "350 g"
+        },
+        {
+         "item": "Leite",
+         "qty": "600 ml"
+        },
+        {
+         "item": "Manteiga",
+         "qty": "50 g"
+        },
+        {
+         "item": "Farinha",
+         "qty": "40 g"
+        },
+        {
+         "item": "Mostarda",
+         "qty": "1 c. chá"
+        },
+        {
+         "item": "Noz-moscada",
+         "qty": "1 pitada"
+        },
+        {
+         "item": "Pão ralado",
+         "qty": "3 c. sopa"
+        },
+        {
+         "item": "Salada verde",
+         "qty": "1 prato"
+        }
+       ],
+       "steps": [
+        "Cozinhe a massa 2 min menos do que indica a embalagem.",
+        "Faça o molho: manteiga, farinha, leite em fio, até engrossar (6 min).",
+        "Retire do lume, junte 250 g de queijo, mostarda e noz-moscada.",
+        "Misture a massa no molho.",
+        "Transfira para travessa, cubra com queijo restante e pão ralado.",
+        "Gratine a 200 ºC 15 min e sirva com salada.",
+        "Dica do chef: Misture dois queijos para ter sabor e cremosidade."
+       ],
+       "imageQuery": "Baked Mac and Cheese Americana",
+       "image": "/meals/lib-mac-cheese-4ada9ac5.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      },
+      {
+       "id": "gyros-porco",
+       "slot": 2,
+       "meal": "Jantar",
        "name": "Gyros de Porco no Pão Pita",
        "original": "Γύρος (Gyros)",
        "cuisine": "Grega",
@@ -23025,97 +23044,6 @@
         "name": "Imagem gerada por IA",
         "url": ""
        }
-      },
-      {
-       "id": "gambas-ajillo",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Gambas ao Alhilho com Arroz de Tomate",
-       "original": "Gambas al Ajillo",
-       "cuisine": "Espanhola",
-       "description": "Camarões salteados em azeite com alho e piri-piri, servidos com pão para molhar.",
-       "servings": "4 pessoas",
-       "time": "25 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "marisco"
-       ],
-       "est": 4,
-       "imgDesc": "Gambas al ajillo, garlic prawns sizzling in olive oil with chili in a clay dish, with bread",
-       "mainCost": 6.99,
-       "ingredients": [
-        {
-         "item": "Camarão",
-         "qty": "700 g",
-         "price": 9.99,
-         "per": "kg",
-         "amount": 0.7,
-         "note": "folheto: Camarão cozido 30/50 emb. kg pd",
-         "promoId": "camarao-cozido-30-50-emb-kg-pd"
-        },
-        {
-         "item": "Alho",
-         "qty": "8 dentes"
-        },
-        {
-         "item": "Azeite",
-         "qty": "8 c. sopa"
-        },
-        {
-         "item": "Piri-piri seco",
-         "qty": "2"
-        },
-        {
-         "item": "Vinho branco ou xerez",
-         "qty": "3 c. sopa"
-        },
-        {
-         "item": "Salsa",
-         "qty": "1 molho"
-        },
-        {
-         "item": "Pão rústico",
-         "qty": "8 fatias"
-        },
-        {
-         "item": "Arroz de tomate",
-         "qty": "300 g de arroz"
-        }
-       ],
-       "steps": [
-        "Descasque os camarões, deixando a cauda, e seque com papel.",
-        "Aqueça o azeite com o alho laminado e o piri-piri em lume brando 3 min, sem queimar.",
-        "Aumente o lume, junte os camarões e salteie 2 a 3 min até ficarem rosados.",
-        "Deite o vinho, deixe evaporar 30 segundos e retire do lume.",
-        "Polvilhe com salsa e sal.",
-        "Sirva com pão e arroz de tomate.",
-        "Dica do chef: Retire do lume logo que fiquem rosados: o camarão cozinha em segundos."
-       ],
-       "imageQuery": "Gambas al Ajillo Espanhola",
-       "compare": [
-        {
-         "market": "Aldi",
-         "product": "Camarão Vannamei 20/30",
-         "price": 6.99,
-         "per": "kg",
-         "total": 4.89,
-         "promoId": "camarao-vannamei-20-30"
-        },
-        {
-         "market": "Pingo Doce",
-         "product": "Camarão cozido 30/50 emb. kg pd",
-         "price": 9.99,
-         "per": "kg",
-         "total": 6.99,
-         "promoId": "camarao-cozido-30-50-emb-kg-pd"
-        }
-       ],
-       "image": "/meals/lib-gambas-ajillo-cee5e421.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
       }
      ]
     },
@@ -23123,79 +23051,66 @@
      "date": "2026-12-27",
      "recipes": [
       {
-       "id": "mac-cheese",
+       "id": "tortilha",
        "slot": 1,
        "meal": "Almoço",
-       "name": "Mac and Cheese Gratinado",
-       "original": "Baked Mac and Cheese",
-       "cuisine": "Americana",
-       "description": "Massa cotovelos em molho cremoso de queijo, gratinada, com salada verde.",
+       "name": "Tortilha Espanhola com Salada",
+       "original": "Tortilla de Patatas",
+       "cuisine": "Espanhola",
+       "description": "Omelete grossa de batata e cebola, macia por dentro e dourada por fora.",
        "servings": "4 pessoas",
-       "time": "45 min",
-       "difficulty": "Fácil",
+       "time": "40 min",
+       "difficulty": "Média",
        "veg": true,
        "allergens": [
-        "gluten",
-        "lactose"
+        "ovos"
        ],
-       "est": 2.85,
-       "imgDesc": "Baked macaroni and cheese in a casserole dish with golden cheesy crust and a green salad",
-       "mainCost": 1.69,
+       "est": 3,
+       "imgDesc": "Spanish potato omelette tortilla española cut into wedges with a tomato salad and bread",
+       "mainCost": 13.3,
        "ingredients": [
         {
-         "item": "Queijo ralado/fatiado",
-         "qty": "300 g",
-         "price": 5.63,
+         "item": "Ovos",
+         "qty": "8",
+         "price": 26.6,
          "per": "kg",
-         "amount": 0.3,
-         "label": "1,69 € a embalagem de 300 g",
-         "note": "folheto: Queijo fundido ralado mr. cheese 300g",
-         "promoId": "queijo-fundido-ralado-mr-cheese-300g"
+         "amount": 0.5,
+         "label": "3,99 € a embalagem de 150 g",
+         "note": "folheto: Ovos moles de aveiro 150 g",
+         "promoId": "ovos-moles-de-aveiro-150-g"
         },
         {
-         "item": "Massa cotovelos",
-         "qty": "350 g"
+         "item": "Batata",
+         "qty": "700 g"
         },
         {
-         "item": "Leite",
-         "qty": "600 ml"
+         "item": "Cebola",
+         "qty": "1"
         },
         {
-         "item": "Manteiga",
-         "qty": "50 g"
+         "item": "Azeite",
+         "qty": "150 ml"
         },
         {
-         "item": "Farinha",
-         "qty": "40 g"
-        },
-        {
-         "item": "Mostarda",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Noz-moscada",
-         "qty": "1 pitada"
-        },
-        {
-         "item": "Pão ralado",
-         "qty": "3 c. sopa"
-        },
-        {
-         "item": "Salada verde",
+         "item": "Salada de tomate e alface",
          "qty": "1 prato"
+        },
+        {
+         "item": "Pão",
+         "qty": "4 fatias"
         }
        ],
        "steps": [
-        "Cozinhe a massa 2 min menos do que indica a embalagem.",
-        "Faça o molho: manteiga, farinha, leite em fio, até engrossar (6 min).",
-        "Retire do lume, junte 250 g de queijo, mostarda e noz-moscada.",
-        "Misture a massa no molho.",
-        "Transfira para travessa, cubra com queijo restante e pão ralado.",
-        "Gratine a 200 ºC 15 min e sirva com salada.",
-        "Dica do chef: Misture dois queijos para ter sabor e cremosidade."
+        "Corte a batata em lâminas finas e a cebola em tiras.",
+        "Cozinhe em azeite em lume brando 15 a 20 min, sem dourar, até a batata estar macia.",
+        "Escorra o azeite e junte aos ovos batidos com sal; deixe repousar 5 min.",
+        "Numa frigideira antiaderente, aqueça um fio de azeite e deite a mistura.",
+        "Cozinhe 5 min, vire com a ajuda de um prato e cozinhe mais 3 min.",
+        "Sirva morna com salada e pão.",
+        "Dica do chef: Deixe a mistura repousar: a batata absorve o ovo e fica mais cremosa."
        ],
-       "imageQuery": "Baked Mac and Cheese Americana",
-       "image": "/meals/lib-mac-cheese-4ada9ac5.webp",
+       "imageQuery": "Tortilla de Patatas Espanhola",
+       "image": "/meals/lib-tortilha-2db0b9a5.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -23288,13 +23203,6 @@
    ],
    "hist": [
     {
-     "date": "2026-12-07",
-     "ids": [
-      "dourada-forno",
-      "vaca-brocolos"
-     ]
-    },
-    {
      "date": "2026-12-08",
      "ids": [
       "bacalhau-bras",
@@ -23383,6 +23291,13 @@
      "ids": [
       "hamburguer",
       "katsu-porco"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "ids": [
+      "bacalhau-natas",
+      "salmao-papillote"
      ]
     }
    ],
@@ -24138,7 +24053,7 @@
     }
    ],
    "check": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "result": "sem-folheto"
    },
    "plan": [],
@@ -24260,135 +24175,131 @@
    ],
    "recipes": [
     {
-     "id": "carbonara",
+     "id": "gambas-ajillo",
      "slot": 1,
      "meal": "Almoço",
-     "name": "Esparguete à Carbonara",
-     "original": "Spaghetti alla Carbonara",
-     "cuisine": "Italiana",
-     "description": "Massa cremosa feita só com ovo, queijo e carne curada, sem natas.",
+     "name": "Gambas ao Alhilho com Arroz de Tomate",
+     "original": "Gambas al Ajillo",
+     "cuisine": "Espanhola",
+     "description": "Camarões salteados em azeite com alho e piri-piri, servidos com pão para molhar.",
      "servings": "4 pessoas",
      "time": "25 min",
-     "difficulty": "Média",
+     "difficulty": "Fácil",
      "veg": false,
      "allergens": [
-      "gluten",
-      "ovos",
-      "lactose"
+      "marisco"
      ],
-     "est": 4.45,
-     "imgDesc": "Spaghetti alla carbonara with crispy bacon, egg yolk sauce, pecorino and black pepper in a white bowl",
-     "mainCost": 2.87,
+     "est": 4,
+     "imgDesc": "Gambas al ajillo, garlic prawns sizzling in olive oil with chili in a clay dish, with bread",
+     "mainCost": 4.89,
      "ingredients": [
       {
-       "item": "Bacon ou pancetta em cubos",
-       "qty": "200 g",
-       "price": 14.33,
+       "item": "Camarão",
+       "qty": "700 g",
+       "price": 6.99,
        "per": "kg",
-       "amount": 0.2,
-       "label": "2,15 € (150 g embalagem)",
-       "note": "folheto: Presunto Finíssimo",
-       "promoId": "presunto-finissimo"
+       "amount": 0.7,
+       "label": "6,99 € (kg)",
+       "note": "folheto: Camarão Vannamei 20/30",
+       "promoId": "camarao-vannamei-20-30"
       },
       {
-       "item": "Esparguete",
-       "qty": "400 g"
+       "item": "Alho",
+       "qty": "8 dentes"
       },
       {
-       "item": "Gemas",
-       "qty": "4"
+       "item": "Azeite",
+       "qty": "8 c. sopa"
       },
       {
-       "item": "Ovo inteiro",
-       "qty": "1"
+       "item": "Piri-piri seco",
+       "qty": "2"
       },
       {
-       "item": "Queijo pecorino ou parmesão ralado",
-       "qty": "80 g"
+       "item": "Vinho branco ou xerez",
+       "qty": "3 c. sopa"
       },
       {
-       "item": "Pimenta preta moída",
-       "qty": "1 c. chá"
+       "item": "Salsa",
+       "qty": "1 molho"
       },
       {
-       "item": "Sal para a água",
-       "qty": "1 c. sopa"
+       "item": "Pão rústico",
+       "qty": "8 fatias"
       },
       {
-       "item": "Salada de rúcula (acompanhamento)",
-       "qty": "1 prato"
+       "item": "Arroz de tomate",
+       "qty": "300 g de arroz"
       }
      ],
      "steps": [
-      "Coloque a água a ferver com sal e cozinhe o esparguete até ficar al dente (cerca de 9 min), guardando 1 chávena da água.",
-      "Frite o bacon em lume médio, sem gordura, 6 a 8 min até ficar dourado.",
-      "Misture num recipiente as gemas, o ovo, o queijo e muita pimenta.",
-      "Escorra a massa e junte ao bacon, com o lume desligado.",
-      "Junte a mistura de ovo e mexa depressa, adicionando água da massa até ficar um molho cremoso.",
-      "Sirva de imediato, com queijo por cima e salada de rúcula.",
-      "Dica do chef: Fora do lume, o ovo cria creme em vez de ovo mexido."
+      "Descasque os camarões, deixando a cauda, e seque com papel.",
+      "Aqueça o azeite com o alho laminado e o piri-piri em lume brando 3 min, sem queimar.",
+      "Aumente o lume, junte os camarões e salteie 2 a 3 min até ficarem rosados.",
+      "Deite o vinho, deixe evaporar 30 segundos e retire do lume.",
+      "Polvilhe com salsa e sal.",
+      "Sirva com pão e arroz de tomate.",
+      "Dica do chef: Retire do lume logo que fiquem rosados: o camarão cozinha em segundos."
      ],
-     "imageQuery": "Spaghetti alla Carbonara Italiana",
+     "imageQuery": "Gambas al Ajillo Espanhola",
      "compare": [
       {
        "market": "Aldi",
-       "product": "Presunto Finíssimo",
-       "price": 14.33,
+       "product": "Camarão Vannamei 20/30",
+       "price": 6.99,
        "per": "kg",
-       "total": 2.87,
-       "promoId": "presunto-finissimo"
+       "total": 4.89,
+       "promoId": "camarao-vannamei-20-30"
       },
       {
        "market": "Pingo Doce",
-       "product": "Presunto naco 9m pingo doce 350g",
-       "price": 15.69,
+       "product": "Camarão cozido 30/50 emb. kg pd",
+       "price": 9.99,
        "per": "kg",
-       "total": 3.14,
-       "promoId": "presunto-naco-9m-pingo-doce-350g"
+       "total": 6.99,
+       "promoId": "camarao-cozido-30-50-emb-kg-pd"
       }
      ],
-     "image": "/meals/lib-carbonara-bb3b5929.webp",
+     "image": "/meals/lib-gambas-ajillo-cee5e421.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
      }
     },
     {
-     "id": "lulas-guisadas",
+     "id": "arroz-pato",
      "slot": 2,
      "meal": "Jantar",
-     "name": "Lulas Guisadas com Batata",
-     "original": "Lulas Guisadas",
+     "name": "Arroz de Pato",
+     "original": "Arroz de Pato",
      "cuisine": "Portuguesa",
-     "description": "Lulas tenras guisadas lentamente com tomate, pimento e batata, servidas com arroz branco.",
+     "description": "Arroz cozido no caldo do pato, com carne desfiada e chouriço, gratinado no forno.",
      "servings": "4 pessoas",
-     "time": "50 min",
-     "difficulty": "Fácil",
+     "time": "1h 15min",
+     "difficulty": "Média",
      "veg": false,
-     "allergens": [
-      "marisco"
-     ],
-     "est": 4.85,
-     "imgDesc": "Stewed squid rings in tomato sauce with potatoes, served with white rice",
-     "mainCost": 5.49,
+     "allergens": [],
+     "est": 3.9,
+     "imgDesc": "Portuguese duck rice arroz de pato, baked with shredded duck, sliced chouriço and orange slices in a clay dish",
+     "mainCost": 8.85,
      "ingredients": [
       {
-       "item": "Lulas limpas",
-       "qty": "800 g",
-       "price": 6.86,
+       "item": "Pato",
+       "qty": "1,5 kg",
+       "price": 5.9,
        "per": "kg",
-       "amount": 0.8,
-       "label": "5,49 € (800 g embalagem)",
-       "note": "folheto: Lulas Limpas",
-       "promoId": "lulas-limpas"
+       "amount": 1.5,
+       "label": "12,99 € (2.2 kg embalagem)",
+       "note": "folheto: Pato Inteiro Confitado",
+       "promoId": "pato-inteiro-confitado"
       },
       {
-       "item": "Batata",
-       "qty": "600 g"
+       "item": "Arroz agulha",
+       "qty": "300 g"
       },
       {
-       "item": "Arroz branco",
-       "qty": "250 g"
+       "item": "Chouriço de carne",
+       "qty": "150 g"
       },
       {
        "item": "Cebola",
@@ -24399,59 +24310,33 @@
        "qty": "3 dentes"
       },
       {
-       "item": "Tomate maduro",
-       "qty": "3"
-      },
-      {
-       "item": "Pimento verde",
-       "qty": "1"
+       "item": "Louro",
+       "qty": "2 folhas"
       },
       {
        "item": "Vinho branco",
        "qty": "1 copo"
       },
       {
-       "item": "Louro",
-       "qty": "1 folha"
-      },
-      {
        "item": "Azeite",
        "qty": "4 c. sopa"
       },
       {
-       "item": "Coentros",
-       "qty": "1 molho"
+       "item": "Laranja (casca e gomos)",
+       "qty": "1"
       }
      ],
      "steps": [
-      "Corte as lulas em anéis ou tiras de 2 cm.",
-      "Refogue cebola, alho e pimento em tiras no azeite 8 min com o louro.",
-      "Junte o tomate picado e cozinhe 8 min.",
-      "Adicione as lulas, o vinho branco e meio copo de água. Tape e cozinhe em lume brando 25 min.",
-      "Junte a batata em cubos e cozinhe mais 15 a 20 min, até estar macia.",
-      "Cozinhe o arroz branco à parte (18 min) e sirva as lulas com coentros picados.",
-      "Dica do chef: Não mexa demasiado: as lulas devem ficar com o corte intacto."
+      "Cozinhe o pato em água com cebola, louro e sal 45 min; escorra, retire a carne e desfie, guardando o caldo.",
+      "Refogue cebola, alho e metade do chouriço em azeite 10 min; junte o vinho branco.",
+      "Adicione o arroz e 3 medidas do caldo quente.",
+      "Cozinhe 12 min e junte a carne desfiada.",
+      "Transfira para uma travessa, cubra com o restante chouriço em rodelas e leve ao forno a 220 ºC 10 min.",
+      "Sirva com gomos de laranja.",
+      "Dica do chef: Guarde o caldo do pato: é o segredo do sabor do arroz."
      ],
-     "imageQuery": "Lulas Guisadas Portuguesa",
-     "compare": [
-      {
-       "market": "Aldi",
-       "product": "Lulas Limpas",
-       "price": 6.86,
-       "per": "kg",
-       "total": 5.49,
-       "promoId": "lulas-limpas"
-      },
-      {
-       "market": "Pingo Doce",
-       "product": "Lulas limpas 20/40 pescanova 450g",
-       "price": 13.31,
-       "per": "kg",
-       "total": 10.65,
-       "promoId": "lulas-limpas-20-40-pescanova-450g"
-      }
-     ],
-     "image": "/meals/lib-lulas-guisadas-3903aac1.webp",
+     "imageQuery": "Arroz de Pato Portuguesa",
+     "image": "/meals/lib-arroz-pato-1c64bf09.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
@@ -24726,9 +24611,9 @@
     {
      "id": "couve-portuguesa",
      "name": "Couve Portuguesa",
-     "price": 0.79,
+     "price": 0.75,
      "per": "kg",
-     "label": "0,79 € (kg)",
+     "label": "0,75 € (kg)",
      "note": "folheto oficial"
     },
     {
@@ -24926,7 +24811,7 @@
     {
      "id": "ice-tea-de-limao-zero-acucar",
      "name": "Ice Tea de Limão Zero Açúcar",
-     "price": 1.99,
+     "price": 1.79,
      "per": "un",
      "label": "2 l unidade",
      "note": "folheto oficial"
@@ -24934,7 +24819,7 @@
     {
      "id": "ice-tea-de-pessego-zero-acucar",
      "name": "Ice Tea de Pêssego Zero Açúcar",
-     "price": 1.99,
+     "price": 1.79,
      "per": "un",
      "label": "2 l unidade",
      "note": "folheto oficial"
@@ -25229,214 +25114,11 @@
     }
    ],
    "check": {
-    "date": "2026-12-21",
-    "result": "novo"
+    "date": "2026-12-22",
+    "result": "sem-novo"
    },
    "readVersion": 3,
    "plan": [
-    {
-     "date": "2026-12-21",
-     "recipes": [
-      {
-       "id": "carbonara",
-       "slot": 1,
-       "meal": "Almoço",
-       "name": "Esparguete à Carbonara",
-       "original": "Spaghetti alla Carbonara",
-       "cuisine": "Italiana",
-       "description": "Massa cremosa feita só com ovo, queijo e carne curada, sem natas.",
-       "servings": "4 pessoas",
-       "time": "25 min",
-       "difficulty": "Média",
-       "veg": false,
-       "allergens": [
-        "gluten",
-        "ovos",
-        "lactose"
-       ],
-       "est": 4.45,
-       "imgDesc": "Spaghetti alla carbonara with crispy bacon, egg yolk sauce, pecorino and black pepper in a white bowl",
-       "mainCost": 2.87,
-       "ingredients": [
-        {
-         "item": "Bacon ou pancetta em cubos",
-         "qty": "200 g",
-         "price": 14.33,
-         "per": "kg",
-         "amount": 0.2,
-         "label": "2,15 € (150 g embalagem)",
-         "note": "folheto: Presunto Finíssimo",
-         "promoId": "presunto-finissimo"
-        },
-        {
-         "item": "Esparguete",
-         "qty": "400 g"
-        },
-        {
-         "item": "Gemas",
-         "qty": "4"
-        },
-        {
-         "item": "Ovo inteiro",
-         "qty": "1"
-        },
-        {
-         "item": "Queijo pecorino ou parmesão ralado",
-         "qty": "80 g"
-        },
-        {
-         "item": "Pimenta preta moída",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Sal para a água",
-         "qty": "1 c. sopa"
-        },
-        {
-         "item": "Salada de rúcula (acompanhamento)",
-         "qty": "1 prato"
-        }
-       ],
-       "steps": [
-        "Coloque a água a ferver com sal e cozinhe o esparguete até ficar al dente (cerca de 9 min), guardando 1 chávena da água.",
-        "Frite o bacon em lume médio, sem gordura, 6 a 8 min até ficar dourado.",
-        "Misture num recipiente as gemas, o ovo, o queijo e muita pimenta.",
-        "Escorra a massa e junte ao bacon, com o lume desligado.",
-        "Junte a mistura de ovo e mexa depressa, adicionando água da massa até ficar um molho cremoso.",
-        "Sirva de imediato, com queijo por cima e salada de rúcula.",
-        "Dica do chef: Fora do lume, o ovo cria creme em vez de ovo mexido."
-       ],
-       "imageQuery": "Spaghetti alla Carbonara Italiana",
-       "compare": [
-        {
-         "market": "Aldi",
-         "product": "Presunto Finíssimo",
-         "price": 14.33,
-         "per": "kg",
-         "total": 2.87,
-         "promoId": "presunto-finissimo"
-        },
-        {
-         "market": "Pingo Doce",
-         "product": "Presunto naco 9m pingo doce 350g",
-         "price": 15.69,
-         "per": "kg",
-         "total": 3.14,
-         "promoId": "presunto-naco-9m-pingo-doce-350g"
-        }
-       ],
-       "image": "/meals/lib-carbonara-bb3b5929.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      },
-      {
-       "id": "lulas-guisadas",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Lulas Guisadas com Batata",
-       "original": "Lulas Guisadas",
-       "cuisine": "Portuguesa",
-       "description": "Lulas tenras guisadas lentamente com tomate, pimento e batata, servidas com arroz branco.",
-       "servings": "4 pessoas",
-       "time": "50 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "marisco"
-       ],
-       "est": 4.85,
-       "imgDesc": "Stewed squid rings in tomato sauce with potatoes, served with white rice",
-       "mainCost": 5.49,
-       "ingredients": [
-        {
-         "item": "Lulas limpas",
-         "qty": "800 g",
-         "price": 6.86,
-         "per": "kg",
-         "amount": 0.8,
-         "label": "5,49 € (800 g embalagem)",
-         "note": "folheto: Lulas Limpas",
-         "promoId": "lulas-limpas"
-        },
-        {
-         "item": "Batata",
-         "qty": "600 g"
-        },
-        {
-         "item": "Arroz branco",
-         "qty": "250 g"
-        },
-        {
-         "item": "Cebola",
-         "qty": "2"
-        },
-        {
-         "item": "Alho",
-         "qty": "3 dentes"
-        },
-        {
-         "item": "Tomate maduro",
-         "qty": "3"
-        },
-        {
-         "item": "Pimento verde",
-         "qty": "1"
-        },
-        {
-         "item": "Vinho branco",
-         "qty": "1 copo"
-        },
-        {
-         "item": "Louro",
-         "qty": "1 folha"
-        },
-        {
-         "item": "Azeite",
-         "qty": "4 c. sopa"
-        },
-        {
-         "item": "Coentros",
-         "qty": "1 molho"
-        }
-       ],
-       "steps": [
-        "Corte as lulas em anéis ou tiras de 2 cm.",
-        "Refogue cebola, alho e pimento em tiras no azeite 8 min com o louro.",
-        "Junte o tomate picado e cozinhe 8 min.",
-        "Adicione as lulas, o vinho branco e meio copo de água. Tape e cozinhe em lume brando 25 min.",
-        "Junte a batata em cubos e cozinhe mais 15 a 20 min, até estar macia.",
-        "Cozinhe o arroz branco à parte (18 min) e sirva as lulas com coentros picados.",
-        "Dica do chef: Não mexa demasiado: as lulas devem ficar com o corte intacto."
-       ],
-       "imageQuery": "Lulas Guisadas Portuguesa",
-       "compare": [
-        {
-         "market": "Aldi",
-         "product": "Lulas Limpas",
-         "price": 6.86,
-         "per": "kg",
-         "total": 5.49,
-         "promoId": "lulas-limpas"
-        },
-        {
-         "market": "Pingo Doce",
-         "product": "Lulas limpas 20/40 pescanova 450g",
-         "price": 13.31,
-         "per": "kg",
-         "total": 10.65,
-         "promoId": "lulas-limpas-20-40-pescanova-450g"
-        }
-       ],
-       "image": "/meals/lib-lulas-guisadas-3903aac1.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      }
-     ]
-    },
     {
      "date": "2026-12-22",
      "recipes": [
@@ -25533,83 +25215,76 @@
        }
       },
       {
-       "id": "kafta",
+       "id": "arroz-pato",
        "slot": 2,
        "meal": "Jantar",
-       "name": "Kafta de Carne com Hummus e Pão",
-       "original": "كفتة (Kafta)",
-       "cuisine": "Libanesa",
-       "description": "Espetos de carne picada com salsa e especiarias, servidos com hummus e salada.",
+       "name": "Arroz de Pato",
+       "original": "Arroz de Pato",
+       "cuisine": "Portuguesa",
+       "description": "Arroz cozido no caldo do pato, com carne desfiada e chouriço, gratinado no forno.",
        "servings": "4 pessoas",
-       "time": "35 min",
-       "difficulty": "Fácil",
+       "time": "1h 15min",
+       "difficulty": "Média",
        "veg": false,
-       "allergens": [
-        "gluten",
-        "frutos-secos"
-       ],
-       "est": 4.95,
-       "imgDesc": "Lebanese kafta meat skewers with hummus, pita bread and tomato cucumber salad",
-       "mainCost": 7.69,
+       "allergens": [],
+       "est": 3.9,
+       "imgDesc": "Portuguese duck rice arroz de pato, baked with shredded duck, sliced chouriço and orange slices in a clay dish",
+       "mainCost": 8.85,
        "ingredients": [
         {
-         "item": "Carne picada",
-         "qty": "700 g",
-         "price": 10.99,
+         "item": "Pato",
+         "qty": "1,5 kg",
+         "price": 5.9,
          "per": "kg",
-         "amount": 0.7,
-         "label": "10,99 € (1 kg embalagem)",
-         "note": "folheto: Preparado de Carne Picada de Bovino",
-         "promoId": "preparado-de-carne-picada-de-bovino"
+         "amount": 1.5,
+         "label": "12,99 € (2.2 kg embalagem)",
+         "note": "folheto: Pato Inteiro Confitado",
+         "promoId": "pato-inteiro-confitado"
         },
         {
-         "item": "Salsa",
-         "qty": "1 molho"
+         "item": "Arroz agulha",
+         "qty": "300 g"
+        },
+        {
+         "item": "Chouriço de carne",
+         "qty": "150 g"
         },
         {
          "item": "Cebola",
-         "qty": "1"
-        },
-        {
-         "item": "Canela",
-         "qty": "1/2 c. chá"
-        },
-        {
-         "item": "Pimenta da Jamaica ou noz-moscada",
-         "qty": "1/2 c. chá"
-        },
-        {
-         "item": "Hummus",
-         "qty": "200 g"
-        },
-        {
-         "item": "Pão pita",
-         "qty": "4"
-        },
-        {
-         "item": "Tomate",
          "qty": "2"
         },
         {
-         "item": "Pepino",
-         "qty": "1"
+         "item": "Alho",
+         "qty": "3 dentes"
         },
         {
-         "item": "Hortelã",
-         "qty": "algumas folhas"
+         "item": "Louro",
+         "qty": "2 folhas"
+        },
+        {
+         "item": "Vinho branco",
+         "qty": "1 copo"
+        },
+        {
+         "item": "Azeite",
+         "qty": "4 c. sopa"
+        },
+        {
+         "item": "Laranja (casca e gomos)",
+         "qty": "1"
         }
        ],
        "steps": [
-        "Misture a carne com cebola ralada, salsa picada, especiarias, sal e pimenta.",
-        "Divida em 8 e molde em volta de espetos.",
-        "Grelhe 8 a 10 min, virando.",
-        "Aqueça o pão.",
-        "Prepare a salada de tomate, pepino e hortelã.",
-        "Sirva com hummus.",
-        "Dica do chef: Molhe as mãos para moldar a kafta sem se colar."
+        "Cozinhe o pato em água com cebola, louro e sal 45 min; escorra, retire a carne e desfie, guardando o caldo.",
+        "Refogue cebola, alho e metade do chouriço em azeite 10 min; junte o vinho branco.",
+        "Adicione o arroz e 3 medidas do caldo quente.",
+        "Cozinhe 12 min e junte a carne desfiada.",
+        "Transfira para uma travessa, cubra com o restante chouriço em rodelas e leve ao forno a 220 ºC 10 min.",
+        "Sirva com gomos de laranja.",
+        "Dica do chef: Guarde o caldo do pato: é o segredo do sabor do arroz."
        ],
-       "imageQuery": "كفتة (Kafta) Libanesa",
-       "image": "/meals/lib-kafta-5b093897.webp",
+       "imageQuery": "Arroz de Pato Portuguesa",
+       "image": "/meals/lib-arroz-pato-1c64bf09.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -25717,104 +25392,79 @@
        }
       },
       {
-       "id": "strogonoff",
+       "id": "pasta-atum",
        "slot": 2,
        "meal": "Jantar",
-       "name": "Strogonoff de Frango com Arroz e Batata Palha",
-       "original": "Estrogonofe de Frango",
-       "cuisine": "Brasileira",
-       "description": "Frango em molho cremoso de tomate e natas, com arroz branco e batata palha.",
+       "name": "Massa com Atum, Tomate e Alcaparras",
+       "original": "Pasta al Tonno",
+       "cuisine": "Italiana",
+       "description": "Esparguete com tomate, atum e alcaparras: rápido e cheio de sabor.",
        "servings": "4 pessoas",
-       "time": "35 min",
+       "time": "25 min",
        "difficulty": "Fácil",
        "veg": false,
        "allergens": [
-        "lactose"
+        "gluten",
+        "peixe"
        ],
-       "est": 3.6,
-       "imgDesc": "Chicken stroganoff in creamy sauce with white rice and straw potato sticks",
-       "mainCost": 3.14,
+       "est": 3.1,
+       "imgDesc": "Spaghetti with tuna, tomato sauce, capers and parsley on a plate",
+       "mainCost": 4.11,
        "ingredients": [
         {
-         "item": "Peito de frango em cubos",
-         "qty": "700 g",
-         "price": 4.49,
+         "item": "Atum",
+         "qty": "400 g",
+         "price": 10.28,
          "per": "kg",
-         "amount": 0.7,
-         "label": "4,49 € (kg)",
-         "note": "folheto: Frango Campestre com Miúdos",
-         "promoId": "frango-campestre-com-miudos"
+         "amount": 0.4,
+         "label": "0,74 € (72 g unidade)",
+         "note": "folheto: Posta de Atum em Óleo",
+         "promoId": "posta-de-atum-em-oleo"
         },
         {
-         "item": "Arroz branco",
-         "qty": "300 g"
+         "item": "Esparguete",
+         "qty": "350 g"
         },
         {
-         "item": "Batata palha",
-         "qty": "150 g"
-        },
-        {
-         "item": "Natas",
-         "qty": "200 ml"
-        },
-        {
-         "item": "Cogumelos",
-         "qty": "200 g"
-        },
-        {
-         "item": "Cebola",
-         "qty": "1"
+         "item": "Tomate pelado",
+         "qty": "400 g"
         },
         {
          "item": "Alho",
          "qty": "2 dentes"
         },
         {
-         "item": "Ketchup",
-         "qty": "2 c. sopa"
-        },
-        {
-         "item": "Mostarda",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Conhaque (opcional)",
+         "item": "Alcaparras",
          "qty": "1 c. sopa"
         },
         {
+         "item": "Azeitonas",
+         "qty": "50 g"
+        },
+        {
+         "item": "Piri-piri",
+         "qty": "a gosto"
+        },
+        {
          "item": "Azeite",
-         "qty": "3 c. sopa"
+         "qty": "4 c. sopa"
+        },
+        {
+         "item": "Salsa",
+         "qty": "1 molho"
         }
        ],
        "steps": [
-        "Tempere o frango com sal, pimenta e alho.",
-        "Doure em azeite; reserve.",
-        "Refogue a cebola, junte os cogumelos laminados e salteie 5 min.",
-        "Regresse o frango, adicione ketchup, mostarda e conhaque; cozinhe 5 min.",
-        "Junte as natas em lume brando e aqueça sem ferver, 3 min.",
-        "Sirva com arroz e batata palha.",
-        "Dica do chef: Junte as natas fora do lume forte para não talhar."
+        "Cozinhe o esparguete al dente.",
+        "Refogue o alho e o piri-piri em azeite.",
+        "Junte o tomate e cozinhe 10 min.",
+        "Adicione o atum, alcaparras e azeitonas; aqueça 2 min.",
+        "Envolva a massa no molho.",
+        "Finalize com salsa.",
+        "Dica do chef: Junte o atum no fim para não secar."
        ],
-       "imageQuery": "Estrogonofe de Frango Brasileira",
-       "compare": [
-        {
-         "market": "Continente",
-         "product": "Frango Inteiro com Miúdos Continente",
-         "price": 2.49,
-         "per": "kg",
-         "total": 1.74,
-         "promoId": "frango-inteiro-com-miudos-continente"
-        },
-        {
-         "market": "Aldi",
-         "product": "Frango Campestre com Miúdos",
-         "price": 4.49,
-         "per": "kg",
-         "total": 3.14,
-         "promoId": "frango-campestre-com-miudos"
-        }
-       ],
-       "image": "/meals/lib-strogonoff-1d5e3d48.webp",
+       "imageQuery": "Pasta al Tonno Italiana",
+       "image": "/meals/lib-pasta-atum-fe5702f9.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -26102,76 +25752,83 @@
        }
       },
       {
-       "id": "arroz-pato",
+       "id": "kafta",
        "slot": 2,
        "meal": "Jantar",
-       "name": "Arroz de Pato",
-       "original": "Arroz de Pato",
-       "cuisine": "Portuguesa",
-       "description": "Arroz cozido no caldo do pato, com carne desfiada e chouriço, gratinado no forno.",
+       "name": "Kafta de Carne com Hummus e Pão",
+       "original": "كفتة (Kafta)",
+       "cuisine": "Libanesa",
+       "description": "Espetos de carne picada com salsa e especiarias, servidos com hummus e salada.",
        "servings": "4 pessoas",
-       "time": "1h 15min",
-       "difficulty": "Média",
+       "time": "35 min",
+       "difficulty": "Fácil",
        "veg": false,
-       "allergens": [],
-       "est": 3.9,
-       "imgDesc": "Portuguese duck rice arroz de pato, baked with shredded duck, sliced chouriço and orange slices in a clay dish",
-       "mainCost": 8.85,
+       "allergens": [
+        "gluten",
+        "frutos-secos"
+       ],
+       "est": 4.95,
+       "imgDesc": "Lebanese kafta meat skewers with hummus, pita bread and tomato cucumber salad",
+       "mainCost": 7.69,
        "ingredients": [
         {
-         "item": "Pato",
-         "qty": "1,5 kg",
-         "price": 5.9,
+         "item": "Carne picada",
+         "qty": "700 g",
+         "price": 10.99,
          "per": "kg",
-         "amount": 1.5,
-         "label": "12,99 € (2.2 kg embalagem)",
-         "note": "folheto: Pato Inteiro Confitado",
-         "promoId": "pato-inteiro-confitado"
+         "amount": 0.7,
+         "label": "10,99 € (1 kg embalagem)",
+         "note": "folheto: Preparado de Carne Picada de Bovino",
+         "promoId": "preparado-de-carne-picada-de-bovino"
         },
         {
-         "item": "Arroz agulha",
-         "qty": "300 g"
-        },
-        {
-         "item": "Chouriço de carne",
-         "qty": "150 g"
+         "item": "Salsa",
+         "qty": "1 molho"
         },
         {
          "item": "Cebola",
+         "qty": "1"
+        },
+        {
+         "item": "Canela",
+         "qty": "1/2 c. chá"
+        },
+        {
+         "item": "Pimenta da Jamaica ou noz-moscada",
+         "qty": "1/2 c. chá"
+        },
+        {
+         "item": "Hummus",
+         "qty": "200 g"
+        },
+        {
+         "item": "Pão pita",
+         "qty": "4"
+        },
+        {
+         "item": "Tomate",
          "qty": "2"
         },
         {
-         "item": "Alho",
-         "qty": "3 dentes"
-        },
-        {
-         "item": "Louro",
-         "qty": "2 folhas"
-        },
-        {
-         "item": "Vinho branco",
-         "qty": "1 copo"
-        },
-        {
-         "item": "Azeite",
-         "qty": "4 c. sopa"
-        },
-        {
-         "item": "Laranja (casca e gomos)",
+         "item": "Pepino",
          "qty": "1"
+        },
+        {
+         "item": "Hortelã",
+         "qty": "algumas folhas"
         }
        ],
        "steps": [
-        "Cozinhe o pato em água com cebola, louro e sal 45 min; escorra, retire a carne e desfie, guardando o caldo.",
-        "Refogue cebola, alho e metade do chouriço em azeite 10 min; junte o vinho branco.",
-        "Adicione o arroz e 3 medidas do caldo quente.",
-        "Cozinhe 12 min e junte a carne desfiada.",
-        "Transfira para uma travessa, cubra com o restante chouriço em rodelas e leve ao forno a 220 ºC 10 min.",
-        "Sirva com gomos de laranja.",
-        "Dica do chef: Guarde o caldo do pato: é o segredo do sabor do arroz."
+        "Misture a carne com cebola ralada, salsa picada, especiarias, sal e pimenta.",
+        "Divida em 8 e molde em volta de espetos.",
+        "Grelhe 8 a 10 min, virando.",
+        "Aqueça o pão.",
+        "Prepare a salada de tomate, pepino e hortelã.",
+        "Sirva com hummus.",
+        "Dica do chef: Molhe as mãos para moldar a kafta sem se colar."
        ],
-       "imageQuery": "Arroz de Pato Portuguesa",
-       "image": "/meals/lib-arroz-pato-1c64bf09.webp",
+       "imageQuery": "كفتة (Kafta) Libanesa",
+       "image": "/meals/lib-kafta-5b093897.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -26581,13 +26238,6 @@
    ],
    "hist": [
     {
-     "date": "2026-12-07",
-     "ids": [
-      "lasanha",
-      "entrecosto-forno"
-     ]
-    },
-    {
      "date": "2026-12-08",
      "ids": [
       "chili",
@@ -26676,6 +26326,13 @@
      "ids": [
       "carbonara",
       "lulas-guisadas"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "ids": [
+      "gambas-ajillo",
+      "arroz-pato"
      ]
     }
    ],
@@ -27149,8 +26806,9 @@
     }
    ],
    "check": {
-    "date": "2026-12-21",
-    "result": "sem-folheto"
+    "date": "2026-12-22",
+    "result": "sem-folheto",
+    "note": "candidatos: antevisao-folheto-intermarche-super-26-a-31-dezembro-48-paginas-para-a-passagem-de-ano-319371 | só 0 produtos legíveis (mínimo 2)"
    },
    "plan": [],
    "hist": [
