@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T11:04:53.307Z",
+ "updatedAt": "2026-12-27T11:09:27.372Z",
  "markets": [
   {
    "name": "Continente",
@@ -11672,9 +11672,9 @@
     }
    ],
    "check": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "result": "sem-folheto",
-    "note": "candidatos: antevisao-folheto-continente-promocoes-de-26-a-31-dezembro-edicao-digital-319419 | antevisao-folheto-continente-bom-dia-26-a-31-dezembro-passagem-de-ano-319422 | só 0 produtos legíveis (mínimo 2)"
+    "note": "candidatos: antevisao-folheto-continente-bom-dia-26-a-31-dezembro-passagem-de-ano-319422 | só 0 produtos legíveis (mínimo 2)"
    },
    "readVersion": 3,
    "plan": [],
@@ -11795,127 +11795,52 @@
    ],
    "recipes": [
     {
-     "id": "moules-marinieres",
+     "id": "moqueca",
      "slot": 1,
      "meal": "Almoço",
-     "name": "Mexilhões à Marinheira com Batata Frita",
-     "original": "Moules Marinières",
-     "cuisine": "Francesa",
-     "description": "Mexilhões em vinho branco, chalota e salsa, com batata frita crocante.",
+     "name": "Moqueca de Peixe com Arroz",
+     "original": "Moqueca Capixaba",
+     "cuisine": "Brasileira",
+     "description": "Peixe cozinhado em leite de coco, tomate e pimento, com coentros e arroz branco.",
      "servings": "4 pessoas",
-     "time": "30 min",
+     "time": "45 min",
      "difficulty": "Fácil",
      "veg": false,
      "allergens": [
-      "marisco"
+      "peixe"
      ],
-     "est": 4.5,
-     "imgDesc": "Moules marinières, mussels in white wine and parsley sauce in a pot, with french fries",
-     "mainCost": 2.99,
+     "est": 5.15,
+     "imgDesc": "Brazilian fish moqueca stew in coconut milk with peppers and tomato, with white rice and cilantro",
+     "mainCost": 8.88,
      "ingredients": [
       {
-       "item": "Mexilhões",
-       "qty": "1,5 kg",
-       "price": 1.99,
-       "per": "kg",
-       "amount": 1.5,
-       "label": "1,99 € a embalagem de 1 kg",
-       "note": "folheto: Mexilhao 1kg cpg15",
-       "promoId": "mexilhao-1kg-cpg15"
-      },
-      {
-       "item": "Chalotas ou cebola",
-       "qty": "3"
-      },
-      {
-       "item": "Alho",
-       "qty": "2 dentes"
-      },
-      {
-       "item": "Vinho branco",
-       "qty": "300 ml"
-      },
-      {
-       "item": "Manteiga",
-       "qty": "40 g"
-      },
-      {
-       "item": "Salsa",
-       "qty": "1 molho"
-      },
-      {
-       "item": "Natas",
-       "qty": "100 ml"
-      },
-      {
-       "item": "Batata",
-       "qty": "800 g"
-      },
-      {
-       "item": "Óleo para fritar",
-       "qty": "400 ml"
-      }
-     ],
-     "steps": [
-      "Lave os mexilhões, remova as barbas e descarte os que estiverem abertos.",
-      "Derreta a manteiga e refogue a chalota e o alho 4 min.",
-      "Junte o vinho e deixe ferver 2 min.",
-      "Adicione os mexilhões, tape e cozinhe 5 a 6 min, agitando a panela, até abrirem.",
-      "Junte as natas e salsa picada.",
-      "Frite as batatas em palitos e sirva com os mexilhões e o caldo.",
-      "Dica do chef: Descarte os mexilhões que não abrirem."
-     ],
-     "imageQuery": "Moules Marinières Francesa",
-     "image": "/meals/lib-moules-marinieres-be086fd7.webp",
-     "imageCredit": {
-      "name": "Imagem gerada por IA",
-      "url": ""
-     }
-    },
-    {
-     "id": "caldeirada",
-     "slot": 2,
-     "meal": "Jantar",
-     "name": "Caldeirada de Peixe",
-     "original": "Caldeirada",
-     "cuisine": "Portuguesa",
-     "description": "Peixe em camadas com batata, tomate e pimento, cozinhado lentamente num caldo aromático.",
-     "servings": "4 pessoas",
-     "time": "55 min",
-     "difficulty": "Média",
-     "veg": false,
-     "allergens": [
-      "peixe",
-      "marisco"
-     ],
-     "est": 5.8,
-     "imgDesc": "Portuguese fish stew caldeirada with fish steaks, potatoes, tomato and peppers in a pot, toasted bread",
-     "mainCost": 11.1,
-     "ingredients": [
-      {
-       "item": "Peixe fresco em postas",
-       "qty": "1 kg",
+       "item": "Postas de peixe",
+       "qty": "800 g",
        "price": 11.1,
        "per": "kg",
-       "amount": 1,
+       "amount": 0.8,
        "label": "9,99 € a embalagem de 900 g",
        "note": "folheto: Filetes pescada argentina pescanova 900g",
        "promoId": "filetes-pescada-argentina-pescanova-900g"
       },
       {
-       "item": "Batata",
-       "qty": "800 g"
+       "item": "Arroz branco",
+       "qty": "300 g"
+      },
+      {
+       "item": "Leite de coco",
+       "qty": "400 ml"
       },
       {
        "item": "Cebola",
        "qty": "2"
       },
       {
-       "item": "Tomate maduro",
-       "qty": "4"
+       "item": "Tomate",
+       "qty": "3"
       },
       {
-       "item": "Pimento verde",
+       "item": "Pimento",
        "qty": "1"
       },
       {
@@ -11923,36 +11848,115 @@
        "qty": "3 dentes"
       },
       {
-       "item": "Louro",
-       "qty": "2 folhas"
+       "item": "Coentros",
+       "qty": "1 molho"
+      },
+      {
+       "item": "Lima",
+       "qty": "1"
+      },
+      {
+       "item": "Azeite de dendê ou azeite",
+       "qty": "3 c. sopa"
+      },
+      {
+       "item": "Piri-piri",
+       "qty": "a gosto"
+      }
+     ],
+     "steps": [
+      "Tempere o peixe com lima, alho, sal e pimenta, 20 min.",
+      "Em panela larga, faça camadas de cebola, tomate e pimento em rodelas.",
+      "Coloque o peixe por cima e regue com azeite.",
+      "Junte o leite de coco e piri-piri; tape e cozinhe 15 a 20 min em lume brando.",
+      "Cozinhe o arroz branco.",
+      "Finalize com coentros e sirva com arroz.",
+      "Dica do chef: Não mexa o peixe: abane suavemente a panela."
+     ],
+     "imageQuery": "Moqueca Capixaba Brasileira",
+     "image": "/meals/lib-moqueca-425d828f.webp",
+     "imageCredit": {
+      "name": "Imagem gerada por IA",
+      "url": ""
+     }
+    },
+    {
+     "id": "porco-alentejana",
+     "slot": 2,
+     "meal": "Jantar",
+     "name": "Carne de Porco à Alentejana",
+     "original": "Carne de Porco à Alentejana",
+     "cuisine": "Portuguesa",
+     "description": "Cubos de porco marinados com amêijoas, batata frita e coentros: a mais famosa mistura de mar e serra.",
+     "servings": "4 pessoas",
+     "time": "50 min",
+     "difficulty": "Média",
+     "veg": false,
+     "allergens": [
+      "marisco"
+     ],
+     "est": 7.55,
+     "imgDesc": "Carne de porco à alentejana, pork cubes with clams, fried potato cubes and coriander",
+     "mainCost": 7.34,
+     "ingredients": [
+      {
+       "item": "Porco em cubos",
+       "qty": "700 g",
+       "price": 10.48,
+       "per": "kg",
+       "amount": 0.7,
+       "label": "4,19 € a embalagem de 400 g",
+       "note": "folheto: Lombos de pangasius pescanova 400g",
+       "promoId": "lombos-de-pangasius-pescanova-400g"
+      },
+      {
+       "item": "Amêijoas",
+       "qty": "500 g"
+      },
+      {
+       "item": "Batata",
+       "qty": "600 g"
+      },
+      {
+       "item": "Alho",
+       "qty": "4 dentes"
+      },
+      {
+       "item": "Colorau",
+       "qty": "1 c. sopa"
       },
       {
        "item": "Vinho branco",
        "qty": "1 copo"
       },
       {
-       "item": "Azeite",
-       "qty": "5 c. sopa"
+       "item": "Louro",
+       "qty": "2 folhas"
       },
       {
        "item": "Coentros",
        "qty": "1 molho"
       },
       {
-       "item": "Pão torrado",
-       "qty": "4 fatias"
+       "item": "Limão",
+       "qty": "1"
+      },
+      {
+       "item": "Azeite e óleo",
+       "qty": "a gosto"
       }
      ],
      "steps": [
-      "Numa panela larga, forre o fundo com cebola, tomate e pimento em rodelas e alho laminado.",
-      "Cubra com a batata em rodelas finas e depois o peixe em postas.",
-      "Junte louro, azeite, vinho branco, sal e um copo de água.",
-      "Tape e cozinhe em lume brando 30 a 35 min, sem mexer (só abane a panela).",
-      "Sirva sobre pão torrado e polvilhe com coentros.",
-      "Dica do chef: Nunca mexa com colher: abane a panela para não desfazer o peixe."
+      "Marine o porco em cubos com alho, colorau, louro, vinho, sal e pimenta, 3 horas.",
+      "Deixe as amêijoas em água com sal 1 hora para largarem a areia.",
+      "Corte a batata em cubos e frite até dourar.",
+      "Frite o porco escorrido em azeite quente até ficar dourado; reduza o lume e cozinhe 15 min.",
+      "Junte as amêijoas, tape e cozinhe 4 min até abrirem; descarte as que ficarem fechadas.",
+      "Misture a batata, coentros e sirva com limão.",
+      "Dica do chef: Frite o porco em lume forte para selar o sumo."
      ],
-     "imageQuery": "Caldeirada Portuguesa",
-     "image": "/meals/lib-caldeirada-50124beb.webp",
+     "imageQuery": "Carne de Porco à Alentejana Portuguesa",
+     "image": "/meals/lib-porco-alentejana-d2352674.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
@@ -20585,179 +20589,10 @@
     }
    ],
    "check": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "result": "sem-novo"
    },
    "plan": [
-    {
-     "date": "2026-12-26",
-     "recipes": [
-      {
-       "id": "moules-marinieres",
-       "slot": 1,
-       "meal": "Almoço",
-       "name": "Mexilhões à Marinheira com Batata Frita",
-       "original": "Moules Marinières",
-       "cuisine": "Francesa",
-       "description": "Mexilhões em vinho branco, chalota e salsa, com batata frita crocante.",
-       "servings": "4 pessoas",
-       "time": "30 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "marisco"
-       ],
-       "est": 4.5,
-       "imgDesc": "Moules marinières, mussels in white wine and parsley sauce in a pot, with french fries",
-       "mainCost": 2.99,
-       "ingredients": [
-        {
-         "item": "Mexilhões",
-         "qty": "1,5 kg",
-         "price": 1.99,
-         "per": "kg",
-         "amount": 1.5,
-         "label": "1,99 € a embalagem de 1 kg",
-         "note": "folheto: Mexilhao 1kg cpg15",
-         "promoId": "mexilhao-1kg-cpg15"
-        },
-        {
-         "item": "Chalotas ou cebola",
-         "qty": "3"
-        },
-        {
-         "item": "Alho",
-         "qty": "2 dentes"
-        },
-        {
-         "item": "Vinho branco",
-         "qty": "300 ml"
-        },
-        {
-         "item": "Manteiga",
-         "qty": "40 g"
-        },
-        {
-         "item": "Salsa",
-         "qty": "1 molho"
-        },
-        {
-         "item": "Natas",
-         "qty": "100 ml"
-        },
-        {
-         "item": "Batata",
-         "qty": "800 g"
-        },
-        {
-         "item": "Óleo para fritar",
-         "qty": "400 ml"
-        }
-       ],
-       "steps": [
-        "Lave os mexilhões, remova as barbas e descarte os que estiverem abertos.",
-        "Derreta a manteiga e refogue a chalota e o alho 4 min.",
-        "Junte o vinho e deixe ferver 2 min.",
-        "Adicione os mexilhões, tape e cozinhe 5 a 6 min, agitando a panela, até abrirem.",
-        "Junte as natas e salsa picada.",
-        "Frite as batatas em palitos e sirva com os mexilhões e o caldo.",
-        "Dica do chef: Descarte os mexilhões que não abrirem."
-       ],
-       "imageQuery": "Moules Marinières Francesa",
-       "image": "/meals/lib-moules-marinieres-be086fd7.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      },
-      {
-       "id": "caldeirada",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Caldeirada de Peixe",
-       "original": "Caldeirada",
-       "cuisine": "Portuguesa",
-       "description": "Peixe em camadas com batata, tomate e pimento, cozinhado lentamente num caldo aromático.",
-       "servings": "4 pessoas",
-       "time": "55 min",
-       "difficulty": "Média",
-       "veg": false,
-       "allergens": [
-        "peixe",
-        "marisco"
-       ],
-       "est": 5.8,
-       "imgDesc": "Portuguese fish stew caldeirada with fish steaks, potatoes, tomato and peppers in a pot, toasted bread",
-       "mainCost": 11.1,
-       "ingredients": [
-        {
-         "item": "Peixe fresco em postas",
-         "qty": "1 kg",
-         "price": 11.1,
-         "per": "kg",
-         "amount": 1,
-         "label": "9,99 € a embalagem de 900 g",
-         "note": "folheto: Filetes pescada argentina pescanova 900g",
-         "promoId": "filetes-pescada-argentina-pescanova-900g"
-        },
-        {
-         "item": "Batata",
-         "qty": "800 g"
-        },
-        {
-         "item": "Cebola",
-         "qty": "2"
-        },
-        {
-         "item": "Tomate maduro",
-         "qty": "4"
-        },
-        {
-         "item": "Pimento verde",
-         "qty": "1"
-        },
-        {
-         "item": "Alho",
-         "qty": "3 dentes"
-        },
-        {
-         "item": "Louro",
-         "qty": "2 folhas"
-        },
-        {
-         "item": "Vinho branco",
-         "qty": "1 copo"
-        },
-        {
-         "item": "Azeite",
-         "qty": "5 c. sopa"
-        },
-        {
-         "item": "Coentros",
-         "qty": "1 molho"
-        },
-        {
-         "item": "Pão torrado",
-         "qty": "4 fatias"
-        }
-       ],
-       "steps": [
-        "Numa panela larga, forre o fundo com cebola, tomate e pimento em rodelas e alho laminado.",
-        "Cubra com a batata em rodelas finas e depois o peixe em postas.",
-        "Junte louro, azeite, vinho branco, sal e um copo de água.",
-        "Tape e cozinhe em lume brando 30 a 35 min, sem mexer (só abane a panela).",
-        "Sirva sobre pão torrado e polvilhe com coentros.",
-        "Dica do chef: Nunca mexa com colher: abane a panela para não desfazer o peixe."
-       ],
-       "imageQuery": "Caldeirada Portuguesa",
-       "image": "/meals/lib-caldeirada-50124beb.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      }
-     ]
-    },
     {
      "date": "2026-12-27",
      "recipes": [
@@ -20848,115 +20683,82 @@
        }
       },
       {
-       "id": "pad-thai",
+       "id": "porco-alentejana",
        "slot": 2,
        "meal": "Jantar",
-       "name": "Pad Thai de Camarão",
-       "original": "ผัดไทย (Pad Thai)",
-       "cuisine": "Tailandesa",
-       "description": "Noodles de arroz salteados com camarão, ovo, rebentos de soja e amendoim.",
+       "name": "Carne de Porco à Alentejana",
+       "original": "Carne de Porco à Alentejana",
+       "cuisine": "Portuguesa",
+       "description": "Cubos de porco marinados com amêijoas, batata frita e coentros: a mais famosa mistura de mar e serra.",
        "servings": "4 pessoas",
-       "time": "35 min",
+       "time": "50 min",
        "difficulty": "Média",
        "veg": false,
        "allergens": [
-        "marisco",
-        "ovos",
-        "frutos-secos",
-        "soja",
-        "peixe"
+        "marisco"
        ],
-       "est": 4.9,
-       "imgDesc": "Shrimp pad thai with rice noodles, egg, bean sprouts, crushed peanuts and lime",
-       "mainCost": 5,
+       "est": 7.55,
+       "imgDesc": "Carne de porco à alentejana, pork cubes with clams, fried potato cubes and coriander",
+       "mainCost": 7.34,
        "ingredients": [
         {
-         "item": "Camarão",
-         "qty": "500 g",
-         "price": 9.99,
+         "item": "Porco em cubos",
+         "qty": "700 g",
+         "price": 10.48,
          "per": "kg",
-         "amount": 0.5,
-         "note": "folheto: Camarão cozido 30/50 emb. kg pd",
-         "promoId": "camarao-cozido-30-50-emb-kg-pd"
+         "amount": 0.7,
+         "label": "4,19 € a embalagem de 400 g",
+         "note": "folheto: Lombos de pangasius pescanova 400g",
+         "promoId": "lombos-de-pangasius-pescanova-400g"
         },
         {
-         "item": "Noodles de arroz",
-         "qty": "250 g"
+         "item": "Amêijoas",
+         "qty": "500 g"
         },
         {
-         "item": "Ovos",
-         "qty": "2"
-        },
-        {
-         "item": "Rebentos de soja",
-         "qty": "150 g"
-        },
-        {
-         "item": "Cebolinho",
-         "qty": "4"
+         "item": "Batata",
+         "qty": "600 g"
         },
         {
          "item": "Alho",
-         "qty": "2 dentes"
+         "qty": "4 dentes"
         },
         {
-         "item": "Molho de peixe",
-         "qty": "2 c. sopa"
-        },
-        {
-         "item": "Molho de soja",
+         "item": "Colorau",
          "qty": "1 c. sopa"
         },
         {
-         "item": "Açúcar",
-         "qty": "1 c. sopa"
+         "item": "Vinho branco",
+         "qty": "1 copo"
         },
         {
-         "item": "Tamarindo ou lima",
-         "qty": "2 c. sopa"
+         "item": "Louro",
+         "qty": "2 folhas"
         },
         {
-         "item": "Amendoim torrado",
-         "qty": "50 g"
+         "item": "Coentros",
+         "qty": "1 molho"
         },
         {
-         "item": "Óleo",
-         "qty": "3 c. sopa"
-        },
-        {
-         "item": "Lima",
+         "item": "Limão",
          "qty": "1"
+        },
+        {
+         "item": "Azeite e óleo",
+         "qty": "a gosto"
         }
        ],
        "steps": [
-        "Demolhe os noodles em água morna 20 min e escorra.",
-        "Misture o molho: peixe, soja, açúcar e tamarindo.",
-        "Salteie o alho e os camarões em óleo bem quente 2 min; reserve.",
-        "Junte os noodles e o molho e salteie 3 min.",
-        "Faça um canto, mexa os ovos, misture tudo.",
-        "Junte rebentos, cebolinho e camarão; sirva com amendoim e lima.",
-        "Dica do chef: Frite em lume muito forte e em pequenas quantidades."
+        "Marine o porco em cubos com alho, colorau, louro, vinho, sal e pimenta, 3 horas.",
+        "Deixe as amêijoas em água com sal 1 hora para largarem a areia.",
+        "Corte a batata em cubos e frite até dourar.",
+        "Frite o porco escorrido em azeite quente até ficar dourado; reduza o lume e cozinhe 15 min.",
+        "Junte as amêijoas, tape e cozinhe 4 min até abrirem; descarte as que ficarem fechadas.",
+        "Misture a batata, coentros e sirva com limão.",
+        "Dica do chef: Frite o porco em lume forte para selar o sumo."
        ],
-       "imageQuery": "ผัดไทย (Pad Thai) Tailandesa",
-       "compare": [
-        {
-         "market": "Aldi",
-         "product": "Camarão Vannamei 20/30",
-         "price": 6.99,
-         "per": "kg",
-         "total": 3.5,
-         "promoId": "camarao-vannamei-20-30"
-        },
-        {
-         "market": "Pingo Doce",
-         "product": "Camarão cozido 30/50 emb. kg pd",
-         "price": 9.99,
-         "per": "kg",
-         "total": 5,
-         "promoId": "camarao-cozido-30-50-emb-kg-pd"
-        }
-       ],
-       "image": "/meals/lib-pad-thai-072caa11.webp",
+       "imageQuery": "Carne de Porco à Alentejana Portuguesa",
+       "image": "/meals/lib-porco-alentejana-d2352674.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -20966,13 +20768,6 @@
     }
    ],
    "hist": [
-    {
-     "date": "2026-12-12",
-     "ids": [
-      "puttanesca",
-      "calamares"
-     ]
-    },
     {
      "date": "2026-12-13",
      "ids": [
@@ -21062,6 +20857,13 @@
      "ids": [
       "moules-marinieres",
       "caldeirada"
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "ids": [
+      "moqueca",
+      "porco-alentejana"
      ]
     }
    ],
@@ -21817,7 +21619,7 @@
     }
    ],
    "check": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "result": "sem-folheto"
    },
    "plan": [],
@@ -21939,41 +21741,45 @@
    ],
    "recipes": [
     {
-     "id": "arroz-marisco",
+     "id": "lulas-guisadas",
      "slot": 1,
      "meal": "Almoço",
-     "name": "Arroz de Marisco",
-     "original": "Arroz de Marisco",
+     "name": "Lulas Guisadas com Batata",
+     "original": "Lulas Guisadas",
      "cuisine": "Portuguesa",
-     "description": "Arroz malandrinho com camarão e mexilhão, num caldo de tomate e coentros.",
+     "description": "Lulas tenras guisadas lentamente com tomate, pimento e batata, servidas com arroz branco.",
      "servings": "4 pessoas",
      "time": "50 min",
-     "difficulty": "Média",
+     "difficulty": "Fácil",
      "veg": false,
      "allergens": [
       "marisco"
      ],
-     "est": 6.15,
-     "imgDesc": "Portuguese seafood rice, wet rice with prawns and mussels and fresh coriander in a pot",
-     "mainCost": 5.59,
+     "est": 4.85,
+     "imgDesc": "Stewed squid rings in tomato sauce with potatoes, served with white rice",
+     "mainCost": 5.49,
      "ingredients": [
       {
-       "item": "Marisco (camarão/mexilhão)",
+       "item": "Lulas limpas",
        "qty": "800 g",
-       "price": 6.99,
+       "price": 6.86,
        "per": "kg",
        "amount": 0.8,
-       "label": "6,99 € (kg)",
-       "note": "folheto: Camarão Vannamei 20/30",
-       "promoId": "camarao-vannamei-20-30"
+       "label": "5,49 € (800 g embalagem)",
+       "note": "folheto: Lulas Limpas",
+       "promoId": "lulas-limpas"
       },
       {
-       "item": "Arroz carolino",
-       "qty": "300 g"
+       "item": "Batata",
+       "qty": "600 g"
+      },
+      {
+       "item": "Arroz branco",
+       "qty": "250 g"
       },
       {
        "item": "Cebola",
-       "qty": "1"
+       "qty": "2"
       },
       {
        "item": "Alho",
@@ -21984,16 +21790,12 @@
        "qty": "3"
       },
       {
-       "item": "Polpa de tomate",
-       "qty": "2 c. sopa"
+       "item": "Pimento verde",
+       "qty": "1"
       },
       {
        "item": "Vinho branco",
        "qty": "1 copo"
-      },
-      {
-       "item": "Coentros",
-       "qty": "1 molho"
       },
       {
        "item": "Louro",
@@ -22004,83 +21806,105 @@
        "qty": "4 c. sopa"
       },
       {
-       "item": "Piri-piri",
-       "qty": "a gosto"
-      },
-      {
-       "item": "Caldo de peixe",
-       "qty": "1,2 l"
+       "item": "Coentros",
+       "qty": "1 molho"
       }
      ],
      "steps": [
-      "Lave o marisco. Aqueça o caldo de peixe com o louro.",
-      "Refogue cebola e alho no azeite 8 min; junte o tomate sem pele e a polpa e cozinhe 10 min.",
-      "Adicione o vinho branco e deixe evaporar 2 min.",
-      "Junte o arroz, mexa 1 min e adicione o caldo quente, cerca de 3 vezes o volume do arroz.",
-      "Cozinhe 10 min em lume médio; junte o marisco e cozinhe mais 6 a 8 min até o arroz ficar cremoso.",
-      "Retire do lume, junte coentros picados e deixe repousar 3 min antes de servir.",
-      "Dica do chef: Junte o marisco só na segunda metade da cozedura para não ficar duro."
+      "Corte as lulas em anéis ou tiras de 2 cm.",
+      "Refogue cebola, alho e pimento em tiras no azeite 8 min com o louro.",
+      "Junte o tomate picado e cozinhe 8 min.",
+      "Adicione as lulas, o vinho branco e meio copo de água. Tape e cozinhe em lume brando 25 min.",
+      "Junte a batata em cubos e cozinhe mais 15 a 20 min, até estar macia.",
+      "Cozinhe o arroz branco à parte (18 min) e sirva as lulas com coentros picados.",
+      "Dica do chef: Não mexa demasiado: as lulas devem ficar com o corte intacto."
      ],
-     "imageQuery": "Arroz de Marisco Portuguesa",
+     "imageQuery": "Lulas Guisadas Portuguesa",
      "compare": [
       {
        "market": "Aldi",
-       "product": "Camarão Vannamei 20/30",
-       "price": 6.99,
+       "product": "Lulas Limpas",
+       "price": 6.86,
        "per": "kg",
-       "total": 5.59,
-       "promoId": "camarao-vannamei-20-30"
+       "total": 5.49,
+       "promoId": "lulas-limpas"
       },
       {
        "market": "Pingo Doce",
-       "product": "Camarão cozido 30/50 emb. kg pd",
-       "price": 9.99,
+       "product": "Lulas limpas 20/40 pescanova 450g",
+       "price": 13.31,
        "per": "kg",
-       "total": 7.99,
-       "promoId": "camarao-cozido-30-50-emb-kg-pd"
+       "total": 10.65,
+       "promoId": "lulas-limpas-20-40-pescanova-450g"
       }
      ],
-     "image": "/meals/lib-arroz-marisco-e4d6ae47.webp",
+     "image": "/meals/lib-lulas-guisadas-3903aac1.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
      }
     },
     {
-     "id": "tacos-porco",
+     "id": "tagine-frango",
      "slot": 2,
      "meal": "Jantar",
-     "name": "Tacos de Porco com Salsa Fresca",
-     "original": "Tacos de Carnitas",
-     "cuisine": "Mexicana",
-     "description": "Porco desfiado e crocante em tortilhas de milho, com cebola roxa, coentros e lima.",
+     "name": "Tagine de Frango com Azeitonas e Limão",
+     "original": "Tajine de Poulet aux Olives et Citron Confit",
+     "cuisine": "Marroquina",
+     "description": "Frango estufado com especiarias, azeitonas e limão, servido com cuscuz.",
      "servings": "4 pessoas",
-     "time": "50 min",
+     "time": "1h 10min",
      "difficulty": "Fácil",
      "veg": false,
-     "allergens": [
-      "gluten"
-     ],
-     "est": 8,
-     "imgDesc": "Pulled pork carnitas tacos on corn tortillas with fresh salsa, red onion, cilantro, lime and avocado",
-     "mainCost": 3.99,
+     "allergens": [],
+     "est": 4.05,
+     "imgDesc": "Moroccan chicken tagine with olives and preserved lemon in a tagine pot, with couscous",
+     "mainCost": 5.39,
      "ingredients": [
       {
-       "item": "Porco em pedaços",
-       "qty": "800 g",
-       "price": 4.99,
+       "item": "Frango aos pedaços",
+       "qty": "1,2 kg",
+       "price": 4.49,
        "per": "kg",
-       "amount": 0.8,
-       "label": "4,99 € (kg )",
-       "note": "folheto: Entrecosto para Forno",
-       "promoId": "entrecosto-para-forno"
+       "amount": 1.2,
+       "label": "4,49 € (kg)",
+       "note": "folheto: Frango Campestre com Miúdos",
+       "promoId": "frango-campestre-com-miudos"
       },
       {
-       "item": "Tortilhas",
-       "qty": "12"
+       "item": "Cuscuz",
+       "qty": "300 g"
       },
       {
-       "item": "Cebola roxa",
+       "item": "Cebola",
+       "qty": "2"
+      },
+      {
+       "item": "Alho",
+       "qty": "3 dentes"
+      },
+      {
+       "item": "Gengibre",
+       "qty": "1 c. sopa"
+      },
+      {
+       "item": "Cúrcuma",
+       "qty": "1 c. chá"
+      },
+      {
+       "item": "Cominhos",
+       "qty": "1 c. chá"
+      },
+      {
+       "item": "Canela",
+       "qty": "1/2 c. chá"
+      },
+      {
+       "item": "Azeitonas verdes",
+       "qty": "100 g"
+      },
+      {
+       "item": "Limão",
        "qty": "1"
       },
       {
@@ -22088,45 +21912,21 @@
        "qty": "1 molho"
       },
       {
-       "item": "Lima",
-       "qty": "2"
-      },
-      {
-       "item": "Cominhos",
-       "qty": "1 c. chá"
-      },
-      {
-       "item": "Orégãos",
-       "qty": "1 c. chá"
-      },
-      {
-       "item": "Laranja",
-       "qty": "1"
-      },
-      {
-       "item": "Tomate",
-       "qty": "3"
-      },
-      {
-       "item": "Abacate",
-       "qty": "1"
-      },
-      {
        "item": "Azeite",
-       "qty": "2 c. sopa"
+       "qty": "4 c. sopa"
       }
      ],
      "steps": [
-      "Tempere o porco com sal, cominhos, orégãos e sumo de laranja.",
-      "Cozinhe em lume brando, tapado, 40 min.",
-      "Desfie e doure numa frigideira com azeite até ficar crocante nas pontas.",
-      "Prepare a salsa com tomate, cebola, coentros, lima e sal.",
-      "Aqueça as tortilhas.",
-      "Monte os tacos e sirva com abacate e lima.",
-      "Dica do chef: Doure a carne no fim para ficar crocante."
+      "Tempere o frango com gengibre, cúrcuma, cominhos, canela, sal e pimenta.",
+      "Doure o frango em azeite; reserve.",
+      "Refogue a cebola e o alho 8 min.",
+      "Regresse o frango, junte meia chávena de água, tape e cozinhe 35 min.",
+      "Junte as azeitonas e rodelas de limão; cozinhe 10 min.",
+      "Prepare o cuscuz com água a ferver e azeite; sirva com o frango e coentros.",
+      "Dica do chef: Cozinhe tapado e em lume brando: o frango fica sumarento."
      ],
-     "imageQuery": "Tacos de Carnitas Mexicana",
-     "image": "/meals/lib-tacos-porco-f8bb3168.webp",
+     "imageQuery": "Tajine de Poulet aux Olives et Citron Confit Marroquina",
+     "image": "/meals/lib-tagine-frango-39bdb614.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
@@ -22492,14 +22292,6 @@
      "price": 10.99,
      "per": "kg",
      "label": "10,99 € (1 kg embalagem)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "gambao-argentino-10-20",
-     "name": "Gambão Argentino 10/20",
-     "price": 10.99,
-     "per": "kg",
-     "label": "10,99 € (kg)",
      "note": "folheto oficial"
     },
     {
@@ -22909,61 +22701,57 @@
      "per": "un",
      "label": "Vaso",
      "note": "folheto oficial"
-    },
-    {
-     "id": "mix-frutos-vermelhos",
-     "name": "Mix Frutos Vermelhos",
-     "price": 14.97,
-     "per": "kg",
-     "label": "4,49 € (300 g embalagem)",
-     "note": "folheto oficial"
     }
    ],
    "check": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "result": "sem-novo"
    },
    "readVersion": 3,
    "plan": [
     {
-     "date": "2026-12-26",
+     "date": "2026-12-27",
      "recipes": [
       {
-       "id": "arroz-marisco",
+       "id": "lulas-guisadas",
        "slot": 1,
        "meal": "Almoço",
-       "name": "Arroz de Marisco",
-       "original": "Arroz de Marisco",
+       "name": "Lulas Guisadas com Batata",
+       "original": "Lulas Guisadas",
        "cuisine": "Portuguesa",
-       "description": "Arroz malandrinho com camarão e mexilhão, num caldo de tomate e coentros.",
+       "description": "Lulas tenras guisadas lentamente com tomate, pimento e batata, servidas com arroz branco.",
        "servings": "4 pessoas",
        "time": "50 min",
-       "difficulty": "Média",
+       "difficulty": "Fácil",
        "veg": false,
        "allergens": [
         "marisco"
        ],
-       "est": 6.15,
-       "imgDesc": "Portuguese seafood rice, wet rice with prawns and mussels and fresh coriander in a pot",
-       "mainCost": 5.59,
+       "est": 4.85,
+       "imgDesc": "Stewed squid rings in tomato sauce with potatoes, served with white rice",
+       "mainCost": 5.49,
        "ingredients": [
         {
-         "item": "Marisco (camarão/mexilhão)",
+         "item": "Lulas limpas",
          "qty": "800 g",
-         "price": 6.99,
+         "price": 6.86,
          "per": "kg",
          "amount": 0.8,
-         "label": "6,99 € (kg)",
-         "note": "folheto: Camarão Vannamei 20/30",
-         "promoId": "camarao-vannamei-20-30"
+         "label": "5,49 € (800 g embalagem)",
+         "note": "folheto: Lulas Limpas",
+         "promoId": "lulas-limpas"
         },
         {
-         "item": "Arroz carolino",
-         "qty": "300 g"
+         "item": "Batata",
+         "qty": "600 g"
+        },
+        {
+         "item": "Arroz branco",
+         "qty": "250 g"
         },
         {
          "item": "Cebola",
-         "qty": "1"
+         "qty": "2"
         },
         {
          "item": "Alho",
@@ -22974,16 +22762,12 @@
          "qty": "3"
         },
         {
-         "item": "Polpa de tomate",
-         "qty": "2 c. sopa"
+         "item": "Pimento verde",
+         "qty": "1"
         },
         {
          "item": "Vinho branco",
          "qty": "1 copo"
-        },
-        {
-         "item": "Coentros",
-         "qty": "1 molho"
         },
         {
          "item": "Louro",
@@ -22994,226 +22778,39 @@
          "qty": "4 c. sopa"
         },
         {
-         "item": "Piri-piri",
-         "qty": "a gosto"
-        },
-        {
-         "item": "Caldo de peixe",
-         "qty": "1,2 l"
+         "item": "Coentros",
+         "qty": "1 molho"
         }
        ],
        "steps": [
-        "Lave o marisco. Aqueça o caldo de peixe com o louro.",
-        "Refogue cebola e alho no azeite 8 min; junte o tomate sem pele e a polpa e cozinhe 10 min.",
-        "Adicione o vinho branco e deixe evaporar 2 min.",
-        "Junte o arroz, mexa 1 min e adicione o caldo quente, cerca de 3 vezes o volume do arroz.",
-        "Cozinhe 10 min em lume médio; junte o marisco e cozinhe mais 6 a 8 min até o arroz ficar cremoso.",
-        "Retire do lume, junte coentros picados e deixe repousar 3 min antes de servir.",
-        "Dica do chef: Junte o marisco só na segunda metade da cozedura para não ficar duro."
+        "Corte as lulas em anéis ou tiras de 2 cm.",
+        "Refogue cebola, alho e pimento em tiras no azeite 8 min com o louro.",
+        "Junte o tomate picado e cozinhe 8 min.",
+        "Adicione as lulas, o vinho branco e meio copo de água. Tape e cozinhe em lume brando 25 min.",
+        "Junte a batata em cubos e cozinhe mais 15 a 20 min, até estar macia.",
+        "Cozinhe o arroz branco à parte (18 min) e sirva as lulas com coentros picados.",
+        "Dica do chef: Não mexa demasiado: as lulas devem ficar com o corte intacto."
        ],
-       "imageQuery": "Arroz de Marisco Portuguesa",
+       "imageQuery": "Lulas Guisadas Portuguesa",
        "compare": [
         {
          "market": "Aldi",
-         "product": "Camarão Vannamei 20/30",
-         "price": 6.99,
+         "product": "Lulas Limpas",
+         "price": 6.86,
          "per": "kg",
-         "total": 5.59,
-         "promoId": "camarao-vannamei-20-30"
+         "total": 5.49,
+         "promoId": "lulas-limpas"
         },
         {
          "market": "Pingo Doce",
-         "product": "Camarão cozido 30/50 emb. kg pd",
-         "price": 9.99,
+         "product": "Lulas limpas 20/40 pescanova 450g",
+         "price": 13.31,
          "per": "kg",
-         "total": 7.99,
-         "promoId": "camarao-cozido-30-50-emb-kg-pd"
+         "total": 10.65,
+         "promoId": "lulas-limpas-20-40-pescanova-450g"
         }
        ],
-       "image": "/meals/lib-arroz-marisco-e4d6ae47.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      },
-      {
-       "id": "tacos-porco",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Tacos de Porco com Salsa Fresca",
-       "original": "Tacos de Carnitas",
-       "cuisine": "Mexicana",
-       "description": "Porco desfiado e crocante em tortilhas de milho, com cebola roxa, coentros e lima.",
-       "servings": "4 pessoas",
-       "time": "50 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "gluten"
-       ],
-       "est": 8,
-       "imgDesc": "Pulled pork carnitas tacos on corn tortillas with fresh salsa, red onion, cilantro, lime and avocado",
-       "mainCost": 3.99,
-       "ingredients": [
-        {
-         "item": "Porco em pedaços",
-         "qty": "800 g",
-         "price": 4.99,
-         "per": "kg",
-         "amount": 0.8,
-         "label": "4,99 € (kg )",
-         "note": "folheto: Entrecosto para Forno",
-         "promoId": "entrecosto-para-forno"
-        },
-        {
-         "item": "Tortilhas",
-         "qty": "12"
-        },
-        {
-         "item": "Cebola roxa",
-         "qty": "1"
-        },
-        {
-         "item": "Coentros",
-         "qty": "1 molho"
-        },
-        {
-         "item": "Lima",
-         "qty": "2"
-        },
-        {
-         "item": "Cominhos",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Orégãos",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Laranja",
-         "qty": "1"
-        },
-        {
-         "item": "Tomate",
-         "qty": "3"
-        },
-        {
-         "item": "Abacate",
-         "qty": "1"
-        },
-        {
-         "item": "Azeite",
-         "qty": "2 c. sopa"
-        }
-       ],
-       "steps": [
-        "Tempere o porco com sal, cominhos, orégãos e sumo de laranja.",
-        "Cozinhe em lume brando, tapado, 40 min.",
-        "Desfie e doure numa frigideira com azeite até ficar crocante nas pontas.",
-        "Prepare a salsa com tomate, cebola, coentros, lima e sal.",
-        "Aqueça as tortilhas.",
-        "Monte os tacos e sirva com abacate e lima.",
-        "Dica do chef: Doure a carne no fim para ficar crocante."
-       ],
-       "imageQuery": "Tacos de Carnitas Mexicana",
-       "image": "/meals/lib-tacos-porco-f8bb3168.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "recipes": [
-      {
-       "id": "lasanha",
-       "slot": 1,
-       "meal": "Almoço",
-       "name": "Lasanha de Carne",
-       "original": "Lasagne alla Bolognese",
-       "cuisine": "Italiana",
-       "description": "Camadas de massa, ragù e bechamel gratinadas até ficarem douradas.",
-       "servings": "4 pessoas",
-       "time": "1h 30min",
-       "difficulty": "Média",
-       "veg": false,
-       "allergens": [
-        "gluten",
-        "lactose",
-        "ovos"
-       ],
-       "est": 5.25,
-       "imgDesc": "Slice of baked meat lasagna with melted cheese and béchamel on a plate with green salad",
-       "mainCost": 6.59,
-       "ingredients": [
-        {
-         "item": "Carne picada",
-         "qty": "600 g",
-         "price": 10.99,
-         "per": "kg",
-         "amount": 0.6,
-         "label": "10,99 € (1 kg embalagem)",
-         "note": "folheto: Preparado de Carne Picada de Bovino",
-         "promoId": "preparado-de-carne-picada-de-bovino"
-        },
-        {
-         "item": "Folhas de lasanha",
-         "qty": "250 g"
-        },
-        {
-         "item": "Tomate pelado",
-         "qty": "400 g"
-        },
-        {
-         "item": "Cebola",
-         "qty": "1"
-        },
-        {
-         "item": "Alho",
-         "qty": "2 dentes"
-        },
-        {
-         "item": "Leite",
-         "qty": "700 ml"
-        },
-        {
-         "item": "Manteiga",
-         "qty": "50 g"
-        },
-        {
-         "item": "Farinha",
-         "qty": "50 g"
-        },
-        {
-         "item": "Queijo ralado",
-         "qty": "150 g"
-        },
-        {
-         "item": "Noz-moscada",
-         "qty": "1 pitada"
-        },
-        {
-         "item": "Azeite",
-         "qty": "3 c. sopa"
-        },
-        {
-         "item": "Salada verde",
-         "qty": "1 prato"
-        }
-       ],
-       "steps": [
-        "Refogue cebola e alho; junte a carne e doure 8 min; adicione o tomate e cozinhe 25 min.",
-        "Faça o bechamel: derreta a manteiga, junte a farinha, mexa 1 min, adicione o leite em fio, mexendo, até engrossar (8 min). Tempere com noz-moscada.",
-        "Pré-aqueça o forno a 180 ºC.",
-        "Numa travessa, alterne camadas de ragù, massa e bechamel; termine com bechamel e queijo.",
-        "Leve ao forno 35 a 40 min até dourar.",
-        "Deixe repousar 10 min antes de cortar e sirva com salada.",
-        "Dica do chef: O repouso final evita que a lasanha se desfaça."
-       ],
-       "imageQuery": "Lasagne alla Bolognese Italiana",
-       "image": "/meals/lib-lasanha-8ea6a046.webp",
+       "image": "/meals/lib-lulas-guisadas-3903aac1.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -23312,13 +22909,6 @@
    ],
    "hist": [
     {
-     "date": "2026-12-12",
-     "ids": [
-      "puttanesca",
-      "bacalhau-bras"
-     ]
-    },
-    {
      "date": "2026-12-13",
      "ids": [
       "frango-frito",
@@ -23407,6 +22997,13 @@
      "ids": [
       "arroz-marisco",
       "tacos-porco"
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "ids": [
+      "lulas-guisadas",
+      "tagine-frango"
      ]
     }
    ],
@@ -23880,9 +23477,9 @@
     }
    ],
    "check": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "result": "sem-folheto",
-    "note": "candidatos: antevisao-folheto-intermarche-super-26-a-31-dezembro-48-paginas-para-a-passagem-de-ano-319371 | só 0 produtos legíveis (mínimo 2)"
+    "note": "candidatos: antevisao-folheto-intermarche-mini-promocoes-de-26-a-31-dezembro-319428 | só 0 produtos legíveis (mínimo 2)"
    },
    "plan": [],
    "hist": [
@@ -24058,6 +23655,137 @@
   "arroz-pato": "/meals/lib-arroz-pato-1c64bf09.webp"
  },
  "compare": [
+  {
+   "id": "bacalhau-natas",
+   "name": "Bacalhau com Natas",
+   "cuisine": "Portuguesa",
+   "original": "Bacalhau com Natas",
+   "rows": [
+    {
+     "market": "Aldi",
+     "product": "Posta Média de Bacalhau",
+     "price": 10.61,
+     "per": "kg",
+     "total": 6.37,
+     "promoId": "posta-media-de-bacalhau"
+    },
+    {
+     "market": "Pingo Doce",
+     "product": "Supremas bacalhau ponto de sal pd 360g",
+     "price": 18.86,
+     "per": "kg",
+     "total": 11.32,
+     "promoId": "supremas-bacalhau-ponto-de-sal-pd-360g"
+    }
+   ],
+   "market": "Aldi",
+   "recipe": {
+    "id": "bacalhau-natas",
+    "slot": 2,
+    "meal": "Jantar",
+    "name": "Bacalhau com Natas",
+    "original": "Bacalhau com Natas",
+    "cuisine": "Portuguesa",
+    "description": "Lascas de bacalhau e batata em molho cremoso de natas, gratinado no forno até ficar dourado.",
+    "servings": "4 pessoas",
+    "time": "1h",
+    "difficulty": "Fácil",
+    "veg": false,
+    "allergens": [
+     "peixe",
+     "lactose",
+     "gluten"
+    ],
+    "est": 4.8,
+    "imgDesc": "Portuguese bacalhau com natas, golden baked casserole of creamy salt cod and potatoes in a ceramic dish",
+    "mainCost": 6.37,
+    "ingredients": [
+     {
+      "item": "Bacalhau demolhado em lascas",
+      "qty": "600 g",
+      "price": 10.61,
+      "per": "kg",
+      "amount": 0.6,
+      "label": "8,49 € (800 g embalagem)",
+      "note": "folheto: Posta Média de Bacalhau",
+      "promoId": "posta-media-de-bacalhau"
+     },
+     {
+      "item": "Batata",
+      "qty": "800 g"
+     },
+     {
+      "item": "Natas",
+      "qty": "400 ml"
+     },
+     {
+      "item": "Leite",
+      "qty": "300 ml"
+     },
+     {
+      "item": "Farinha",
+      "qty": "3 c. sopa"
+     },
+     {
+      "item": "Manteiga",
+      "qty": "40 g"
+     },
+     {
+      "item": "Cebola",
+      "qty": "2"
+     },
+     {
+      "item": "Alho",
+      "qty": "2 dentes"
+     },
+     {
+      "item": "Noz-moscada",
+      "qty": "1 pitada"
+     },
+     {
+      "item": "Azeite",
+      "qty": "4 c. sopa"
+     },
+     {
+      "item": "Salada verde (acompanhamento)",
+      "qty": "1 prato"
+     }
+    ],
+    "steps": [
+     "Pré-aqueça o forno a 200 ºC. Corte a batata em cubos pequenos e frite-a em azeite até ficar dourada por fora; escorra em papel absorvente.",
+     "Refogue a cebola e o alho em azeite 8 min até ficarem translúcidos.",
+     "Faça o molho: derreta a manteiga, junte a farinha, mexa 1 min, adicione o leite e as natas aos poucos, mexendo, e cozinhe 6 a 8 min até espessar. Tempere com noz-moscada e pimenta.",
+     "Misture o bacalhau em lascas, a batata e a cebola e envolva no molho.",
+     "Transfira para uma travessa e leve ao forno 20 a 25 min até gratinar.",
+     "Deixe repousar 5 min e sirva com salada verde.",
+     "Dica do chef: Se o molho ficar espesso demais, aligeire com um pouco de leite."
+    ],
+    "imageQuery": "Bacalhau com Natas Portuguesa",
+    "compare": [
+     {
+      "market": "Aldi",
+      "product": "Posta Média de Bacalhau",
+      "price": 10.61,
+      "per": "kg",
+      "total": 6.37,
+      "promoId": "posta-media-de-bacalhau"
+     },
+     {
+      "market": "Pingo Doce",
+      "product": "Supremas bacalhau ponto de sal pd 360g",
+      "price": 18.86,
+      "per": "kg",
+      "total": 11.32,
+      "promoId": "supremas-bacalhau-ponto-de-sal-pd-360g"
+     }
+    ],
+    "image": "/meals/lib-bacalhau-natas-d96bb432.webp",
+    "imageCredit": {
+     "name": "Imagem gerada por IA",
+     "url": ""
+    }
+   }
+  },
   {
    "id": "bacalhau-gomes-sa",
    "name": "Bacalhau à Gomes de Sá",
@@ -24434,129 +24162,6 @@
      }
     ],
     "image": "/meals/lib-bacalhau-bras-19e4792f.webp",
-    "imageCredit": {
-     "name": "Imagem gerada por IA",
-     "url": ""
-    }
-   }
-  },
-  {
-   "id": "calamares",
-   "name": "Calamares à Romana com Salada",
-   "cuisine": "Espanhola",
-   "original": "Calamares a la Romana",
-   "rows": [
-    {
-     "market": "Aldi",
-     "product": "Lulas Limpas",
-     "price": 6.86,
-     "per": "kg",
-     "total": 4.8,
-     "promoId": "lulas-limpas"
-    },
-    {
-     "market": "Pingo Doce",
-     "product": "Lulas limpas 20/40 pescanova 450g",
-     "price": 13.31,
-     "per": "kg",
-     "total": 9.32,
-     "promoId": "lulas-limpas-20-40-pescanova-450g"
-    }
-   ],
-   "market": "Aldi",
-   "recipe": {
-    "id": "calamares",
-    "slot": 2,
-    "meal": "Jantar",
-    "name": "Calamares à Romana com Salada",
-    "original": "Calamares a la Romana",
-    "cuisine": "Espanhola",
-    "description": "Anéis de lula em polme leve, fritos até ficarem crocantes, com limão e maionese de alho.",
-    "servings": "4 pessoas",
-    "time": "35 min",
-    "difficulty": "Fácil",
-    "veg": false,
-    "allergens": [
-     "marisco",
-     "gluten",
-     "ovos"
-    ],
-    "est": 4.9,
-    "imgDesc": "Fried calamari rings a la romana with lemon wedges, garlic mayonnaise and french fries",
-    "mainCost": 4.8,
-    "ingredients": [
-     {
-      "item": "Lulas em anéis",
-      "qty": "700 g",
-      "price": 6.86,
-      "per": "kg",
-      "amount": 0.7,
-      "label": "5,49 € (800 g embalagem)",
-      "note": "folheto: Lulas Limpas",
-      "promoId": "lulas-limpas"
-     },
-     {
-      "item": "Farinha",
-      "qty": "150 g"
-     },
-     {
-      "item": "Ovos",
-      "qty": "2"
-     },
-     {
-      "item": "Cerveja",
-      "qty": "100 ml"
-     },
-     {
-      "item": "Óleo para fritar",
-      "qty": "500 ml"
-     },
-     {
-      "item": "Limão",
-      "qty": "2"
-     },
-     {
-      "item": "Maionese",
-      "qty": "4 c. sopa"
-     },
-     {
-      "item": "Alho",
-      "qty": "1 dente"
-     },
-     {
-      "item": "Batata frita",
-      "qty": "600 g"
-     }
-    ],
-    "steps": [
-     "Seque bem os anéis de lula e tempere com sal.",
-     "Misture farinha, ovos, cerveja e uma pitada de sal para um polme espesso.",
-     "Aqueça o óleo a 180 ºC.",
-     "Passe os anéis pelo polme e frite em pequenas doses 2 a 3 min.",
-     "Escorra em papel absorvente.",
-     "Misture maionese com alho ralado e sirva com limão e batata frita.",
-     "Dica do chef: Frite em pequenas porções para o óleo não arrefecer."
-    ],
-    "imageQuery": "Calamares a la Romana Espanhola",
-    "compare": [
-     {
-      "market": "Aldi",
-      "product": "Lulas Limpas",
-      "price": 6.86,
-      "per": "kg",
-      "total": 4.8,
-      "promoId": "lulas-limpas"
-     },
-     {
-      "market": "Pingo Doce",
-      "product": "Lulas limpas 20/40 pescanova 450g",
-      "price": 13.31,
-      "per": "kg",
-      "total": 9.32,
-      "promoId": "lulas-limpas-20-40-pescanova-450g"
-     }
-    ],
-    "image": "/meals/lib-calamares-5715a1e2.webp",
     "imageCredit": {
      "name": "Imagem gerada por IA",
      "url": ""
