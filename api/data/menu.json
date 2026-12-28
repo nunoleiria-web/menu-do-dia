@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T11:09:27.372Z",
+ "updatedAt": "2026-12-28T13:07:23.044Z",
  "markets": [
   {
    "name": "Continente",
@@ -11672,7 +11672,7 @@
     }
    ],
    "check": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "result": "sem-folheto",
     "note": "candidatos: antevisao-folheto-continente-bom-dia-26-a-31-dezembro-passagem-de-ano-319422 | só 0 produtos legíveis (mínimo 2)"
    },
@@ -11793,176 +11793,7 @@
      "url": "https://folhetos.pingodoce.pt/2026/poupe-esta-semana/continental-lojas-grandes/S51/"
     }
    ],
-   "recipes": [
-    {
-     "id": "moqueca",
-     "slot": 1,
-     "meal": "Almoço",
-     "name": "Moqueca de Peixe com Arroz",
-     "original": "Moqueca Capixaba",
-     "cuisine": "Brasileira",
-     "description": "Peixe cozinhado em leite de coco, tomate e pimento, com coentros e arroz branco.",
-     "servings": "4 pessoas",
-     "time": "45 min",
-     "difficulty": "Fácil",
-     "veg": false,
-     "allergens": [
-      "peixe"
-     ],
-     "est": 5.15,
-     "imgDesc": "Brazilian fish moqueca stew in coconut milk with peppers and tomato, with white rice and cilantro",
-     "mainCost": 8.88,
-     "ingredients": [
-      {
-       "item": "Postas de peixe",
-       "qty": "800 g",
-       "price": 11.1,
-       "per": "kg",
-       "amount": 0.8,
-       "label": "9,99 € a embalagem de 900 g",
-       "note": "folheto: Filetes pescada argentina pescanova 900g",
-       "promoId": "filetes-pescada-argentina-pescanova-900g"
-      },
-      {
-       "item": "Arroz branco",
-       "qty": "300 g"
-      },
-      {
-       "item": "Leite de coco",
-       "qty": "400 ml"
-      },
-      {
-       "item": "Cebola",
-       "qty": "2"
-      },
-      {
-       "item": "Tomate",
-       "qty": "3"
-      },
-      {
-       "item": "Pimento",
-       "qty": "1"
-      },
-      {
-       "item": "Alho",
-       "qty": "3 dentes"
-      },
-      {
-       "item": "Coentros",
-       "qty": "1 molho"
-      },
-      {
-       "item": "Lima",
-       "qty": "1"
-      },
-      {
-       "item": "Azeite de dendê ou azeite",
-       "qty": "3 c. sopa"
-      },
-      {
-       "item": "Piri-piri",
-       "qty": "a gosto"
-      }
-     ],
-     "steps": [
-      "Tempere o peixe com lima, alho, sal e pimenta, 20 min.",
-      "Em panela larga, faça camadas de cebola, tomate e pimento em rodelas.",
-      "Coloque o peixe por cima e regue com azeite.",
-      "Junte o leite de coco e piri-piri; tape e cozinhe 15 a 20 min em lume brando.",
-      "Cozinhe o arroz branco.",
-      "Finalize com coentros e sirva com arroz.",
-      "Dica do chef: Não mexa o peixe: abane suavemente a panela."
-     ],
-     "imageQuery": "Moqueca Capixaba Brasileira",
-     "image": "/meals/lib-moqueca-425d828f.webp",
-     "imageCredit": {
-      "name": "Imagem gerada por IA",
-      "url": ""
-     }
-    },
-    {
-     "id": "porco-alentejana",
-     "slot": 2,
-     "meal": "Jantar",
-     "name": "Carne de Porco à Alentejana",
-     "original": "Carne de Porco à Alentejana",
-     "cuisine": "Portuguesa",
-     "description": "Cubos de porco marinados com amêijoas, batata frita e coentros: a mais famosa mistura de mar e serra.",
-     "servings": "4 pessoas",
-     "time": "50 min",
-     "difficulty": "Média",
-     "veg": false,
-     "allergens": [
-      "marisco"
-     ],
-     "est": 7.55,
-     "imgDesc": "Carne de porco à alentejana, pork cubes with clams, fried potato cubes and coriander",
-     "mainCost": 7.34,
-     "ingredients": [
-      {
-       "item": "Porco em cubos",
-       "qty": "700 g",
-       "price": 10.48,
-       "per": "kg",
-       "amount": 0.7,
-       "label": "4,19 € a embalagem de 400 g",
-       "note": "folheto: Lombos de pangasius pescanova 400g",
-       "promoId": "lombos-de-pangasius-pescanova-400g"
-      },
-      {
-       "item": "Amêijoas",
-       "qty": "500 g"
-      },
-      {
-       "item": "Batata",
-       "qty": "600 g"
-      },
-      {
-       "item": "Alho",
-       "qty": "4 dentes"
-      },
-      {
-       "item": "Colorau",
-       "qty": "1 c. sopa"
-      },
-      {
-       "item": "Vinho branco",
-       "qty": "1 copo"
-      },
-      {
-       "item": "Louro",
-       "qty": "2 folhas"
-      },
-      {
-       "item": "Coentros",
-       "qty": "1 molho"
-      },
-      {
-       "item": "Limão",
-       "qty": "1"
-      },
-      {
-       "item": "Azeite e óleo",
-       "qty": "a gosto"
-      }
-     ],
-     "steps": [
-      "Marine o porco em cubos com alho, colorau, louro, vinho, sal e pimenta, 3 horas.",
-      "Deixe as amêijoas em água com sal 1 hora para largarem a areia.",
-      "Corte a batata em cubos e frite até dourar.",
-      "Frite o porco escorrido em azeite quente até ficar dourado; reduza o lume e cozinhe 15 min.",
-      "Junte as amêijoas, tape e cozinhe 4 min até abrirem; descarte as que ficarem fechadas.",
-      "Misture a batata, coentros e sirva com limão.",
-      "Dica do chef: Frite o porco em lume forte para selar o sumo."
-     ],
-     "imageQuery": "Carne de Porco à Alentejana Portuguesa",
-     "image": "/meals/lib-porco-alentejana-d2352674.webp",
-     "imageCredit": {
-      "name": "Imagem gerada por IA",
-      "url": ""
-     }
-    }
-   ],
+   "recipes": [],
    "promos": [
     {
      "id": "couve-portuguesa-kg-cpg23",
@@ -20589,184 +20420,11 @@
     }
    ],
    "check": {
-    "date": "2026-12-27",
-    "result": "sem-novo"
+    "date": "2026-12-28",
+    "result": "sem-folheto",
+    "note": "candidatos: antevisao-folheto-pingo-doce-promocoes-de-28-dezembro-a-4-janeiro-especial-ano-novo-319408 | antevisao-folheto-pingo-doce-lojas-grandes-28-dezembro-a-4-janeiro-frutos-secos-com-50-desconto-319435 | só 0 produtos legíveis (mínimo 2)"
    },
-   "plan": [
-    {
-     "date": "2026-12-27",
-     "recipes": [
-      {
-       "id": "moqueca",
-       "slot": 1,
-       "meal": "Almoço",
-       "name": "Moqueca de Peixe com Arroz",
-       "original": "Moqueca Capixaba",
-       "cuisine": "Brasileira",
-       "description": "Peixe cozinhado em leite de coco, tomate e pimento, com coentros e arroz branco.",
-       "servings": "4 pessoas",
-       "time": "45 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "peixe"
-       ],
-       "est": 5.15,
-       "imgDesc": "Brazilian fish moqueca stew in coconut milk with peppers and tomato, with white rice and cilantro",
-       "mainCost": 8.88,
-       "ingredients": [
-        {
-         "item": "Postas de peixe",
-         "qty": "800 g",
-         "price": 11.1,
-         "per": "kg",
-         "amount": 0.8,
-         "label": "9,99 € a embalagem de 900 g",
-         "note": "folheto: Filetes pescada argentina pescanova 900g",
-         "promoId": "filetes-pescada-argentina-pescanova-900g"
-        },
-        {
-         "item": "Arroz branco",
-         "qty": "300 g"
-        },
-        {
-         "item": "Leite de coco",
-         "qty": "400 ml"
-        },
-        {
-         "item": "Cebola",
-         "qty": "2"
-        },
-        {
-         "item": "Tomate",
-         "qty": "3"
-        },
-        {
-         "item": "Pimento",
-         "qty": "1"
-        },
-        {
-         "item": "Alho",
-         "qty": "3 dentes"
-        },
-        {
-         "item": "Coentros",
-         "qty": "1 molho"
-        },
-        {
-         "item": "Lima",
-         "qty": "1"
-        },
-        {
-         "item": "Azeite de dendê ou azeite",
-         "qty": "3 c. sopa"
-        },
-        {
-         "item": "Piri-piri",
-         "qty": "a gosto"
-        }
-       ],
-       "steps": [
-        "Tempere o peixe com lima, alho, sal e pimenta, 20 min.",
-        "Em panela larga, faça camadas de cebola, tomate e pimento em rodelas.",
-        "Coloque o peixe por cima e regue com azeite.",
-        "Junte o leite de coco e piri-piri; tape e cozinhe 15 a 20 min em lume brando.",
-        "Cozinhe o arroz branco.",
-        "Finalize com coentros e sirva com arroz.",
-        "Dica do chef: Não mexa o peixe: abane suavemente a panela."
-       ],
-       "imageQuery": "Moqueca Capixaba Brasileira",
-       "image": "/meals/lib-moqueca-425d828f.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      },
-      {
-       "id": "porco-alentejana",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Carne de Porco à Alentejana",
-       "original": "Carne de Porco à Alentejana",
-       "cuisine": "Portuguesa",
-       "description": "Cubos de porco marinados com amêijoas, batata frita e coentros: a mais famosa mistura de mar e serra.",
-       "servings": "4 pessoas",
-       "time": "50 min",
-       "difficulty": "Média",
-       "veg": false,
-       "allergens": [
-        "marisco"
-       ],
-       "est": 7.55,
-       "imgDesc": "Carne de porco à alentejana, pork cubes with clams, fried potato cubes and coriander",
-       "mainCost": 7.34,
-       "ingredients": [
-        {
-         "item": "Porco em cubos",
-         "qty": "700 g",
-         "price": 10.48,
-         "per": "kg",
-         "amount": 0.7,
-         "label": "4,19 € a embalagem de 400 g",
-         "note": "folheto: Lombos de pangasius pescanova 400g",
-         "promoId": "lombos-de-pangasius-pescanova-400g"
-        },
-        {
-         "item": "Amêijoas",
-         "qty": "500 g"
-        },
-        {
-         "item": "Batata",
-         "qty": "600 g"
-        },
-        {
-         "item": "Alho",
-         "qty": "4 dentes"
-        },
-        {
-         "item": "Colorau",
-         "qty": "1 c. sopa"
-        },
-        {
-         "item": "Vinho branco",
-         "qty": "1 copo"
-        },
-        {
-         "item": "Louro",
-         "qty": "2 folhas"
-        },
-        {
-         "item": "Coentros",
-         "qty": "1 molho"
-        },
-        {
-         "item": "Limão",
-         "qty": "1"
-        },
-        {
-         "item": "Azeite e óleo",
-         "qty": "a gosto"
-        }
-       ],
-       "steps": [
-        "Marine o porco em cubos com alho, colorau, louro, vinho, sal e pimenta, 3 horas.",
-        "Deixe as amêijoas em água com sal 1 hora para largarem a areia.",
-        "Corte a batata em cubos e frite até dourar.",
-        "Frite o porco escorrido em azeite quente até ficar dourado; reduza o lume e cozinhe 15 min.",
-        "Junte as amêijoas, tape e cozinhe 4 min até abrirem; descarte as que ficarem fechadas.",
-        "Misture a batata, coentros e sirva com limão.",
-        "Dica do chef: Frite o porco em lume forte para selar o sumo."
-       ],
-       "imageQuery": "Carne de Porco à Alentejana Portuguesa",
-       "image": "/meals/lib-porco-alentejana-d2352674.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      }
-     ]
-    }
-   ],
+   "plan": [],
    "hist": [
     {
      "date": "2026-12-13",
@@ -20870,327 +20528,7 @@
    "readVersion": 3,
    "officialId": "https://folhetos.pingodoce.pt/2026/poupe-esta-semana/continental-lojas-grandes/S51/",
    "source": "oficial",
-   "pool": [
-    {
-     "id": "bacalhau-bras",
-     "promos": [
-      "supremas-bacalhau-ponto-de-sal-pd-360g"
-     ],
-     "amounts": [
-      0.6
-     ],
-     "cost": 11.32,
-     "est": 4.55
-    },
-    {
-     "id": "bacalhau-natas",
-     "promos": [
-      "supremas-bacalhau-ponto-de-sal-pd-360g"
-     ],
-     "amounts": [
-      0.6
-     ],
-     "cost": 11.32,
-     "est": 4.8
-    },
-    {
-     "id": "bacalhau-gomes-sa",
-     "promos": [
-      "supremas-bacalhau-ponto-de-sal-pd-360g"
-     ],
-     "amounts": [
-      0.6
-     ],
-     "cost": 11.32,
-     "est": 5.1
-    },
-    {
-     "id": "arroz-marisco",
-     "promos": [
-      "mexilhao-1kg-cpg15"
-     ],
-     "amounts": [
-      0.8
-     ],
-     "cost": 1.59,
-     "est": 6.15
-    },
-    {
-     "id": "lulas-guisadas",
-     "promos": [
-      "lulas-limpas-20-40-pescanova-450g"
-     ],
-     "amounts": [
-      0.8
-     ],
-     "cost": 10.65,
-     "est": 4.85
-    },
-    {
-     "id": "caldeirada",
-     "promos": [
-      "filetes-pescada-argentina-pescanova-900g"
-     ],
-     "amounts": [
-      1
-     ],
-     "cost": 11.1,
-     "est": 5.8
-    },
-    {
-     "id": "bifanas",
-     "promos": [
-      "lombos-de-pangasius-pescanova-400g"
-     ],
-     "amounts": [
-      0.7
-     ],
-     "cost": 7.34,
-     "est": 3.7
-    },
-    {
-     "id": "porco-alentejana",
-     "promos": [
-      "lombos-de-pangasius-pescanova-400g"
-     ],
-     "amounts": [
-      0.7
-     ],
-     "cost": 7.34,
-     "est": 7.55
-    },
-    {
-     "id": "bife-portuguesa",
-     "promos": [
-      "vitela-bife-do-redondo"
-     ],
-     "amounts": [
-      1
-     ],
-     "cost": 13.49,
-     "est": 3.75
-    },
-    {
-     "id": "estufado-novilho",
-     "promos": [
-      "vitela-bife-do-redondo"
-     ],
-     "amounts": [
-      1
-     ],
-     "cost": 13.49,
-     "est": 3.35
-    },
-    {
-     "id": "almondegas",
-     "promos": [
-      "hamburguer-de-vaca-s-gluten-cap-iglo-4un"
-     ],
-     "amounts": [
-      1
-     ],
-     "cost": 6.99,
-     "est": 3.4
-    },
-    {
-     "id": "carbonara",
-     "promos": [
-      "bacon-naco-porminho-200g"
-     ],
-     "amounts": [
-      0.2
-     ],
-     "cost": 2.79,
-     "est": 4.45
-    },
-    {
-     "id": "puttanesca",
-     "promos": [
-      "massa-couscous-pingo-doce-1kg"
-     ],
-     "amounts": [
-      0.4
-     ],
-     "cost": 0.57,
-     "est": 4.75
-    },
-    {
-     "id": "salmao-papillote",
-     "promos": [
-      "filetes-salmao-sem-pele-pescanova-400g"
-     ],
-     "amounts": [
-      0.6
-     ],
-     "cost": 13.34,
-     "est": 4.2
-    },
-    {
-     "id": "moules-marinieres",
-     "promos": [
-      "mexilhao-1kg-cpg15"
-     ],
-     "amounts": [
-      1.5
-     ],
-     "cost": 2.99,
-     "est": 4.5
-    },
-    {
-     "id": "gambas-ajillo",
-     "promos": [
-      "camarao-cozido-30-50-emb-kg-pd"
-     ],
-     "amounts": [
-      0.7
-     ],
-     "cost": 6.99,
-     "est": 4
-    },
-    {
-     "id": "tortilha",
-     "promos": [
-      "ovos-moles-de-aveiro-150-g"
-     ],
-     "amounts": [
-      0.5
-     ],
-     "cost": 13.3,
-     "est": 3
-    },
-    {
-     "id": "calamares",
-     "promos": [
-      "lulas-limpas-20-40-pescanova-450g"
-     ],
-     "amounts": [
-      0.7
-     ],
-     "cost": 9.32,
-     "est": 4.9
-    },
-    {
-     "id": "gyros-porco",
-     "promos": [
-      "lombos-de-pangasius-pescanova-400g"
-     ],
-     "amounts": [
-      0.7
-     ],
-     "cost": 7.34,
-     "est": 5.55
-    },
-    {
-     "id": "tacos-porco",
-     "promos": [
-      "lombos-de-pangasius-pescanova-400g"
-     ],
-     "amounts": [
-      0.8
-     ],
-     "cost": 8.38,
-     "est": 8
-    },
-    {
-     "id": "moqueca",
-     "promos": [
-      "filetes-pescada-argentina-pescanova-900g"
-     ],
-     "amounts": [
-      0.8
-     ],
-     "cost": 8.88,
-     "est": 5.15
-    },
-    {
-     "id": "pad-thai",
-     "promos": [
-      "camarao-cozido-30-50-emb-kg-pd"
-     ],
-     "amounts": [
-      0.5
-     ],
-     "cost": 5,
-     "est": 4.9
-    },
-    {
-     "id": "vaca-brocolos",
-     "promos": [
-      "vitela-bife-do-redondo"
-     ],
-     "amounts": [
-      1
-     ],
-     "cost": 13.49,
-     "est": 2.85
-    },
-    {
-     "id": "teriyaki-salmao",
-     "promos": [
-      "filetes-salmao-sem-pele-pescanova-400g"
-     ],
-     "amounts": [
-      0.6
-     ],
-     "cost": 13.34,
-     "est": 2.8
-    },
-    {
-     "id": "katsu-porco",
-     "promos": [
-      "lombos-de-pangasius-pescanova-400g"
-     ],
-     "amounts": [
-      0.6
-     ],
-     "cost": 6.29,
-     "est": 3.55
-    },
-    {
-     "id": "bulgogi",
-     "promos": [
-      "lombos-de-pangasius-pescanova-400g"
-     ],
-     "amounts": [
-      0.6
-     ],
-     "cost": 6.29,
-     "est": 3.2
-    },
-    {
-     "id": "hamburguer",
-     "promos": [
-      "hamburguer-de-vaca-s-gluten-cap-iglo-4un"
-     ],
-     "amounts": [
-      1
-     ],
-     "cost": 6.99,
-     "est": 5.25
-    },
-    {
-     "id": "mac-cheese",
-     "promos": [
-      "queijo-fundido-ralado-mr-cheese-300g"
-     ],
-     "amounts": [
-      0.3
-     ],
-     "cost": 1.69,
-     "est": 2.85
-    },
-    {
-     "id": "couve-flor-curry",
-     "promos": [
-      "abobora-manteiga-kg-cpg17"
-     ],
-     "amounts": [
-      1
-     ],
-     "cost": 1.49,
-     "est": 4.6
-    }
-   ]
+   "pool": []
   },
   {
    "name": "Lidl",
@@ -21619,7 +20957,7 @@
     }
    ],
    "check": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "result": "sem-folheto"
    },
    "plan": [],
@@ -21730,9 +21068,9 @@
   },
   {
    "name": "Aldi",
-   "from": "2026-12-21",
-   "to": "2026-12-27",
-   "flyer": "Promoções 21/12–27/12",
+   "from": "2026-12-28",
+   "to": "2027-01-03",
+   "flyer": "Promoções 28/12–03/01",
    "sources": [
     {
      "title": "Aldi — Oportunidades da semana",
@@ -21741,192 +21079,158 @@
    ],
    "recipes": [
     {
-     "id": "lulas-guisadas",
+     "id": "gambas-ajillo",
      "slot": 1,
      "meal": "Almoço",
-     "name": "Lulas Guisadas com Batata",
-     "original": "Lulas Guisadas",
-     "cuisine": "Portuguesa",
-     "description": "Lulas tenras guisadas lentamente com tomate, pimento e batata, servidas com arroz branco.",
+     "name": "Gambas ao Alhilho com Arroz de Tomate",
+     "original": "Gambas al Ajillo",
+     "cuisine": "Espanhola",
+     "description": "Camarões salteados em azeite com alho e piri-piri, servidos com pão para molhar.",
      "servings": "4 pessoas",
-     "time": "50 min",
+     "time": "25 min",
      "difficulty": "Fácil",
      "veg": false,
      "allergens": [
       "marisco"
      ],
-     "est": 4.85,
-     "imgDesc": "Stewed squid rings in tomato sauce with potatoes, served with white rice",
-     "mainCost": 5.49,
+     "est": 4,
+     "imgDesc": "Gambas al ajillo, garlic prawns sizzling in olive oil with chili in a clay dish, with bread",
+     "mainCost": 6.21,
      "ingredients": [
       {
-       "item": "Lulas limpas",
-       "qty": "800 g",
-       "price": 6.86,
+       "item": "Camarão",
+       "qty": "700 g",
+       "price": 8.87,
        "per": "kg",
-       "amount": 0.8,
-       "label": "5,49 € (800 g embalagem)",
-       "note": "folheto: Lulas Limpas",
-       "promoId": "lulas-limpas"
-      },
-      {
-       "item": "Batata",
-       "qty": "600 g"
-      },
-      {
-       "item": "Arroz branco",
-       "qty": "250 g"
-      },
-      {
-       "item": "Cebola",
-       "qty": "2"
+       "amount": 0.7,
+       "label": "3,99 € (450 g embalagem)",
+       "note": "folheto: Camarão Cozido 60/80",
+       "promoId": "camarao-cozido-60-80"
       },
       {
        "item": "Alho",
-       "qty": "3 dentes"
-      },
-      {
-       "item": "Tomate maduro",
-       "qty": "3"
-      },
-      {
-       "item": "Pimento verde",
-       "qty": "1"
-      },
-      {
-       "item": "Vinho branco",
-       "qty": "1 copo"
-      },
-      {
-       "item": "Louro",
-       "qty": "1 folha"
+       "qty": "8 dentes"
       },
       {
        "item": "Azeite",
-       "qty": "4 c. sopa"
+       "qty": "8 c. sopa"
       },
       {
-       "item": "Coentros",
+       "item": "Piri-piri seco",
+       "qty": "2"
+      },
+      {
+       "item": "Vinho branco ou xerez",
+       "qty": "3 c. sopa"
+      },
+      {
+       "item": "Salsa",
        "qty": "1 molho"
+      },
+      {
+       "item": "Pão rústico",
+       "qty": "8 fatias"
+      },
+      {
+       "item": "Arroz de tomate",
+       "qty": "300 g de arroz"
       }
      ],
      "steps": [
-      "Corte as lulas em anéis ou tiras de 2 cm.",
-      "Refogue cebola, alho e pimento em tiras no azeite 8 min com o louro.",
-      "Junte o tomate picado e cozinhe 8 min.",
-      "Adicione as lulas, o vinho branco e meio copo de água. Tape e cozinhe em lume brando 25 min.",
-      "Junte a batata em cubos e cozinhe mais 15 a 20 min, até estar macia.",
-      "Cozinhe o arroz branco à parte (18 min) e sirva as lulas com coentros picados.",
-      "Dica do chef: Não mexa demasiado: as lulas devem ficar com o corte intacto."
+      "Descasque os camarões, deixando a cauda, e seque com papel.",
+      "Aqueça o azeite com o alho laminado e o piri-piri em lume brando 3 min, sem queimar.",
+      "Aumente o lume, junte os camarões e salteie 2 a 3 min até ficarem rosados.",
+      "Deite o vinho, deixe evaporar 30 segundos e retire do lume.",
+      "Polvilhe com salsa e sal.",
+      "Sirva com pão e arroz de tomate.",
+      "Dica do chef: Retire do lume logo que fiquem rosados: o camarão cozinha em segundos."
      ],
-     "imageQuery": "Lulas Guisadas Portuguesa",
-     "compare": [
-      {
-       "market": "Aldi",
-       "product": "Lulas Limpas",
-       "price": 6.86,
-       "per": "kg",
-       "total": 5.49,
-       "promoId": "lulas-limpas"
-      },
-      {
-       "market": "Pingo Doce",
-       "product": "Lulas limpas 20/40 pescanova 450g",
-       "price": 13.31,
-       "per": "kg",
-       "total": 10.65,
-       "promoId": "lulas-limpas-20-40-pescanova-450g"
-      }
-     ],
-     "image": "/meals/lib-lulas-guisadas-3903aac1.webp",
+     "imageQuery": "Gambas al Ajillo Espanhola",
+     "image": "/meals/lib-gambas-ajillo-cee5e421.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
      }
     },
     {
-     "id": "tagine-frango",
+     "id": "katsu-porco",
      "slot": 2,
      "meal": "Jantar",
-     "name": "Tagine de Frango com Azeitonas e Limão",
-     "original": "Tajine de Poulet aux Olives et Citron Confit",
-     "cuisine": "Marroquina",
-     "description": "Frango estufado com especiarias, azeitonas e limão, servido com cuscuz.",
+     "name": "Tonkatsu com Arroz e Repolho",
+     "original": "とんかつ (Tonkatsu)",
+     "cuisine": "Japonesa",
+     "description": "Costeleta de porco panada com panko, servida com repolho e molho tonkatsu.",
      "servings": "4 pessoas",
-     "time": "1h 10min",
-     "difficulty": "Fácil",
+     "time": "35 min",
+     "difficulty": "Média",
      "veg": false,
-     "allergens": [],
-     "est": 4.05,
-     "imgDesc": "Moroccan chicken tagine with olives and preserved lemon in a tagine pot, with couscous",
-     "mainCost": 5.39,
+     "allergens": [
+      "gluten",
+      "ovos",
+      "soja"
+     ],
+     "est": 3.55,
+     "imgDesc": "Tonkatsu breaded pork cutlet sliced with shredded cabbage, rice and tonkatsu sauce",
+     "mainCost": 2.81,
      "ingredients": [
       {
-       "item": "Frango aos pedaços",
-       "qty": "1,2 kg",
-       "price": 4.49,
+       "item": "Lombo ou costeletas de porco",
+       "qty": "600 g",
+       "price": 4.69,
        "per": "kg",
-       "amount": 1.2,
-       "label": "4,49 € (kg)",
-       "note": "folheto: Frango Campestre com Miúdos",
-       "promoId": "frango-campestre-com-miudos"
+       "amount": 0.6,
+       "label": "4,69 € (Kg )",
+       "note": "folheto: Lombo de Porco",
+       "promoId": "lombo-de-porco"
       },
       {
-       "item": "Cuscuz",
+       "item": "Arroz de sushi",
        "qty": "300 g"
       },
       {
-       "item": "Cebola",
+       "item": "Panko ou pão ralado",
+       "qty": "120 g"
+      },
+      {
+       "item": "Ovos",
        "qty": "2"
       },
       {
-       "item": "Alho",
-       "qty": "3 dentes"
+       "item": "Farinha",
+       "qty": "4 c. sopa"
       },
       {
-       "item": "Gengibre",
+       "item": "Repolho",
+       "qty": "1/4"
+      },
+      {
+       "item": "Ketchup",
+       "qty": "2 c. sopa"
+      },
+      {
+       "item": "Molho Worcestershire",
+       "qty": "2 c. sopa"
+      },
+      {
+       "item": "Molho de soja",
        "qty": "1 c. sopa"
       },
       {
-       "item": "Cúrcuma",
-       "qty": "1 c. chá"
-      },
-      {
-       "item": "Cominhos",
-       "qty": "1 c. chá"
-      },
-      {
-       "item": "Canela",
-       "qty": "1/2 c. chá"
-      },
-      {
-       "item": "Azeitonas verdes",
-       "qty": "100 g"
-      },
-      {
-       "item": "Limão",
-       "qty": "1"
-      },
-      {
-       "item": "Coentros",
-       "qty": "1 molho"
-      },
-      {
-       "item": "Azeite",
-       "qty": "4 c. sopa"
+       "item": "Óleo para fritar",
+       "qty": "400 ml"
       }
      ],
      "steps": [
-      "Tempere o frango com gengibre, cúrcuma, cominhos, canela, sal e pimenta.",
-      "Doure o frango em azeite; reserve.",
-      "Refogue a cebola e o alho 8 min.",
-      "Regresse o frango, junte meia chávena de água, tape e cozinhe 35 min.",
-      "Junte as azeitonas e rodelas de limão; cozinhe 10 min.",
-      "Prepare o cuscuz com água a ferver e azeite; sirva com o frango e coentros.",
-      "Dica do chef: Cozinhe tapado e em lume brando: o frango fica sumarento."
+      "Bata as costeletas até 1,5 cm e tempere.",
+      "Passe por farinha, ovo e panko.",
+      "Frite em óleo a 170 ºC 4 a 5 min de cada lado.",
+      "Misture ketchup, Worcestershire e soja para o molho.",
+      "Corte o repolho em tiras finíssimas.",
+      "Corte o tonkatsu em tiras e sirva com arroz, repolho e molho.",
+      "Dica do chef: O repolho cru fresco equilibra a fritura."
      ],
-     "imageQuery": "Tajine de Poulet aux Olives et Citron Confit Marroquina",
-     "image": "/meals/lib-tagine-frango-39bdb614.webp",
+     "imageQuery": "とんかつ (Tonkatsu) Japonesa",
+     "image": "/meals/lib-katsu-porco-32b62c63.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
@@ -21935,43 +21239,43 @@
    ],
    "promos": [
     {
-     "id": "lombos-de-bacalhau",
-     "name": "Lombos de Bacalhau",
-     "price": 23.99,
-     "per": "kg",
-     "label": "23,99 € (1 kg embalagem)",
+     "id": "nata-cremosa",
+     "name": "Nata Cremosa",
+     "price": 0.91,
+     "per": "un",
+     "label": "200 ml unidade",
      "note": "folheto oficial"
     },
     {
      "id": "leite-meio-gordo",
      "name": "Leite Meio-gordo",
-     "price": 0.89,
+     "price": 1,
      "per": "un",
      "label": "1 l unidade",
      "note": "folheto oficial"
     },
     {
-     "id": "leite-magro",
-     "name": "Leite Magro",
-     "price": 0.89,
-     "per": "un",
-     "label": "1 l unidade",
+     "id": "salmao-fumado",
+     "name": "Salmão Fumado",
+     "price": 24.95,
+     "per": "kg",
+     "label": "4,99 € (200 g unidade)",
      "note": "folheto oficial"
     },
     {
-     "id": "creme-vegetal-sabor-a-manteiga",
-     "name": "Creme Vegetal Sabor a Manteiga",
-     "price": 8.76,
+     "id": "queijo-brie",
+     "name": "Queijo Brie",
+     "price": 8.25,
      "per": "kg",
-     "label": "1,97 € (225 g unidade)",
+     "label": "1,65 € (200 g unidade)",
      "note": "folheto oficial"
     },
     {
-     "id": "creme-vegetal",
-     "name": "Creme Vegetal",
-     "price": 6.35,
+     "id": "queijo-flamengo-fatias",
+     "name": "Queijo Flamengo Fatias",
+     "price": 11.75,
      "per": "kg",
-     "label": "2,54 € (400 g unidade)",
+     "label": "2,35 € (200 g unidade)",
      "note": "folheto oficial"
     },
     {
@@ -21979,517 +21283,389 @@
      "name": "Manteiga com Sal",
      "price": 8.76,
      "per": "kg",
-     "label": "2,19 € (250 g unidade)",
+     "label": "2,19 € (250 g unidade )",
      "note": "folheto oficial"
     },
     {
-     "id": "arroz-agulha",
-     "name": "Arroz Agulha",
-     "price": 1.38,
-     "per": "kg",
-     "label": "1,38 € (1 kg unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "manteiga-magra",
-     "name": "Manteiga Magra",
-     "price": 9.96,
-     "per": "kg",
-     "label": "2,49 € (250 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "bolo-rainha-de-chocolate",
-     "name": "Bolo Rainha de Chocolate",
-     "price": 11.65,
-     "per": "kg",
-     "label": "6,99 € (600 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "farinha-sem-fermento",
-     "name": "Farinha sem Fermento",
-     "price": 0.99,
-     "per": "kg",
-     "label": "0,99 € (1 kg unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "especialidades-de-batata",
-     "name": "Especialidades de Batata",
-     "price": 3.98,
-     "per": "kg",
-     "label": "1,59 € (400 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "refrigerante-com-gas-maca-para-criancas",
-     "name": "Refrigerante com Gás Maçã para Crianças",
-     "price": 2.99,
-     "per": "un",
-     "label": "750 ml unidade",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "leite-meio-gordo-sem-lactose",
-     "name": "Leite Meio-gordo sem Lactose",
-     "price": 1.14,
-     "per": "un",
-     "label": "1 l unidade",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "gomas-ursitos-de-ouro",
-     "name": "Gomas Ursitos de Ouro",
-     "price": 5.3,
-     "per": "kg",
-     "label": "1,59 € (300 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "rebucados-de-fruta-e-menta",
-     "name": "Rebuçados de Fruta e Menta",
-     "price": 4.64,
-     "per": "kg",
-     "label": "1,59 € (264-446 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "tablete-de-chocolate-de-leite",
-     "name": "Tablete de Chocolate de Leite",
-     "price": 22.11,
-     "per": "kg",
-     "label": "1,99 € (90 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "leite-de-pastagem-meio-gordo",
-     "name": "Leite de Pastagem Meio-gordo",
-     "price": 0.89,
-     "per": "un",
-     "label": "1 l unidade",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "broa-de-milho",
-     "name": "Broa de Milho",
-     "price": 2.48,
-     "per": "kg",
-     "label": "0,99 € (400 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "perua-inteira-com-miudos",
-     "name": "Perua Inteira com Miúdos",
-     "price": 4.49,
-     "per": "kg",
-     "label": "4,49 € (kg)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "biscoitos-com-especiarias",
-     "name": "Biscoitos com Especiarias",
-     "price": 3.32,
-     "per": "kg",
-     "label": "1,99 € (600 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "bolo-rainha",
-     "name": "Bolo Rainha",
+     "id": "queijo-de-prato-meio-gordo",
+     "name": "Queijo de Prato Meio-gordo",
      "price": 11.98,
      "per": "kg",
      "label": "5,99 € (500 g unidade)",
      "note": "folheto oficial"
     },
     {
-     "id": "bombons-com-recheio-de-coco-e-amendoa",
-     "name": "Bombons com Recheio de Coco e Amêndoa",
-     "price": 24.6,
+     "id": "petit-gateau-de-chocolate",
+     "name": "Petit Gâteau de Chocolate",
+     "price": 11.06,
      "per": "kg",
-     "label": "3,69 € (150 g unidade)",
+     "label": "1,99 € (180 g pack)",
      "note": "folheto oficial"
     },
     {
-     "id": "rissois-de-camarao",
-     "name": "Rissóis de Camarão",
-     "price": 3.55,
-     "per": "kg",
-     "label": "1,49 € (420 g embalagem)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "agua-mineral",
-     "name": "Água Mineral",
-     "price": 1.99,
+     "id": "nectar-manga-laranja",
+     "name": "Néctar Manga Laranja",
+     "price": 1.35,
      "per": "un",
-     "label": "7 l unidade",
+     "label": "1 l unidade",
      "note": "folheto oficial"
     },
     {
-     "id": "lulas-limpas",
-     "name": "Lulas Limpas",
-     "price": 6.86,
+     "id": "miolo-de-caju-com-sal",
+     "name": "Miolo de Cajú com Sal",
+     "price": 13.27,
      "per": "kg",
-     "label": "5,49 € (800 g embalagem)",
+     "label": "1,99 € (150 g unidade)",
      "note": "folheto oficial"
     },
     {
-     "id": "rissois-de-carne",
-     "name": "Rissóis de Carne",
-     "price": 3.55,
+     "id": "mistura-de-frutos-secos",
+     "name": "Mistura de Frutos Secos",
+     "price": 13.45,
      "per": "kg",
-     "label": "1,49 € (420 g embalagem)",
+     "label": "2,69 € (200 g unidade)",
      "note": "folheto oficial"
     },
     {
-     "id": "bolo-rei-escangalhado",
-     "name": "Bolo Rei Escangalhado",
-     "price": 15.82,
+     "id": "mini-snack-de-chocolate-kitkat",
+     "name": "Mini Snack de Chocolate KitKat",
+     "price": 19.95,
      "per": "kg",
-     "label": "9,49 € (600 g unidade)",
+     "label": "3,99 € (200 g unidade)",
      "note": "folheto oficial"
     },
     {
-     "id": "uva-passa-moscatel",
-     "name": "Uva-passa Moscatel",
-     "price": 7.3,
+     "id": "kiwi-biologico",
+     "name": "Kiwi Biológico",
+     "price": 5.58,
      "per": "kg",
-     "label": "2,19 € (300 g unidade)",
+     "label": "2,79 € (500 g embalagem)",
      "note": "folheto oficial"
     },
     {
-     "id": "biscoitos-de-cacau-biologicos",
-     "name": "Biscoitos de Cacau Biológicos",
-     "price": 9.05,
+     "id": "camarao-cozido-60-80",
+     "name": "Camarão Cozido 60/80",
+     "price": 8.87,
      "per": "kg",
-     "label": "1,99 € (220 g unidade)",
+     "label": "3,99 € (450 g embalagem)",
      "note": "folheto oficial"
     },
     {
-     "id": "entrecosto-para-forno",
-     "name": "Entrecosto para Forno",
-     "price": 4.99,
+     "id": "maca-fuji",
+     "name": "Maçã Fuji",
+     "price": 1.33,
      "per": "kg",
-     "label": "4,99 € (kg )",
+     "label": "1,99 € (1.5 kg saco)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "salsicha-brasileira",
+     "name": "Salsicha Brasileira",
+     "price": 6.73,
+     "per": "kg",
+     "label": "2,69 € (400 g embalagem)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "croquetes-de-carne",
+     "name": "Croquetes de Carne",
+     "price": 5.28,
+     "per": "kg",
+     "label": "1,69 € (320 g embalagem)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "snack-de-queijo-futebolas",
+     "name": "Snack de Queijo Futebolas",
+     "price": 13,
+     "per": "kg",
+     "label": "1,69 € (130 g unidade)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "cocktail-de-snacks",
+     "name": "Cocktail de Snacks",
+     "price": 7.07,
+     "per": "kg",
+     "label": "1,59 € (225 g unidade)",
      "note": "folheto oficial"
     },
     {
      "id": "laranja",
      "name": "Laranja",
-     "price": 1.29,
+     "price": 1,
      "per": "kg",
-     "label": "1,29 € (Kg)",
+     "label": "1,99 € (2 kg saco)",
      "note": "folheto oficial"
     },
     {
-     "id": "uva-roxa",
-     "name": "Uva Roxa",
-     "price": 2.99,
+     "id": "pera-rocha",
+     "name": "Pera Rocha",
+     "price": 1.89,
      "per": "kg",
-     "label": "2,99 € (Kg)",
+     "label": "1,89 € (Kg)",
      "note": "folheto oficial"
     },
     {
-     "id": "brocolos",
-     "name": "Brócolos",
-     "price": 2.39,
+     "id": "tomate-cherry",
+     "name": "Tomate Cherry",
+     "price": 5.38,
      "per": "kg",
-     "label": "2,39 € (Kg)",
+     "label": "2,69 € (500 g embalagem)",
      "note": "folheto oficial"
     },
     {
-     "id": "couve-portuguesa",
-     "name": "Couve Portuguesa",
-     "price": 0.75,
+     "id": "gressinos-com-alecrim",
+     "name": "Gressinos com Alecrim",
+     "price": 9.96,
      "per": "kg",
-     "label": "0,75 € (kg)",
+     "label": "2,49 € (250 g unidade)",
      "note": "folheto oficial"
     },
     {
-     "id": "feijao-verde",
-     "name": "Feijão Verde",
-     "price": 3.99,
+     "id": "caramelos-happy-fruttis",
+     "name": "Caramelos Happy Fruttis",
+     "price": 7.37,
      "per": "kg",
-     "label": "3,99 € (kg)",
+     "label": "1,29 € (175 g unidade)",
      "note": "folheto oficial"
     },
     {
-     "id": "muslitos",
-     "name": "Muslitos",
-     "price": 5.16,
+     "id": "coxinhas-de-galinha",
+     "name": "Coxinhas de Galinha",
+     "price": 6.92,
      "per": "kg",
-     "label": "1,29 € (250 g embalagem)",
+     "label": "2,49 € (360 g pack )",
      "note": "folheto oficial"
     },
     {
-     "id": "sapateira-cozida",
-     "name": "Sapateira Cozida",
-     "price": 11.15,
+     "id": "queijo-fundido-com-palitos",
+     "name": "Queijo Fundido com Palitos",
+     "price": 14.21,
      "per": "kg",
-     "label": "6,69 € (600 g embalagem)",
+     "label": "1,99 € (140 g unidade)",
      "note": "folheto oficial"
     },
     {
-     "id": "posta-media-de-bacalhau",
-     "name": "Posta Média de Bacalhau",
-     "price": 10.61,
+     "id": "snack-de-milho-e-amendoim",
+     "name": "Snack de Milho e Amendoim",
+     "price": 6.64,
      "per": "kg",
-     "label": "8,49 € (800 g embalagem)",
+     "label": "2,99 € (450 g unidade)",
      "note": "folheto oficial"
     },
     {
-     "id": "presunto-finissimo",
-     "name": "Presunto Finíssimo",
-     "price": 14.33,
+     "id": "queijo-flamengo-light-em-fatias-50-gordura",
+     "name": "Queijo Flamengo Light em Fatias -50% Gordura",
+     "price": 12.25,
      "per": "kg",
-     "label": "2,15 € (150 g embalagem)",
+     "label": "2,45 € (200 g unidade)",
      "note": "folheto oficial"
     },
     {
-     "id": "arroz-doce",
-     "name": "Arroz-doce",
-     "price": 1.58,
+     "id": "batatas-fritas-classicas",
+     "name": "Batatas Fritas Clássicas",
+     "price": 5.45,
      "per": "kg",
-     "label": "0,79 € (500 g unidade)",
+     "label": "1,69 € (310 g unidade)",
      "note": "folheto oficial"
     },
     {
-     "id": "creme-de-soja-para-barrar",
-     "name": "Creme de Soja para Barrar",
-     "price": 7.96,
+     "id": "picanha-fatiada",
+     "name": "Picanha Fatiada",
+     "price": 16.99,
      "per": "kg",
-     "label": "1,79 € (225 g unidade)",
+     "label": "16,99 € (kg )",
      "note": "folheto oficial"
     },
     {
-     "id": "cereais-estrelitas",
-     "name": "Cereais Estrelitas",
-     "price": 4.53,
+     "id": "creme-vegetal",
+     "name": "Creme Vegetal",
+     "price": 5.72,
      "per": "kg",
-     "label": "2,49 € (550 g unidade)",
+     "label": "1,43 € (250 g unidade)",
      "note": "folheto oficial"
     },
     {
-     "id": "castanha-do-brasil",
-     "name": "Castanha do Brasil",
-     "price": 13.95,
+     "id": "abacate",
+     "name": "Abacate",
+     "price": 7.11,
      "per": "kg",
-     "label": "2,79 € (200 g unidade)",
+     "label": "2,49 € (350 g embalagem)",
      "note": "folheto oficial"
     },
     {
-     "id": "leite-com-chocolate",
-     "name": "Leite com Chocolate",
-     "price": 1.6,
-     "per": "un",
-     "label": "800 ml pack",
+     "id": "batata-branca",
+     "name": "Batata Branca",
+     "price": 0.96,
+     "per": "kg",
+     "label": "2,39 € (2.5 kg saco)",
      "note": "folheto oficial"
     },
     {
-     "id": "preparado-de-carne-picada-de-bovino",
-     "name": "Preparado de Carne Picada de Bovino",
-     "price": 10.99,
+     "id": "batata-roxa",
+     "name": "Batata Roxa",
+     "price": 0.96,
      "per": "kg",
-     "label": "10,99 € (1 kg embalagem)",
+     "label": "2,39 € (2.5 kg saco)",
      "note": "folheto oficial"
     },
     {
-     "id": "manga",
-     "name": "Manga",
-     "price": 1.99,
+     "id": "funcho",
+     "name": "Funcho",
+     "price": 6.73,
      "per": "kg",
-     "label": "1,99 € (kg )",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "groselha",
-     "name": "Groselha",
-     "price": 20.72,
-     "per": "kg",
-     "label": "2,59 € (125 g embalagem)",
+     "label": "2,69 € (400 g embalagem)",
      "note": "folheto oficial"
     },
     {
      "id": "cebola",
      "name": "Cebola",
-     "price": 0.96,
+     "price": 1.26,
      "per": "kg",
-     "label": "2,89 € (Embalagem)",
+     "label": "1,89 € (1.5 kg embalagem)",
      "note": "folheto oficial"
     },
     {
-     "id": "mao-perna-de-borrego",
-     "name": "Mão/ Perna de Borrego",
-     "price": 13.99,
+     "id": "pato-desfiado-com-bacon-e-chourico",
+     "name": "Pato Desfiado com Bacon e Chouriço",
+     "price": 9.98,
      "per": "kg",
-     "label": "13,99 € (kg)",
+     "label": "3,99 € (400 g embalagem)",
      "note": "folheto oficial"
     },
     {
-     "id": "perna-de-peru-desossada",
-     "name": "Perna de Peru Desossada",
-     "price": 5.99,
+     "id": "rolo-de-carne-de-frango-com-farinheira-e-azeitonas",
+     "name": "Rolo de Carne de Frango com Farinheira e Azeitonas",
+     "price": 7.99,
      "per": "kg",
-     "label": "5,99 € (kg embalagem)",
+     "label": "7,99 € (kg )",
      "note": "folheto oficial"
     },
     {
-     "id": "pato-inteiro-confitado",
-     "name": "Pato Inteiro Confitado",
-     "price": 5.9,
+     "id": "pato-a-pequim-com-panquecas-e-molho-hoisin",
+     "name": "Pato à Pequim com Panquecas e Molho Hoisin",
+     "price": 24.98,
      "per": "kg",
-     "label": "12,99 € (2.2 kg embalagem)",
+     "label": "9,99 € (400 g embalagem)",
      "note": "folheto oficial"
     },
     {
-     "id": "leitao-assado-a-moda-bairrada",
-     "name": "Leitão Assado à Moda Bairrada",
-     "price": 14.53,
+     "id": "frango-cozido-desfiado",
+     "name": "Frango Cozido Desfiado",
+     "price": 10.83,
      "per": "kg",
-     "label": "7,99 € (550 g embalagem )",
+     "label": "3,79 € (350 g embalagem)",
      "note": "folheto oficial"
     },
     {
-     "id": "frango-do-campo-recheado",
-     "name": "Frango do Campo Recheado",
-     "price": 9.99,
-     "per": "kg",
-     "label": "9,99 € (kg)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "frango-campestre-com-miudos",
-     "name": "Frango Campestre com Miúdos",
-     "price": 4.49,
-     "per": "kg",
-     "label": "4,49 € (kg)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "borrego-desmanchado",
-     "name": "Borrego Desmanchado",
-     "price": 12.99,
-     "per": "kg",
-     "label": "12,99 € (kg)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "picanha-da-america-do-sul",
-     "name": "Picanha da América do Sul",
-     "price": 21.99,
-     "per": "kg",
-     "label": "21,99 € (kg)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "azeite-virgem",
-     "name": "Azeite Virgem",
-     "price": 2.99,
-     "per": "un",
-     "label": "750 ml unidade",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "queijo-de-s-jorge-dop",
-     "name": "Queijo de S. Jorge DOP",
-     "price": 13.3,
-     "per": "kg",
-     "label": "3,99 € (unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "ice-tea-de-limao-zero-acucar",
-     "name": "Ice Tea de Limão Zero Açúcar",
-     "price": 1.79,
-     "per": "un",
-     "label": "2 l unidade",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "ice-tea-de-pessego-zero-acucar",
-     "name": "Ice Tea de Pêssego Zero Açúcar",
-     "price": 1.79,
-     "per": "un",
-     "label": "2 l unidade",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "camarao-vannamei-20-30",
-     "name": "Camarão Vannamei 20/30",
+     "id": "espetada-de-frango-temperada",
+     "name": "Espetada de Frango Temperada",
      "price": 6.99,
      "per": "kg",
-     "label": "6,99 € (kg)",
+     "label": "6,99 € (kg )",
      "note": "folheto oficial"
     },
     {
-     "id": "ovos-do-solo-classe-m-l",
-     "name": "Ovos do Solo Classe M/L",
-     "price": 4.79,
-     "per": "un",
-     "label": "1.4 kg",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "frango-recheado",
-     "name": "Frango Recheado",
-     "price": 14.15,
+     "id": "preparado-de-carne-picada-mista",
+     "name": "Preparado de Carne Picada Mista",
+     "price": 7.99,
      "per": "kg",
-     "label": "8,49 € (600 g unidade)",
+     "label": "7,99 € (1 kg embalagem)",
      "note": "folheto oficial"
     },
     {
-     "id": "tabua-de-porco-preto",
-     "name": "Tábua de Porco Preto",
-     "price": 48.43,
+     "id": "rolinhos-da-coxa-de-frango-com-bacon",
+     "name": "Rolinhos da Coxa de Frango com Bacon",
+     "price": 9.99,
      "per": "kg",
-     "label": "3,39 € (70 g unidade)",
+     "label": "9,99 € (kg )",
      "note": "folheto oficial"
     },
     {
-     "id": "alheira-com-leitao",
-     "name": "Alheira com Leitão",
-     "price": 7.72,
+     "id": "lombo-de-porco-assado",
+     "name": "Lombo de Porco Assado",
+     "price": 11.73,
      "per": "kg",
-     "label": "1,39 € (180 g unidade)",
+     "label": "4,69 € (400 g embalagem)",
      "note": "folheto oficial"
     },
     {
-     "id": "azeite-virgem-extra-aromatizado",
-     "name": "Azeite Virgem Extra Aromatizado",
-     "price": 2.99,
+     "id": "maminha-de-bovino-da-america-do-sul",
+     "name": "Maminha de Bovino da América do Sul",
+     "price": 16.99,
+     "per": "kg",
+     "label": "16,99 € (kg)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "secretos-de-porco-branco",
+     "name": "Secretos de Porco Branco",
+     "price": 6.49,
+     "per": "kg",
+     "label": "6,49 € (Kg)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "lombo-de-porco",
+     "name": "Lombo de Porco",
+     "price": 4.69,
+     "per": "kg",
+     "label": "4,69 € (Kg )",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "costelas-de-porco-temperadas",
+     "name": "Costelas de Porco Temperadas",
+     "price": 10.99,
+     "per": "kg",
+     "label": "10,99 € (Kg)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "camarao-cozido-30-50",
+     "name": "Camarão Cozido 30/50",
+     "price": 8.98,
+     "per": "kg",
+     "label": "4,49 € (500 g embalagem)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "mocktail-com-sabor-a-clementina-e-cardamomo",
+     "name": "Mocktail com sabor a Clementina e Cardamomo",
+     "price": 2.59,
      "per": "un",
-     "label": "250 ml unidade",
+     "label": "1 l pack",
      "note": "folheto oficial"
     },
     {
-     "id": "refrigerante-com-gas-uva-zero",
-     "name": "Refrigerante com Gás Uva Zero",
-     "price": 0.99,
+     "id": "mocktail-com-sabor-a-lima-pepino-e-gengibre",
+     "name": "Mocktail com sabor a Lima Pepino e Gengibre",
+     "price": 2.59,
      "per": "un",
-     "label": "1.5 l unidade",
+     "label": "1 l pack",
      "note": "folheto oficial"
     },
     {
-     "id": "refrigerante-com-gas-laranja",
-     "name": "Refrigerante com Gás Laranja",
-     "price": 0.99,
+     "id": "mocktail-com-sabor-a-framboesa-e-pimenta-rosa",
+     "name": "Mocktail com Sabor a Framboesa e Pimenta Rosa",
+     "price": 2.59,
      "per": "un",
-     "label": "1.5 l unidade",
+     "label": "1 l pack",
      "note": "folheto oficial"
     },
     {
-     "id": "refrigerante-sem-gas-manga-ananas",
-     "name": "Refrigerante sem Gás Manga Ananás",
-     "price": 1.39,
-     "per": "un",
-     "label": "1.5 l unidade",
+     "id": "preparado-de-marisco",
+     "name": "Preparado de Marisco",
+     "price": 6.24,
+     "per": "kg",
+     "label": "4,99 € (800 g embalagem)",
      "note": "folheto oficial"
     },
     {
-     "id": "refrigerante-com-gas-lima-limao-e-framboesa-zero-pink",
-     "name": "Refrigerante com Gás Lima, Limão e Framboesa Zero Pink",
-     "price": 0.99,
+     "id": "agua-tonica-ginger-ale",
+     "name": "Água Tónica Ginger Ale",
+     "price": 1.69,
      "per": "un",
      "label": "1 l unidade",
      "note": "folheto oficial"
@@ -22497,273 +21673,528 @@
     {
      "id": "refrigerante-com-gas-lima-limao",
      "name": "Refrigerante com Gás Lima-limão",
-     "price": 0.99,
+     "price": 1.79,
      "per": "un",
      "label": "1.5 l unidade",
      "note": "folheto oficial"
     },
     {
-     "id": "refrigerante-com-gas-lima-limao-zero-acucar",
-     "name": "Refrigerante com Gás Lima-limão Zero Açúcar",
-     "price": 0.99,
-     "per": "un",
-     "label": "1.5 l unidade",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "pao-de-lo-cremoso",
-     "name": "Pão de Ló Cremoso",
-     "price": 17.98,
-     "per": "kg",
-     "label": "8,99 € (500 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "palmiers-de-manteiga",
-     "name": "Palmiers de Manteiga",
-     "price": 13.45,
-     "per": "kg",
-     "label": "1,99 € (148 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "mini-paes",
-     "name": "Mini Pães",
-     "price": 8.95,
-     "per": "kg",
-     "label": "1,79 € (200 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "aperitivos-sticks-e-pretzels",
-     "name": "Aperitivos Sticks e Pretzels",
-     "price": 7.63,
-     "per": "kg",
-     "label": "2,29 € (300 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "espuma-doce-coberta-de-chocolate",
-     "name": "Espuma Doce Coberta de Chocolate",
-     "price": 8.76,
-     "per": "kg",
-     "label": "2,19 € (250 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "baunilha-em-vagem",
-     "name": "Baunilha em Vagem",
-     "price": 1.69,
-     "per": "un",
-     "label": "Pack de 2",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "limao-laranja-cristalizada",
-     "name": "Limão/ Laranja Cristalizada",
-     "price": 9.9,
-     "per": "kg",
-     "label": "0,99 € (100 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "mistura-de-frutos-secos-torrados",
-     "name": "Mistura de Frutos Secos Torrados",
-     "price": 11.93,
-     "per": "kg",
-     "label": "1,79 € (150 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "snack-de-batata-sabor-trufa-negra-e-manteiga",
-     "name": "Snack de Batata Sabor Trufa Negra e Manteiga",
-     "price": 15.09,
-     "per": "kg",
-     "label": "2,49 € (165 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "infusao-de-tilia",
-     "name": "Infusão de Tília",
-     "price": 1.69,
-     "per": "un",
-     "label": "20 saquetas",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "rolo-misto-de-alheira-de-caca",
-     "name": "Rolo Misto de Alheira de Caça",
-     "price": 10.99,
-     "per": "kg",
-     "label": "10,99 € (Kg )",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "chourico-serrano",
-     "name": "Chouriço Serrano",
-     "price": 10.45,
-     "per": "kg",
-     "label": "2,09 € (200 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "presunto-reserva",
-     "name": "Presunto Reserva",
-     "price": 42.71,
-     "per": "kg",
-     "label": "2,99 € (70 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "queijo-regional",
-     "name": "Queijo Regional",
+     "id": "bebida-energetica-winter-edition",
+     "name": "Bebida Energética Winter Edition",
      "price": 1.19,
      "per": "un",
-     "label": "unidade",
+     "label": "250 ml unidade",
      "note": "folheto oficial"
     },
     {
-     "id": "queijo-flamengo-em-fatias",
-     "name": "Queijo Flamengo em Fatias",
-     "price": 11.45,
-     "per": "kg",
-     "label": "2,29 € (200 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "queijo-acoriano-em-fatias",
-     "name": "Queijo Açoriano em Fatias",
-     "price": 11.06,
-     "per": "kg",
-     "label": "1,99 € (180 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "posta-de-atum-em-oleo",
-     "name": "Posta de Atum em Óleo",
-     "price": 10.28,
-     "per": "kg",
-     "label": "0,74 € (72 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "sortido-de-sopas",
-     "name": "Sortido de Sopas",
-     "price": 4.99,
-     "per": "kg",
-     "label": "3,99 € (800 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "pao-de-forma",
-     "name": "Pão de Forma",
-     "price": 3.48,
-     "per": "kg",
-     "label": "1,74 € (500 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "cerealia-pao-5-sementes",
-     "name": "Cerealia Pão 5 Sementes",
-     "price": 4.57,
-     "per": "kg",
-     "label": "1,99 € (435 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "snack-de-queijo",
-     "name": "Snack de Queijo",
-     "price": 9.88,
-     "per": "kg",
-     "label": "0,79 € (80 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "drageias-de-chocolate-e-amendoim",
-     "name": "Drageias de Chocolate e Amendoim",
-     "price": 19.7,
-     "per": "kg",
-     "label": "3,94 € (200 g unidade)",
-     "note": "folheto oficial"
-    },
-    {
-     "id": "mini-pinheiro-de-natal",
-     "name": "Mini Pinheiro de Natal",
-     "price": 4.99,
+     "id": "ovos-do-solo-classe-m",
+     "name": "Ovos do Solo Classe M",
+     "price": 2.79,
      "per": "un",
-     "label": "Vaso",
+     "label": "Pack de 12",
      "note": "folheto oficial"
     },
     {
-     "id": "phalaneopsis-azul",
-     "name": "Phalaneopsis Azul",
-     "price": 11.99,
+     "id": "queijo-de-mistura",
+     "name": "Queijo de Mistura",
+     "price": 3.49,
      "per": "un",
-     "label": "Vaso",
+     "label": "Unidade",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "nachos-tex-mex",
+     "name": "Nachos TEX MEX",
+     "price": 6.5,
+     "per": "kg",
+     "label": "1,95 € (300 g unidade)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "molhos-dip",
+     "name": "Molhos Dip",
+     "price": 4.97,
+     "per": "kg",
+     "label": "1,49 € (300 g unidade)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "colheres-e-formas-para-rechear",
+     "name": "Colheres e Formas para Rechear",
+     "price": 2.99,
+     "per": "un",
+     "label": "42 g unidade",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "pao-ralado",
+     "name": "Pão Ralado",
+     "price": 1.89,
+     "per": "un",
+     "label": "1 kg unidade",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "tostas-pancrek-classicas",
+     "name": "Tostas PANCREK Clássicas",
+     "price": 9.96,
+     "per": "kg",
+     "label": "2,49 € (250 g unidade)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "tostas-pancrek-alecrim",
+     "name": "Tostas PANCREK Alecrim",
+     "price": 9.96,
+     "per": "kg",
+     "label": "2,49 € (250 g unidade)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "cereais-chocapic",
+     "name": "Cereais Chocapic",
+     "price": 5.21,
+     "per": "kg",
+     "label": "4,69 € (900 g unidade)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "rebucados-de-mentol-e-eucalipto",
+     "name": "Rebuçados de Mentol e Eucalipto",
+     "price": 10.33,
+     "per": "kg",
+     "label": "3,10 € (300 g unidade)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "ensaimadas",
+     "name": "Ensaimadas",
+     "price": 6.34,
+     "per": "kg",
+     "label": "2,79 € (440 g unidade)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "lacos-folhados",
+     "name": "Laços Folhados",
+     "price": 9.63,
+     "per": "kg",
+     "label": "2,89 € (300 g unidade)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "pao-de-queijo-com-piri-piri",
+     "name": "Pão de Queijo com Piri-Piri",
+     "price": 8.63,
+     "per": "kg",
+     "label": "2,59 € (300 g embalagem)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "pao-de-queijo-com-azeitona",
+     "name": "Pão de Queijo com Azeitona",
+     "price": 8.63,
+     "per": "kg",
+     "label": "2,59 € (300 g embalagem)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "rissois-de-frango-e-alheira",
+     "name": "Rissóis de Frango e Alheira",
+     "price": 6.82,
+     "per": "kg",
+     "label": "2,29 € (336 g pack)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "croquetes-de-mozzarella-frango-e-trufa",
+     "name": "Croquetes de Mozzarella, Frango e Trufa",
+     "price": 9.69,
+     "per": "kg",
+     "label": "3,49 € (360 g pack)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "bolinhas-de-bacalhau-e-azeitona",
+     "name": "Bolinhas de Bacalhau e Azeitona",
+     "price": 11.63,
+     "per": "kg",
+     "label": "3,49 € (300 g pack)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "miolo-de-camarao",
+     "name": "Miolo de Camarão",
+     "price": 22.18,
+     "per": "kg",
+     "label": "4,99 € (225 g embalagem)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "gelado",
+     "name": "Gelado",
+     "price": 2.99,
+     "per": "un",
+     "label": "1 l embalagem",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "cafe-em-grao-lote-chavena",
+     "name": "Café em Grão Lote Chávena",
+     "price": 15.96,
+     "per": "kg",
+     "label": "3,99 € (250 g unidade)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "queijo-fundido-light",
+     "name": "Queijo Fundido Light",
+     "price": 11.8,
+     "per": "kg",
+     "label": "2,95 € (250 g unidade)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "bolachas-originais",
+     "name": "Bolachas Originais",
+     "price": 9.68,
+     "per": "kg",
+     "label": "1,49 € (154 g unidade)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "drageias-de-chocolate",
+     "name": "Drageias de Chocolate",
+     "price": 26.59,
+     "per": "kg",
+     "label": "3,59 € (135 g unidade)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "trevo-da-sorte",
+     "name": "Trevo da Sorte",
+     "price": 2.99,
+     "per": "un",
+     "label": "Balde",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "cereais-estrelitas-mel",
+     "name": "Cereais Estrelitas Mel",
+     "price": 3.93,
+     "per": "kg",
+     "label": "2,95 € (750 g unidade)",
      "note": "folheto oficial"
     }
    ],
    "check": {
-    "date": "2026-12-27",
-    "result": "sem-novo"
+    "date": "2026-12-28",
+    "result": "novo"
    },
    "readVersion": 3,
    "plan": [
     {
-     "date": "2026-12-27",
+     "date": "2026-12-28",
      "recipes": [
       {
-       "id": "lulas-guisadas",
+       "id": "gambas-ajillo",
        "slot": 1,
        "meal": "Almoço",
-       "name": "Lulas Guisadas com Batata",
-       "original": "Lulas Guisadas",
-       "cuisine": "Portuguesa",
-       "description": "Lulas tenras guisadas lentamente com tomate, pimento e batata, servidas com arroz branco.",
+       "name": "Gambas ao Alhilho com Arroz de Tomate",
+       "original": "Gambas al Ajillo",
+       "cuisine": "Espanhola",
+       "description": "Camarões salteados em azeite com alho e piri-piri, servidos com pão para molhar.",
        "servings": "4 pessoas",
-       "time": "50 min",
+       "time": "25 min",
        "difficulty": "Fácil",
        "veg": false,
        "allergens": [
         "marisco"
        ],
-       "est": 4.85,
-       "imgDesc": "Stewed squid rings in tomato sauce with potatoes, served with white rice",
-       "mainCost": 5.49,
+       "est": 4,
+       "imgDesc": "Gambas al ajillo, garlic prawns sizzling in olive oil with chili in a clay dish, with bread",
+       "mainCost": 6.21,
        "ingredients": [
         {
-         "item": "Lulas limpas",
-         "qty": "800 g",
-         "price": 6.86,
+         "item": "Camarão",
+         "qty": "700 g",
+         "price": 8.87,
          "per": "kg",
-         "amount": 0.8,
-         "label": "5,49 € (800 g embalagem)",
-         "note": "folheto: Lulas Limpas",
-         "promoId": "lulas-limpas"
+         "amount": 0.7,
+         "label": "3,99 € (450 g embalagem)",
+         "note": "folheto: Camarão Cozido 60/80",
+         "promoId": "camarao-cozido-60-80"
+        },
+        {
+         "item": "Alho",
+         "qty": "8 dentes"
+        },
+        {
+         "item": "Azeite",
+         "qty": "8 c. sopa"
+        },
+        {
+         "item": "Piri-piri seco",
+         "qty": "2"
+        },
+        {
+         "item": "Vinho branco ou xerez",
+         "qty": "3 c. sopa"
+        },
+        {
+         "item": "Salsa",
+         "qty": "1 molho"
+        },
+        {
+         "item": "Pão rústico",
+         "qty": "8 fatias"
+        },
+        {
+         "item": "Arroz de tomate",
+         "qty": "300 g de arroz"
+        }
+       ],
+       "steps": [
+        "Descasque os camarões, deixando a cauda, e seque com papel.",
+        "Aqueça o azeite com o alho laminado e o piri-piri em lume brando 3 min, sem queimar.",
+        "Aumente o lume, junte os camarões e salteie 2 a 3 min até ficarem rosados.",
+        "Deite o vinho, deixe evaporar 30 segundos e retire do lume.",
+        "Polvilhe com salsa e sal.",
+        "Sirva com pão e arroz de tomate.",
+        "Dica do chef: Retire do lume logo que fiquem rosados: o camarão cozinha em segundos."
+       ],
+       "imageQuery": "Gambas al Ajillo Espanhola",
+       "image": "/meals/lib-gambas-ajillo-cee5e421.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      },
+      {
+       "id": "katsu-porco",
+       "slot": 2,
+       "meal": "Jantar",
+       "name": "Tonkatsu com Arroz e Repolho",
+       "original": "とんかつ (Tonkatsu)",
+       "cuisine": "Japonesa",
+       "description": "Costeleta de porco panada com panko, servida com repolho e molho tonkatsu.",
+       "servings": "4 pessoas",
+       "time": "35 min",
+       "difficulty": "Média",
+       "veg": false,
+       "allergens": [
+        "gluten",
+        "ovos",
+        "soja"
+       ],
+       "est": 3.55,
+       "imgDesc": "Tonkatsu breaded pork cutlet sliced with shredded cabbage, rice and tonkatsu sauce",
+       "mainCost": 2.81,
+       "ingredients": [
+        {
+         "item": "Lombo ou costeletas de porco",
+         "qty": "600 g",
+         "price": 4.69,
+         "per": "kg",
+         "amount": 0.6,
+         "label": "4,69 € (Kg )",
+         "note": "folheto: Lombo de Porco",
+         "promoId": "lombo-de-porco"
+        },
+        {
+         "item": "Arroz de sushi",
+         "qty": "300 g"
+        },
+        {
+         "item": "Panko ou pão ralado",
+         "qty": "120 g"
+        },
+        {
+         "item": "Ovos",
+         "qty": "2"
+        },
+        {
+         "item": "Farinha",
+         "qty": "4 c. sopa"
+        },
+        {
+         "item": "Repolho",
+         "qty": "1/4"
+        },
+        {
+         "item": "Ketchup",
+         "qty": "2 c. sopa"
+        },
+        {
+         "item": "Molho Worcestershire",
+         "qty": "2 c. sopa"
+        },
+        {
+         "item": "Molho de soja",
+         "qty": "1 c. sopa"
+        },
+        {
+         "item": "Óleo para fritar",
+         "qty": "400 ml"
+        }
+       ],
+       "steps": [
+        "Bata as costeletas até 1,5 cm e tempere.",
+        "Passe por farinha, ovo e panko.",
+        "Frite em óleo a 170 ºC 4 a 5 min de cada lado.",
+        "Misture ketchup, Worcestershire e soja para o molho.",
+        "Corte o repolho em tiras finíssimas.",
+        "Corte o tonkatsu em tiras e sirva com arroz, repolho e molho.",
+        "Dica do chef: O repolho cru fresco equilibra a fritura."
+       ],
+       "imageQuery": "とんかつ (Tonkatsu) Japonesa",
+       "image": "/meals/lib-katsu-porco-32b62c63.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "recipes": [
+      {
+       "id": "frango-agridoce",
+       "slot": 1,
+       "meal": "Almoço",
+       "name": "Frango Agridoce com Arroz Chau-chau",
+       "original": "糖醋鸡 (Frango Agridoce)",
+       "cuisine": "Chinesa",
+       "description": "Frango crocante em molho agridoce com pimento e ananás, com arroz salteado.",
+       "servings": "4 pessoas",
+       "time": "45 min",
+       "difficulty": "Fácil",
+       "veg": false,
+       "allergens": [
+        "soja",
+        "ovos",
+        "gluten"
+       ],
+       "est": 3.8,
+       "imgDesc": "Sweet and sour crispy chicken with peppers and pineapple, with fried rice",
+       "mainCost": 4.89,
+       "ingredients": [
+        {
+         "item": "Peito de frango em cubos",
+         "qty": "700 g",
+         "price": 6.99,
+         "per": "kg",
+         "amount": 0.7,
+         "label": "6,99 € (kg )",
+         "note": "folheto: Espetada de Frango Temperada",
+         "promoId": "espetada-de-frango-temperada"
+        },
+        {
+         "item": "Arroz",
+         "qty": "300 g"
+        },
+        {
+         "item": "Ovos",
+         "qty": "3"
+        },
+        {
+         "item": "Fécula de milho",
+         "qty": "5 c. sopa"
+        },
+        {
+         "item": "Pimento",
+         "qty": "1"
+        },
+        {
+         "item": "Cebola",
+         "qty": "1"
+        },
+        {
+         "item": "Ananás em calda",
+         "qty": "150 g"
+        },
+        {
+         "item": "Vinagre",
+         "qty": "3 c. sopa"
+        },
+        {
+         "item": "Ketchup",
+         "qty": "4 c. sopa"
+        },
+        {
+         "item": "Açúcar",
+         "qty": "3 c. sopa"
+        },
+        {
+         "item": "Molho de soja",
+         "qty": "2 c. sopa"
+        },
+        {
+         "item": "Óleo",
+         "qty": "300 ml"
+        }
+       ],
+       "steps": [
+        "Passe o frango por ovo e fécula e frite em óleo quente 5 a 6 min até dourar.",
+        "Misture vinagre, ketchup, açúcar, soja e água com fécula para o molho.",
+        "Salteie pimento e cebola 3 min; junte o molho e deixe engrossar.",
+        "Envolva o frango no molho.",
+        "Cozinhe o arroz, salteie com ovo mexido, soja e cebolinho.",
+        "Sirva o frango com arroz.",
+        "Dica do chef: Sirva logo após envolver no molho para manter o crocante."
+       ],
+       "imageQuery": "糖醋鸡 (Frango Agridoce) Chinesa",
+       "image": "/meals/lib-frango-agridoce-51f04a89.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      },
+      {
+       "id": "porco-alentejana",
+       "slot": 2,
+       "meal": "Jantar",
+       "name": "Carne de Porco à Alentejana",
+       "original": "Carne de Porco à Alentejana",
+       "cuisine": "Portuguesa",
+       "description": "Cubos de porco marinados com amêijoas, batata frita e coentros: a mais famosa mistura de mar e serra.",
+       "servings": "4 pessoas",
+       "time": "50 min",
+       "difficulty": "Média",
+       "veg": false,
+       "allergens": [
+        "marisco"
+       ],
+       "est": 7.55,
+       "imgDesc": "Carne de porco à alentejana, pork cubes with clams, fried potato cubes and coriander",
+       "mainCost": 3.28,
+       "ingredients": [
+        {
+         "item": "Porco em cubos",
+         "qty": "700 g",
+         "price": 4.69,
+         "per": "kg",
+         "amount": 0.7,
+         "label": "4,69 € (Kg )",
+         "note": "folheto: Lombo de Porco",
+         "promoId": "lombo-de-porco"
+        },
+        {
+         "item": "Amêijoas",
+         "qty": "500 g"
         },
         {
          "item": "Batata",
          "qty": "600 g"
         },
         {
-         "item": "Arroz branco",
-         "qty": "250 g"
-        },
-        {
-         "item": "Cebola",
-         "qty": "2"
-        },
-        {
          "item": "Alho",
-         "qty": "3 dentes"
+         "qty": "4 dentes"
         },
         {
-         "item": "Tomate maduro",
-         "qty": "3"
-        },
-        {
-         "item": "Pimento verde",
-         "qty": "1"
+         "item": "Colorau",
+         "qty": "1 c. sopa"
         },
         {
          "item": "Vinho branco",
@@ -22771,81 +22202,700 @@
         },
         {
          "item": "Louro",
-         "qty": "1 folha"
+         "qty": "2 folhas"
+        },
+        {
+         "item": "Coentros",
+         "qty": "1 molho"
+        },
+        {
+         "item": "Limão",
+         "qty": "1"
+        },
+        {
+         "item": "Azeite e óleo",
+         "qty": "a gosto"
+        }
+       ],
+       "steps": [
+        "Marine o porco em cubos com alho, colorau, louro, vinho, sal e pimenta, 3 horas.",
+        "Deixe as amêijoas em água com sal 1 hora para largarem a areia.",
+        "Corte a batata em cubos e frite até dourar.",
+        "Frite o porco escorrido em azeite quente até ficar dourado; reduza o lume e cozinhe 15 min.",
+        "Junte as amêijoas, tape e cozinhe 4 min até abrirem; descarte as que ficarem fechadas.",
+        "Misture a batata, coentros e sirva com limão.",
+        "Dica do chef: Frite o porco em lume forte para selar o sumo."
+       ],
+       "imageQuery": "Carne de Porco à Alentejana Portuguesa",
+       "image": "/meals/lib-porco-alentejana-d2352674.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "recipes": [
+      {
+       "id": "souvlaki",
+       "slot": 1,
+       "meal": "Almoço",
+       "name": "Souvlaki de Frango com Tzatziki e Pita",
+       "original": "Σουβλάκι (Souvlaki)",
+       "cuisine": "Grega",
+       "description": "Espetadas de frango marinado em limão e orégãos, em pão pita com tzatziki.",
+       "servings": "4 pessoas",
+       "time": "40 min",
+       "difficulty": "Fácil",
+       "veg": false,
+       "allergens": [
+        "lactose",
+        "gluten"
+       ],
+       "est": 5,
+       "imgDesc": "Chicken souvlaki skewers with tzatziki and warm pita bread, tomato and red onion",
+       "mainCost": 4.89,
+       "ingredients": [
+        {
+         "item": "Peito de frango em cubos",
+         "qty": "700 g",
+         "price": 6.99,
+         "per": "kg",
+         "amount": 0.7,
+         "label": "6,99 € (kg )",
+         "note": "folheto: Espetada de Frango Temperada",
+         "promoId": "espetada-de-frango-temperada"
+        },
+        {
+         "item": "Pães pita",
+         "qty": "4"
+        },
+        {
+         "item": "Iogurte grego",
+         "qty": "300 g"
+        },
+        {
+         "item": "Pepino",
+         "qty": "1"
+        },
+        {
+         "item": "Alho",
+         "qty": "3 dentes"
+        },
+        {
+         "item": "Limão",
+         "qty": "2"
+        },
+        {
+         "item": "Orégãos",
+         "qty": "1 c. sopa"
         },
         {
          "item": "Azeite",
          "qty": "4 c. sopa"
         },
         {
-         "item": "Coentros",
-         "qty": "1 molho"
+         "item": "Tomate",
+         "qty": "2"
+        },
+        {
+         "item": "Cebola roxa",
+         "qty": "1"
         }
        ],
        "steps": [
-        "Corte as lulas em anéis ou tiras de 2 cm.",
-        "Refogue cebola, alho e pimento em tiras no azeite 8 min com o louro.",
-        "Junte o tomate picado e cozinhe 8 min.",
-        "Adicione as lulas, o vinho branco e meio copo de água. Tape e cozinhe em lume brando 25 min.",
-        "Junte a batata em cubos e cozinhe mais 15 a 20 min, até estar macia.",
-        "Cozinhe o arroz branco à parte (18 min) e sirva as lulas com coentros picados.",
-        "Dica do chef: Não mexa demasiado: as lulas devem ficar com o corte intacto."
+        "Marine o frango com limão, azeite, orégãos, alho, sal e pimenta, 1 hora.",
+        "Faça o tzatziki: iogurte, pepino ralado e espremido, alho, azeite e sal.",
+        "Enfie o frango em espetos.",
+        "Grelhe 10 a 12 min, virando.",
+        "Aqueça as pitas.",
+        "Sirva com tomate, cebola roxa e tzatziki.",
+        "Dica do chef: Esprema o pepino ralado para o tzatziki não ficar aguado."
        ],
-       "imageQuery": "Lulas Guisadas Portuguesa",
-       "compare": [
-        {
-         "market": "Aldi",
-         "product": "Lulas Limpas",
-         "price": 6.86,
-         "per": "kg",
-         "total": 5.49,
-         "promoId": "lulas-limpas"
-        },
-        {
-         "market": "Pingo Doce",
-         "product": "Lulas limpas 20/40 pescanova 450g",
-         "price": 13.31,
-         "per": "kg",
-         "total": 10.65,
-         "promoId": "lulas-limpas-20-40-pescanova-450g"
-        }
-       ],
-       "image": "/meals/lib-lulas-guisadas-3903aac1.webp",
+       "imageQuery": "Σουβλάκι (Souvlaki) Grega",
+       "image": "/meals/lib-souvlaki-c700deca.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
        }
       },
       {
-       "id": "tagine-frango",
+       "id": "bolonhesa",
        "slot": 2,
        "meal": "Jantar",
-       "name": "Tagine de Frango com Azeitonas e Limão",
-       "original": "Tajine de Poulet aux Olives et Citron Confit",
-       "cuisine": "Marroquina",
-       "description": "Frango estufado com especiarias, azeitonas e limão, servido com cuscuz.",
+       "name": "Esparguete à Bolonhesa",
+       "original": "Ragù alla Bolognese",
+       "cuisine": "Italiana",
+       "description": "Ragù de carne cozinhado lentamente com vegetais e tomate, servido com massa e parmesão.",
        "servings": "4 pessoas",
-       "time": "1h 10min",
+       "time": "1h 15min",
        "difficulty": "Fácil",
        "veg": false,
-       "allergens": [],
-       "est": 4.05,
-       "imgDesc": "Moroccan chicken tagine with olives and preserved lemon in a tagine pot, with couscous",
-       "mainCost": 5.39,
+       "allergens": [
+        "gluten",
+        "lactose"
+       ],
+       "est": 3.55,
+       "imgDesc": "Spaghetti bolognese with rich meat ragù and grated parmesan on a plate",
+       "mainCost": 4.79,
        "ingredients": [
         {
-         "item": "Frango aos pedaços",
-         "qty": "1,2 kg",
-         "price": 4.49,
+         "item": "Carne picada",
+         "qty": "600 g",
+         "price": 7.99,
          "per": "kg",
-         "amount": 1.2,
-         "label": "4,49 € (kg)",
-         "note": "folheto: Frango Campestre com Miúdos",
-         "promoId": "frango-campestre-com-miudos"
+         "amount": 0.6,
+         "label": "7,99 € (1 kg embalagem)",
+         "note": "folheto: Preparado de Carne Picada Mista",
+         "promoId": "preparado-de-carne-picada-mista"
         },
         {
-         "item": "Cuscuz",
+         "item": "Esparguete",
+         "qty": "400 g"
+        },
+        {
+         "item": "Cebola",
+         "qty": "1"
+        },
+        {
+         "item": "Cenoura",
+         "qty": "1"
+        },
+        {
+         "item": "Aipo",
+         "qty": "1 talo"
+        },
+        {
+         "item": "Alho",
+         "qty": "2 dentes"
+        },
+        {
+         "item": "Tomate pelado",
+         "qty": "400 g"
+        },
+        {
+         "item": "Concentrado de tomate",
+         "qty": "2 c. sopa"
+        },
+        {
+         "item": "Vinho tinto",
+         "qty": "1/2 copo"
+        },
+        {
+         "item": "Azeite",
+         "qty": "3 c. sopa"
+        },
+        {
+         "item": "Parmesão",
+         "qty": "50 g"
+        }
+       ],
+       "steps": [
+        "Pique finamente cebola, cenoura, aipo e alho e refogue em azeite 10 min.",
+        "Junte a carne e frite em lume forte, desfazendo os grumos, 8 min.",
+        "Adicione o concentrado e o vinho tinto; deixe reduzir 3 min.",
+        "Junte o tomate pelado, sal, pimenta e meia chávena de água.",
+        "Cozinhe em lume brando, tapado a meio, 45 min.",
+        "Cozinhe o esparguete al dente, envolva no ragù e sirva com parmesão.",
+        "Dica do chef: Quanto mais tempo cozinhar, melhor o sabor do ragù."
+       ],
+       "imageQuery": "Ragù alla Bolognese Italiana",
+       "image": "/meals/lib-bolonhesa-dbf8fad2.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "recipes": [
+      {
+       "id": "bulgogi",
+       "slot": 1,
+       "meal": "Almoço",
+       "name": "Bulgogi com Arroz e Pickles",
+       "original": "불고기 (Bulgogi)",
+       "cuisine": "Coreana",
+       "description": "Carne em fatias finas marinada em soja, pera e alho, salteada e servida com arroz.",
+       "servings": "4 pessoas",
+       "time": "40 min",
+       "difficulty": "Fácil",
+       "veg": false,
+       "allergens": [
+        "soja",
+        "frutos-secos"
+       ],
+       "est": 3.2,
+       "imgDesc": "Korean bulgogi beef with steamed rice, cucumber pickles and lettuce leaves",
+       "mainCost": 2.81,
+       "ingredients": [
+        {
+         "item": "Carne em fatias finas",
+         "qty": "600 g",
+         "price": 4.69,
+         "per": "kg",
+         "amount": 0.6,
+         "label": "4,69 € (Kg )",
+         "note": "folheto: Lombo de Porco",
+         "promoId": "lombo-de-porco"
+        },
+        {
+         "item": "Arroz",
          "qty": "300 g"
+        },
+        {
+         "item": "Molho de soja",
+         "qty": "5 c. sopa"
+        },
+        {
+         "item": "Açúcar",
+         "qty": "2 c. sopa"
+        },
+        {
+         "item": "Alho",
+         "qty": "4 dentes"
+        },
+        {
+         "item": "Pera",
+         "qty": "1/2"
+        },
+        {
+         "item": "Óleo de sésamo",
+         "qty": "1 c. sopa"
+        },
+        {
+         "item": "Cebolinho",
+         "qty": "4"
+        },
+        {
+         "item": "Sementes de sésamo",
+         "qty": "1 c. sopa"
+        },
+        {
+         "item": "Pepino",
+         "qty": "1"
+        },
+        {
+         "item": "Vinagre",
+         "qty": "2 c. sopa"
+        },
+        {
+         "item": "Alface",
+         "qty": "8 folhas"
+        }
+       ],
+       "steps": [
+        "Triture a pera com alho, soja, açúcar e óleo de sésamo para a marinada.",
+        "Marine as fatias finas de carne 1 hora (ou mais).",
+        "Prepare pickles: pepino em rodelas com vinagre, açúcar e sal.",
+        "Cozinhe o arroz.",
+        "Salteie a carne em frigideira muito quente, em duas vezes, 3 min.",
+        "Sirva com arroz, pickles, alface (para enrolar) e sésamo.",
+        "Dica do chef: A pera amacia a carne e equilibra o sabor."
+       ],
+       "imageQuery": "불고기 (Bulgogi) Coreana",
+       "image": "/meals/lib-bulgogi-31bfb9d6.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      },
+      {
+       "id": "mac-cheese",
+       "slot": 2,
+       "meal": "Jantar",
+       "name": "Mac and Cheese Gratinado",
+       "original": "Baked Mac and Cheese",
+       "cuisine": "Americana",
+       "description": "Massa cotovelos em molho cremoso de queijo, gratinada, com salada verde.",
+       "servings": "4 pessoas",
+       "time": "45 min",
+       "difficulty": "Fácil",
+       "veg": true,
+       "allergens": [
+        "gluten",
+        "lactose"
+       ],
+       "est": 2.85,
+       "imgDesc": "Baked macaroni and cheese in a casserole dish with golden cheesy crust and a green salad",
+       "mainCost": 2.48,
+       "ingredients": [
+        {
+         "item": "Queijo ralado/fatiado",
+         "qty": "300 g",
+         "price": 8.25,
+         "per": "kg",
+         "amount": 0.3,
+         "label": "1,65 € (200 g unidade)",
+         "note": "folheto: Queijo Brie",
+         "promoId": "queijo-brie"
+        },
+        {
+         "item": "Massa cotovelos",
+         "qty": "350 g"
+        },
+        {
+         "item": "Leite",
+         "qty": "600 ml"
+        },
+        {
+         "item": "Manteiga",
+         "qty": "50 g"
+        },
+        {
+         "item": "Farinha",
+         "qty": "40 g"
+        },
+        {
+         "item": "Mostarda",
+         "qty": "1 c. chá"
+        },
+        {
+         "item": "Noz-moscada",
+         "qty": "1 pitada"
+        },
+        {
+         "item": "Pão ralado",
+         "qty": "3 c. sopa"
+        },
+        {
+         "item": "Salada verde",
+         "qty": "1 prato"
+        }
+       ],
+       "steps": [
+        "Cozinhe a massa 2 min menos do que indica a embalagem.",
+        "Faça o molho: manteiga, farinha, leite em fio, até engrossar (6 min).",
+        "Retire do lume, junte 250 g de queijo, mostarda e noz-moscada.",
+        "Misture a massa no molho.",
+        "Transfira para travessa, cubra com queijo restante e pão ralado.",
+        "Gratine a 200 ºC 15 min e sirva com salada.",
+        "Dica do chef: Misture dois queijos para ter sabor e cremosidade."
+       ],
+       "imageQuery": "Baked Mac and Cheese Americana",
+       "image": "/meals/lib-mac-cheese-4ada9ac5.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "recipes": [
+      {
+       "id": "pad-thai",
+       "slot": 1,
+       "meal": "Almoço",
+       "name": "Pad Thai de Camarão",
+       "original": "ผัดไทย (Pad Thai)",
+       "cuisine": "Tailandesa",
+       "description": "Noodles de arroz salteados com camarão, ovo, rebentos de soja e amendoim.",
+       "servings": "4 pessoas",
+       "time": "35 min",
+       "difficulty": "Média",
+       "veg": false,
+       "allergens": [
+        "marisco",
+        "ovos",
+        "frutos-secos",
+        "soja",
+        "peixe"
+       ],
+       "est": 4.9,
+       "imgDesc": "Shrimp pad thai with rice noodles, egg, bean sprouts, crushed peanuts and lime",
+       "mainCost": 4.43,
+       "ingredients": [
+        {
+         "item": "Camarão",
+         "qty": "500 g",
+         "price": 8.87,
+         "per": "kg",
+         "amount": 0.5,
+         "label": "3,99 € (450 g embalagem)",
+         "note": "folheto: Camarão Cozido 60/80",
+         "promoId": "camarao-cozido-60-80"
+        },
+        {
+         "item": "Noodles de arroz",
+         "qty": "250 g"
+        },
+        {
+         "item": "Ovos",
+         "qty": "2"
+        },
+        {
+         "item": "Rebentos de soja",
+         "qty": "150 g"
+        },
+        {
+         "item": "Cebolinho",
+         "qty": "4"
+        },
+        {
+         "item": "Alho",
+         "qty": "2 dentes"
+        },
+        {
+         "item": "Molho de peixe",
+         "qty": "2 c. sopa"
+        },
+        {
+         "item": "Molho de soja",
+         "qty": "1 c. sopa"
+        },
+        {
+         "item": "Açúcar",
+         "qty": "1 c. sopa"
+        },
+        {
+         "item": "Tamarindo ou lima",
+         "qty": "2 c. sopa"
+        },
+        {
+         "item": "Amendoim torrado",
+         "qty": "50 g"
+        },
+        {
+         "item": "Óleo",
+         "qty": "3 c. sopa"
+        },
+        {
+         "item": "Lima",
+         "qty": "1"
+        }
+       ],
+       "steps": [
+        "Demolhe os noodles em água morna 20 min e escorra.",
+        "Misture o molho: peixe, soja, açúcar e tamarindo.",
+        "Salteie o alho e os camarões em óleo bem quente 2 min; reserve.",
+        "Junte os noodles e o molho e salteie 3 min.",
+        "Faça um canto, mexa os ovos, misture tudo.",
+        "Junte rebentos, cebolinho e camarão; sirva com amendoim e lima.",
+        "Dica do chef: Frite em lume muito forte e em pequenas quantidades."
+       ],
+       "imageQuery": "ผัดไทย (Pad Thai) Tailandesa",
+       "image": "/meals/lib-pad-thai-072caa11.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      },
+      {
+       "id": "quesadillas",
+       "slot": 2,
+       "meal": "Jantar",
+       "name": "Quesadillas de Frango e Queijo",
+       "original": "Quesadillas de Pollo",
+       "cuisine": "Mexicana",
+       "description": "Tortilhas recheadas com frango, pimento e queijo derretido, com guacamole.",
+       "servings": "4 pessoas",
+       "time": "30 min",
+       "difficulty": "Fácil",
+       "veg": false,
+       "allergens": [
+        "gluten",
+        "lactose"
+       ],
+       "est": 8.2,
+       "imgDesc": "Chicken and cheese quesadillas cut in triangles with guacamole",
+       "mainCost": 4.19,
+       "ingredients": [
+        {
+         "item": "Peito de frango",
+         "qty": "600 g",
+         "price": 6.99,
+         "per": "kg",
+         "amount": 0.6,
+         "label": "6,99 € (kg )",
+         "note": "folheto: Espetada de Frango Temperada",
+         "promoId": "espetada-de-frango-temperada"
+        },
+        {
+         "item": "Tortilhas grandes",
+         "qty": "8"
+        },
+        {
+         "item": "Queijo ralado",
+         "qty": "250 g"
+        },
+        {
+         "item": "Pimento",
+         "qty": "1"
+        },
+        {
+         "item": "Cebola",
+         "qty": "1"
+        },
+        {
+         "item": "Cominhos",
+         "qty": "1 c. chá"
+        },
+        {
+         "item": "Paprika",
+         "qty": "1 c. chá"
+        },
+        {
+         "item": "Abacate",
+         "qty": "2"
+        },
+        {
+         "item": "Lima",
+         "qty": "1"
+        },
+        {
+         "item": "Azeite",
+         "qty": "2 c. sopa"
+        }
+       ],
+       "steps": [
+        "Corte o frango em tiras e tempere com cominhos, paprika e sal.",
+        "Salteie em azeite 6 min com pimento e cebola.",
+        "Esmague o abacate com lima e sal para o guacamole.",
+        "Coloque queijo e recheio em metade da tortilha e dobre.",
+        "Doure em frigideira 2 a 3 min de cada lado.",
+        "Corte em triângulos e sirva com guacamole.",
+        "Dica do chef: Frigideira em lume médio: o queijo derrete sem queimar a tortilha."
+       ],
+       "imageQuery": "Quesadillas de Pollo Mexicana",
+       "image": "/meals/lib-quesadillas-709a566c.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "recipes": [
+      {
+       "id": "salmao-papillote",
+       "slot": 1,
+       "meal": "Almoço",
+       "name": "Salmão en Papillote com Legumes e Arroz",
+       "original": "Saumon en Papillote",
+       "cuisine": "Francesa",
+       "description": "Salmão cozinhado ao vapor dentro de papel vegetal, com legumes, limão e ervas.",
+       "servings": "4 pessoas",
+       "time": "35 min",
+       "difficulty": "Fácil",
+       "veg": false,
+       "allergens": [
+        "peixe"
+       ],
+       "est": 4.2,
+       "imgDesc": "Salmon fillet baked in parchment paper with vegetables and lemon, served with white rice",
+       "mainCost": 14.97,
+       "ingredients": [
+        {
+         "item": "Lombos de salmão",
+         "qty": "600 g",
+         "price": 24.95,
+         "per": "kg",
+         "amount": 0.6,
+         "label": "4,99 € (200 g unidade)",
+         "note": "folheto: Salmão Fumado",
+         "promoId": "salmao-fumado"
+        },
+        {
+         "item": "Courgette",
+         "qty": "2"
+        },
+        {
+         "item": "Cenoura",
+         "qty": "2"
+        },
+        {
+         "item": "Tomate cherry",
+         "qty": "200 g"
+        },
+        {
+         "item": "Limão",
+         "qty": "1"
+        },
+        {
+         "item": "Manteiga",
+         "qty": "40 g"
+        },
+        {
+         "item": "Vinho branco",
+         "qty": "4 c. sopa"
+        },
+        {
+         "item": "Endro ou salsa",
+         "qty": "1 molho"
+        },
+        {
+         "item": "Arroz branco",
+         "qty": "250 g"
+        }
+       ],
+       "steps": [
+        "Pré-aqueça o forno a 200 ºC. Corte os legumes em tiras finas.",
+        "Em 4 folhas de papel vegetal, coloque legumes e um lombo de salmão.",
+        "Tempere com sal, pimenta, manteiga, limão e vinho branco.",
+        "Feche bem os papéis, formando um saquinho.",
+        "Asse 15 a 18 min.",
+        "Cozinhe o arroz branco e sirva com o salmão aberto na hora.",
+        "Dica do chef: Feche bem as dobras para o vapor ficar retido."
+       ],
+       "imageQuery": "Saumon en Papillote Francesa",
+       "image": "/meals/lib-salmao-papillote-46e970a4.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      },
+      {
+       "id": "tikka-masala",
+       "slot": 2,
+       "meal": "Jantar",
+       "name": "Frango Tikka Masala com Arroz Basmati",
+       "original": "Chicken Tikka Masala",
+       "cuisine": "Indiana",
+       "description": "Frango marinado em iogurte e especiarias num molho cremoso de tomate.",
+       "servings": "4 pessoas",
+       "time": "55 min",
+       "difficulty": "Média",
+       "veg": false,
+       "allergens": [
+        "lactose"
+       ],
+       "est": 5.15,
+       "imgDesc": "Chicken tikka masala in creamy orange tomato sauce with basmati rice and cilantro",
+       "mainCost": 5.59,
+       "ingredients": [
+        {
+         "item": "Frango em pedaços",
+         "qty": "800 g",
+         "price": 6.99,
+         "per": "kg",
+         "amount": 0.8,
+         "label": "6,99 € (kg )",
+         "note": "folheto: Espetada de Frango Temperada",
+         "promoId": "espetada-de-frango-temperada"
+        },
+        {
+         "item": "Arroz basmati",
+         "qty": "300 g"
+        },
+        {
+         "item": "Iogurte natural",
+         "qty": "150 g"
+        },
+        {
+         "item": "Tomate pelado",
+         "qty": "400 g"
+        },
+        {
+         "item": "Natas",
+         "qty": "150 ml"
         },
         {
          "item": "Cebola",
@@ -22860,24 +22910,16 @@
          "qty": "1 c. sopa"
         },
         {
+         "item": "Garam masala",
+         "qty": "2 c. chá"
+        },
+        {
+         "item": "Paprika",
+         "qty": "1 c. chá"
+        },
+        {
          "item": "Cúrcuma",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Cominhos",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Canela",
          "qty": "1/2 c. chá"
-        },
-        {
-         "item": "Azeitonas verdes",
-         "qty": "100 g"
-        },
-        {
-         "item": "Limão",
-         "qty": "1"
         },
         {
          "item": "Coentros",
@@ -22885,20 +22927,199 @@
         },
         {
          "item": "Azeite",
-         "qty": "4 c. sopa"
+         "qty": "3 c. sopa"
         }
        ],
        "steps": [
-        "Tempere o frango com gengibre, cúrcuma, cominhos, canela, sal e pimenta.",
+        "Marine o frango com iogurte, metade das especiarias, sal e sumo de limão, 1 hora.",
         "Doure o frango em azeite; reserve.",
-        "Refogue a cebola e o alho 8 min.",
-        "Regresse o frango, junte meia chávena de água, tape e cozinhe 35 min.",
-        "Junte as azeitonas e rodelas de limão; cozinhe 10 min.",
-        "Prepare o cuscuz com água a ferver e azeite; sirva com o frango e coentros.",
-        "Dica do chef: Cozinhe tapado e em lume brando: o frango fica sumarento."
+        "Refogue a cebola, o alho e o gengibre 8 min; junte as especiarias restantes.",
+        "Adicione o tomate e cozinhe 15 min; triture o molho.",
+        "Regresse o frango, junte as natas e cozinhe 10 min.",
+        "Cozinhe o arroz basmati e sirva com coentros.",
+        "Dica do chef: Quanto mais tempo marinar, mais macio e saboroso fica."
        ],
-       "imageQuery": "Tajine de Poulet aux Olives et Citron Confit Marroquina",
-       "image": "/meals/lib-tagine-frango-39bdb614.webp",
+       "imageQuery": "Chicken Tikka Masala Indiana",
+       "image": "/meals/lib-tikka-masala-7eaf8ee2.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      }
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "recipes": [
+      {
+       "id": "strogonoff",
+       "slot": 1,
+       "meal": "Almoço",
+       "name": "Strogonoff de Frango com Arroz e Batata Palha",
+       "original": "Estrogonofe de Frango",
+       "cuisine": "Brasileira",
+       "description": "Frango em molho cremoso de tomate e natas, com arroz branco e batata palha.",
+       "servings": "4 pessoas",
+       "time": "35 min",
+       "difficulty": "Fácil",
+       "veg": false,
+       "allergens": [
+        "lactose"
+       ],
+       "est": 3.6,
+       "imgDesc": "Chicken stroganoff in creamy sauce with white rice and straw potato sticks",
+       "mainCost": 4.89,
+       "ingredients": [
+        {
+         "item": "Peito de frango em cubos",
+         "qty": "700 g",
+         "price": 6.99,
+         "per": "kg",
+         "amount": 0.7,
+         "label": "6,99 € (kg )",
+         "note": "folheto: Espetada de Frango Temperada",
+         "promoId": "espetada-de-frango-temperada"
+        },
+        {
+         "item": "Arroz branco",
+         "qty": "300 g"
+        },
+        {
+         "item": "Batata palha",
+         "qty": "150 g"
+        },
+        {
+         "item": "Natas",
+         "qty": "200 ml"
+        },
+        {
+         "item": "Cogumelos",
+         "qty": "200 g"
+        },
+        {
+         "item": "Cebola",
+         "qty": "1"
+        },
+        {
+         "item": "Alho",
+         "qty": "2 dentes"
+        },
+        {
+         "item": "Ketchup",
+         "qty": "2 c. sopa"
+        },
+        {
+         "item": "Mostarda",
+         "qty": "1 c. chá"
+        },
+        {
+         "item": "Conhaque (opcional)",
+         "qty": "1 c. sopa"
+        },
+        {
+         "item": "Azeite",
+         "qty": "3 c. sopa"
+        }
+       ],
+       "steps": [
+        "Tempere o frango com sal, pimenta e alho.",
+        "Doure em azeite; reserve.",
+        "Refogue a cebola, junte os cogumelos laminados e salteie 5 min.",
+        "Regresse o frango, adicione ketchup, mostarda e conhaque; cozinhe 5 min.",
+        "Junte as natas em lume brando e aqueça sem ferver, 3 min.",
+        "Sirva com arroz e batata palha.",
+        "Dica do chef: Junte as natas fora do lume forte para não talhar."
+       ],
+       "imageQuery": "Estrogonofe de Frango Brasileira",
+       "image": "/meals/lib-strogonoff-1d5e3d48.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      },
+      {
+       "id": "chili",
+       "slot": 2,
+       "meal": "Jantar",
+       "name": "Chili con Carne com Arroz",
+       "original": "Chili con Carne",
+       "cuisine": "Mexicana",
+       "description": "Carne picada com feijão encarnado, tomate e especiarias, servida com arroz e coentros.",
+       "servings": "4 pessoas",
+       "time": "1h",
+       "difficulty": "Fácil",
+       "veg": false,
+       "allergens": [],
+       "est": 4.2,
+       "imgDesc": "Chili con carne with kidney beans served with white rice and cilantro",
+       "mainCost": 4.79,
+       "ingredients": [
+        {
+         "item": "Carne picada",
+         "qty": "600 g",
+         "price": 7.99,
+         "per": "kg",
+         "amount": 0.6,
+         "label": "7,99 € (1 kg embalagem)",
+         "note": "folheto: Preparado de Carne Picada Mista",
+         "promoId": "preparado-de-carne-picada-mista"
+        },
+        {
+         "item": "Feijão encarnado",
+         "qty": "400 g"
+        },
+        {
+         "item": "Arroz",
+         "qty": "300 g"
+        },
+        {
+         "item": "Cebola",
+         "qty": "1"
+        },
+        {
+         "item": "Alho",
+         "qty": "3 dentes"
+        },
+        {
+         "item": "Pimento",
+         "qty": "1"
+        },
+        {
+         "item": "Tomate pelado",
+         "qty": "400 g"
+        },
+        {
+         "item": "Cominhos",
+         "qty": "1 c. chá"
+        },
+        {
+         "item": "Paprika fumada",
+         "qty": "1 c. chá"
+        },
+        {
+         "item": "Piri-piri ou malagueta",
+         "qty": "a gosto"
+        },
+        {
+         "item": "Coentros",
+         "qty": "1 molho"
+        },
+        {
+         "item": "Azeite",
+         "qty": "3 c. sopa"
+        }
+       ],
+       "steps": [
+        "Refogue cebola, alho e pimento em azeite 8 min.",
+        "Junte a carne e doure 8 min.",
+        "Adicione cominhos, paprika, piri-piri, sal e tomate.",
+        "Cozinhe tapado em lume brando 30 min.",
+        "Junte o feijão escorrido e cozinhe 10 min.",
+        "Cozinhe o arroz e sirva com coentros.",
+        "Dica do chef: Uma colher de cacau ou chocolate negro dá profundidade ao chili."
+       ],
+       "imageQuery": "Chili con Carne Mexicana",
+       "image": "/meals/lib-chili-a21f5b93.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -22908,13 +23129,6 @@
     }
    ],
    "hist": [
-    {
-     "date": "2026-12-13",
-     "ids": [
-      "frango-frito",
-      "moussaka"
-     ]
-    },
     {
      "date": "2026-12-14",
      "ids": [
@@ -23005,191 +23219,341 @@
       "lulas-guisadas",
       "tagine-frango"
      ]
+    },
+    {
+     "date": "2026-12-28",
+     "ids": [
+      "gambas-ajillo",
+      "katsu-porco"
+     ]
     }
    ],
-   "officialId": "aldi|2026-12-21|2026-12-27",
+   "officialId": "aldi|2026-12-28|2027-01-03",
    "source": "oficial",
    "pool": [
     {
-     "id": "bacalhau-bras",
-     "promos": [
-      "posta-media-de-bacalhau"
-     ],
-     "amounts": [
-      0.6
-     ],
-     "cost": 6.37,
-     "est": 4.55
-    },
-    {
-     "id": "bacalhau-natas",
-     "promos": [
-      "posta-media-de-bacalhau"
-     ],
-     "amounts": [
-      0.6
-     ],
-     "cost": 6.37,
-     "est": 4.8
-    },
-    {
-     "id": "bacalhau-gomes-sa",
-     "promos": [
-      "posta-media-de-bacalhau"
-     ],
-     "amounts": [
-      0.6
-     ],
-     "cost": 6.37,
-     "est": 5.1
-    },
-    {
      "id": "arroz-marisco",
      "promos": [
-      "camarao-vannamei-20-30"
+      "preparado-de-marisco"
      ],
      "amounts": [
       0.8
      ],
-     "cost": 5.59,
+     "cost": 4.99,
      "est": 6.15
-    },
-    {
-     "id": "lulas-guisadas",
-     "promos": [
-      "lulas-limpas"
-     ],
-     "amounts": [
-      0.8
-     ],
-     "cost": 5.49,
-     "est": 4.85
     },
     {
      "id": "frango-churrasco",
      "promos": [
-      "frango-campestre-com-miudos"
+      "espetada-de-frango-temperada"
      ],
      "amounts": [
       1.6
      ],
-     "cost": 7.18,
+     "cost": 11.18,
      "est": 5.6
     },
     {
      "id": "arroz-pato",
      "promos": [
-      "pato-inteiro-confitado"
+      "pato-desfiado-com-bacon-e-chourico"
      ],
      "amounts": [
       1.5
      ],
-     "cost": 8.85,
+     "cost": 14.97,
      "est": 3.9
     },
     {
-     "id": "entrecosto-forno",
+     "id": "bifanas",
      "promos": [
-      "entrecosto-para-forno"
-     ],
-     "amounts": [
-      1.2
-     ],
-     "cost": 5.99,
-     "est": 4.3
-    },
-    {
-     "id": "almondegas",
-     "promos": [
-      "preparado-de-carne-picada-de-bovino"
+      "lombo-de-porco"
      ],
      "amounts": [
       0.7
      ],
-     "cost": 7.69,
+     "cost": 3.28,
+     "est": 3.7
+    },
+    {
+     "id": "porco-alentejana",
+     "promos": [
+      "lombo-de-porco"
+     ],
+     "amounts": [
+      0.7
+     ],
+     "cost": 3.28,
+     "est": 7.55
+    },
+    {
+     "id": "almondegas",
+     "promos": [
+      "preparado-de-carne-picada-mista"
+     ],
+     "amounts": [
+      0.7
+     ],
+     "cost": 5.59,
      "est": 3.4
-    },
-    {
-     "id": "feijoada",
-     "promos": [
-      "feijao-verde"
-     ],
-     "amounts": [
-      0.6
-     ],
-     "cost": 2.39,
-     "est": 6.65
-    },
-    {
-     "id": "carbonara",
-     "promos": [
-      "presunto-finissimo"
-     ],
-     "amounts": [
-      0.2
-     ],
-     "cost": 2.87,
-     "est": 4.45
     },
     {
      "id": "bolonhesa",
      "promos": [
-      "preparado-de-carne-picada-de-bovino"
+      "preparado-de-carne-picada-mista"
      ],
      "amounts": [
       0.6
      ],
-     "cost": 6.59,
+     "cost": 4.79,
      "est": 3.55
     },
     {
      "id": "lasanha",
      "promos": [
-      "preparado-de-carne-picada-de-bovino"
+      "preparado-de-carne-picada-mista"
      ],
      "amounts": [
       0.6
      ],
-     "cost": 6.59,
+     "cost": 4.79,
      "est": 5.25
     },
     {
      "id": "frango-parmegiana",
      "promos": [
-      "frango-campestre-com-miudos"
+      "espetada-de-frango-temperada"
      ],
      "amounts": [
       0.7
      ],
-     "cost": 3.14,
+     "cost": 4.89,
      "est": 5.1
     },
     {
      "id": "coq-au-vin",
      "promos": [
-      "frango-campestre-com-miudos"
+      "espetada-de-frango-temperada"
      ],
      "amounts": [
       1.2
      ],
-     "cost": 5.39,
+     "cost": 8.39,
      "est": 7.55
+    },
+    {
+     "id": "salmao-papillote",
+     "promos": [
+      "salmao-fumado"
+     ],
+     "amounts": [
+      0.6
+     ],
+     "cost": 14.97,
+     "est": 4.2
     },
     {
      "id": "paella",
      "promos": [
-      "frango-campestre-com-miudos"
+      "espetada-de-frango-temperada"
      ],
      "amounts": [
       0.9
      ],
-     "cost": 4.04,
+     "cost": 6.29,
      "est": 6.15
     },
     {
      "id": "gambas-ajillo",
      "promos": [
-      "camarao-vannamei-20-30"
+      "camarao-cozido-60-80"
+     ],
+     "amounts": [
+      0.7
+     ],
+     "cost": 6.21,
+     "est": 4
+    },
+    {
+     "id": "tortilha",
+     "promos": [
+      "ovos-do-solo-classe-m"
+     ],
+     "amounts": [
+      1
+     ],
+     "cost": 2.79,
+     "est": 3
+    },
+    {
+     "id": "moussaka",
+     "promos": [
+      "preparado-de-carne-picada-mista"
+     ],
+     "amounts": [
+      0.6
+     ],
+     "cost": 4.79,
+     "est": 7
+    },
+    {
+     "id": "souvlaki",
+     "promos": [
+      "espetada-de-frango-temperada"
+     ],
+     "amounts": [
+      0.7
+     ],
+     "cost": 4.89,
+     "est": 5
+    },
+    {
+     "id": "gyros-porco",
+     "promos": [
+      "lombo-de-porco"
+     ],
+     "amounts": [
+      0.7
+     ],
+     "cost": 3.28,
+     "est": 5.55
+    },
+    {
+     "id": "tagine-frango",
+     "promos": [
+      "espetada-de-frango-temperada"
+     ],
+     "amounts": [
+      1.2
+     ],
+     "cost": 8.39,
+     "est": 4.05
+    },
+    {
+     "id": "chili",
+     "promos": [
+      "preparado-de-carne-picada-mista"
+     ],
+     "amounts": [
+      0.6
+     ],
+     "cost": 4.79,
+     "est": 4.2
+    },
+    {
+     "id": "tacos-porco",
+     "promos": [
+      "lombo-de-porco"
+     ],
+     "amounts": [
+      0.8
+     ],
+     "cost": 3.75,
+     "est": 8
+    },
+    {
+     "id": "quesadillas",
+     "promos": [
+      "espetada-de-frango-temperada"
+     ],
+     "amounts": [
+      0.6
+     ],
+     "cost": 4.19,
+     "est": 8.2
+    },
+    {
+     "id": "strogonoff",
+     "promos": [
+      "espetada-de-frango-temperada"
+     ],
+     "amounts": [
+      0.7
+     ],
+     "cost": 4.89,
+     "est": 3.6
+    },
+    {
+     "id": "tikka-masala",
+     "promos": [
+      "espetada-de-frango-temperada"
+     ],
+     "amounts": [
+      0.8
+     ],
+     "cost": 5.59,
+     "est": 5.15
+    },
+    {
+     "id": "pad-thai",
+     "promos": [
+      "camarao-cozido-60-80"
+     ],
+     "amounts": [
+      0.5
+     ],
+     "cost": 4.43,
+     "est": 4.9
+    },
+    {
+     "id": "curry-verde",
+     "promos": [
+      "espetada-de-frango-temperada"
+     ],
+     "amounts": [
+      0.7
+     ],
+     "cost": 4.89,
+     "est": 5.9
+    },
+    {
+     "id": "frango-agridoce",
+     "promos": [
+      "espetada-de-frango-temperada"
+     ],
+     "amounts": [
+      0.7
+     ],
+     "cost": 4.89,
+     "est": 3.8
+    },
+    {
+     "id": "teriyaki-salmao",
+     "promos": [
+      "salmao-fumado"
+     ],
+     "amounts": [
+      0.6
+     ],
+     "cost": 14.97,
+     "est": 2.8
+    },
+    {
+     "id": "katsu-porco",
+     "promos": [
+      "lombo-de-porco"
+     ],
+     "amounts": [
+      0.6
+     ],
+     "cost": 2.81,
+     "est": 3.55
+    },
+    {
+     "id": "bulgogi",
+     "promos": [
+      "lombo-de-porco"
+     ],
+     "amounts": [
+      0.6
+     ],
+     "cost": 2.81,
+     "est": 3.2
+    },
+    {
+     "id": "kebab-frango",
+     "promos": [
+      "espetada-de-frango-temperada"
      ],
      "amounts": [
       0.7
@@ -23198,235 +23562,48 @@
      "est": 4
     },
     {
-     "id": "tortilha",
-     "promos": [
-      "ovos-do-solo-classe-m-l"
-     ],
-     "amounts": [
-      1
-     ],
-     "cost": 4.79,
-     "est": 3
-    },
-    {
-     "id": "calamares",
-     "promos": [
-      "lulas-limpas"
-     ],
-     "amounts": [
-      0.7
-     ],
-     "cost": 4.8,
-     "est": 4.9
-    },
-    {
-     "id": "moussaka",
-     "promos": [
-      "preparado-de-carne-picada-de-bovino"
-     ],
-     "amounts": [
-      0.6
-     ],
-     "cost": 6.59,
-     "est": 7
-    },
-    {
-     "id": "souvlaki",
-     "promos": [
-      "frango-campestre-com-miudos"
-     ],
-     "amounts": [
-      0.7
-     ],
-     "cost": 3.14,
-     "est": 5
-    },
-    {
-     "id": "tagine-frango",
-     "promos": [
-      "frango-campestre-com-miudos"
-     ],
-     "amounts": [
-      1.2
-     ],
-     "cost": 5.39,
-     "est": 4.05
-    },
-    {
-     "id": "tagine-borrego",
-     "promos": [
-      "borrego-desmanchado"
-     ],
-     "amounts": [
-      1
-     ],
-     "cost": 12.99,
-     "est": 4.05
-    },
-    {
-     "id": "chili",
-     "promos": [
-      "preparado-de-carne-picada-de-bovino"
-     ],
-     "amounts": [
-      0.6
-     ],
-     "cost": 6.59,
-     "est": 4.2
-    },
-    {
-     "id": "tacos-porco",
-     "promos": [
-      "entrecosto-para-forno"
-     ],
-     "amounts": [
-      0.8
-     ],
-     "cost": 3.99,
-     "est": 8
-    },
-    {
-     "id": "quesadillas",
-     "promos": [
-      "frango-campestre-com-miudos"
-     ],
-     "amounts": [
-      0.6
-     ],
-     "cost": 2.69,
-     "est": 8.2
-    },
-    {
-     "id": "strogonoff",
-     "promos": [
-      "frango-campestre-com-miudos"
-     ],
-     "amounts": [
-      0.7
-     ],
-     "cost": 3.14,
-     "est": 3.6
-    },
-    {
-     "id": "tikka-masala",
-     "promos": [
-      "frango-campestre-com-miudos"
-     ],
-     "amounts": [
-      0.8
-     ],
-     "cost": 3.59,
-     "est": 5.15
-    },
-    {
-     "id": "pad-thai",
-     "promos": [
-      "camarao-vannamei-20-30"
-     ],
-     "amounts": [
-      0.5
-     ],
-     "cost": 3.5,
-     "est": 4.9
-    },
-    {
-     "id": "curry-verde",
-     "promos": [
-      "frango-campestre-com-miudos"
-     ],
-     "amounts": [
-      0.7
-     ],
-     "cost": 3.14,
-     "est": 5.9
-    },
-    {
-     "id": "frango-agridoce",
-     "promos": [
-      "frango-campestre-com-miudos"
-     ],
-     "amounts": [
-      0.7
-     ],
-     "cost": 3.14,
-     "est": 3.8
-    },
-    {
-     "id": "kebab-frango",
-     "promos": [
-      "frango-campestre-com-miudos"
-     ],
-     "amounts": [
-      0.7
-     ],
-     "cost": 3.14,
-     "est": 4
-    },
-    {
      "id": "kafta",
      "promos": [
-      "preparado-de-carne-picada-de-bovino"
+      "preparado-de-carne-picada-mista"
      ],
      "amounts": [
       0.7
      ],
-     "cost": 7.69,
+     "cost": 5.59,
      "est": 4.95
     },
     {
      "id": "hamburguer",
      "promos": [
-      "preparado-de-carne-picada-de-bovino"
+      "preparado-de-carne-picada-mista"
      ],
      "amounts": [
       0.7
      ],
-     "cost": 7.69,
+     "cost": 5.59,
      "est": 5.25
     },
     {
      "id": "frango-frito",
      "promos": [
-      "frango-campestre-com-miudos"
+      "espetada-de-frango-temperada"
      ],
      "amounts": [
       1.2
      ],
-     "cost": 5.39,
+     "cost": 8.39,
      "est": 3.95
     },
     {
      "id": "mac-cheese",
      "promos": [
-      "queijo-acoriano-em-fatias"
+      "queijo-brie"
      ],
      "amounts": [
       0.3
      ],
-     "cost": 3.32,
+     "cost": 2.48,
      "est": 2.85
-    },
-    {
-     "id": "pasta-atum",
-     "promos": [
-      "posta-de-atum-em-oleo"
-     ],
-     "amounts": [
-      0.4
-     ],
-     "cost": 4.11,
-     "est": 3.1
-    },
-    {
-     "id": "couve-flor-curry",
-     "promos": [
-      "brocolos"
-     ],
-     "amounts": [
-      1
-     ],
-     "cost": 2.39,
-     "est": 4.6
     }
    ]
   },
@@ -23477,7 +23654,7 @@
     }
    ],
    "check": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "result": "sem-folheto",
     "note": "candidatos: antevisao-folheto-intermarche-mini-promocoes-de-26-a-31-dezembro-319428 | só 0 produtos legíveis (mínimo 2)"
    },
@@ -23654,521 +23831,7 @@
   "pasta-atum": "/meals/lib-pasta-atum-fe5702f9.webp",
   "arroz-pato": "/meals/lib-arroz-pato-1c64bf09.webp"
  },
- "compare": [
-  {
-   "id": "bacalhau-natas",
-   "name": "Bacalhau com Natas",
-   "cuisine": "Portuguesa",
-   "original": "Bacalhau com Natas",
-   "rows": [
-    {
-     "market": "Aldi",
-     "product": "Posta Média de Bacalhau",
-     "price": 10.61,
-     "per": "kg",
-     "total": 6.37,
-     "promoId": "posta-media-de-bacalhau"
-    },
-    {
-     "market": "Pingo Doce",
-     "product": "Supremas bacalhau ponto de sal pd 360g",
-     "price": 18.86,
-     "per": "kg",
-     "total": 11.32,
-     "promoId": "supremas-bacalhau-ponto-de-sal-pd-360g"
-    }
-   ],
-   "market": "Aldi",
-   "recipe": {
-    "id": "bacalhau-natas",
-    "slot": 2,
-    "meal": "Jantar",
-    "name": "Bacalhau com Natas",
-    "original": "Bacalhau com Natas",
-    "cuisine": "Portuguesa",
-    "description": "Lascas de bacalhau e batata em molho cremoso de natas, gratinado no forno até ficar dourado.",
-    "servings": "4 pessoas",
-    "time": "1h",
-    "difficulty": "Fácil",
-    "veg": false,
-    "allergens": [
-     "peixe",
-     "lactose",
-     "gluten"
-    ],
-    "est": 4.8,
-    "imgDesc": "Portuguese bacalhau com natas, golden baked casserole of creamy salt cod and potatoes in a ceramic dish",
-    "mainCost": 6.37,
-    "ingredients": [
-     {
-      "item": "Bacalhau demolhado em lascas",
-      "qty": "600 g",
-      "price": 10.61,
-      "per": "kg",
-      "amount": 0.6,
-      "label": "8,49 € (800 g embalagem)",
-      "note": "folheto: Posta Média de Bacalhau",
-      "promoId": "posta-media-de-bacalhau"
-     },
-     {
-      "item": "Batata",
-      "qty": "800 g"
-     },
-     {
-      "item": "Natas",
-      "qty": "400 ml"
-     },
-     {
-      "item": "Leite",
-      "qty": "300 ml"
-     },
-     {
-      "item": "Farinha",
-      "qty": "3 c. sopa"
-     },
-     {
-      "item": "Manteiga",
-      "qty": "40 g"
-     },
-     {
-      "item": "Cebola",
-      "qty": "2"
-     },
-     {
-      "item": "Alho",
-      "qty": "2 dentes"
-     },
-     {
-      "item": "Noz-moscada",
-      "qty": "1 pitada"
-     },
-     {
-      "item": "Azeite",
-      "qty": "4 c. sopa"
-     },
-     {
-      "item": "Salada verde (acompanhamento)",
-      "qty": "1 prato"
-     }
-    ],
-    "steps": [
-     "Pré-aqueça o forno a 200 ºC. Corte a batata em cubos pequenos e frite-a em azeite até ficar dourada por fora; escorra em papel absorvente.",
-     "Refogue a cebola e o alho em azeite 8 min até ficarem translúcidos.",
-     "Faça o molho: derreta a manteiga, junte a farinha, mexa 1 min, adicione o leite e as natas aos poucos, mexendo, e cozinhe 6 a 8 min até espessar. Tempere com noz-moscada e pimenta.",
-     "Misture o bacalhau em lascas, a batata e a cebola e envolva no molho.",
-     "Transfira para uma travessa e leve ao forno 20 a 25 min até gratinar.",
-     "Deixe repousar 5 min e sirva com salada verde.",
-     "Dica do chef: Se o molho ficar espesso demais, aligeire com um pouco de leite."
-    ],
-    "imageQuery": "Bacalhau com Natas Portuguesa",
-    "compare": [
-     {
-      "market": "Aldi",
-      "product": "Posta Média de Bacalhau",
-      "price": 10.61,
-      "per": "kg",
-      "total": 6.37,
-      "promoId": "posta-media-de-bacalhau"
-     },
-     {
-      "market": "Pingo Doce",
-      "product": "Supremas bacalhau ponto de sal pd 360g",
-      "price": 18.86,
-      "per": "kg",
-      "total": 11.32,
-      "promoId": "supremas-bacalhau-ponto-de-sal-pd-360g"
-     }
-    ],
-    "image": "/meals/lib-bacalhau-natas-d96bb432.webp",
-    "imageCredit": {
-     "name": "Imagem gerada por IA",
-     "url": ""
-    }
-   }
-  },
-  {
-   "id": "bacalhau-gomes-sa",
-   "name": "Bacalhau à Gomes de Sá",
-   "cuisine": "Portuguesa",
-   "original": "Bacalhau à Gomes de Sá",
-   "rows": [
-    {
-     "market": "Aldi",
-     "product": "Posta Média de Bacalhau",
-     "price": 10.61,
-     "per": "kg",
-     "total": 6.37,
-     "promoId": "posta-media-de-bacalhau"
-    },
-    {
-     "market": "Pingo Doce",
-     "product": "Supremas bacalhau ponto de sal pd 360g",
-     "price": 18.86,
-     "per": "kg",
-     "total": 11.32,
-     "promoId": "supremas-bacalhau-ponto-de-sal-pd-360g"
-    }
-   ],
-   "market": "Aldi",
-   "recipe": {
-    "id": "bacalhau-gomes-sa",
-    "slot": 2,
-    "meal": "Jantar",
-    "name": "Bacalhau à Gomes de Sá",
-    "original": "Bacalhau à Gomes de Sá",
-    "cuisine": "Portuguesa",
-    "description": "Bacalhau cozido em lascas, camadas de batata em rodelas e cebola, finalizado no forno com ovo cozido e azeitonas.",
-    "servings": "4 pessoas",
-    "time": "1h 15min",
-    "difficulty": "Média",
-    "veg": false,
-    "allergens": [
-     "peixe",
-     "ovos"
-    ],
-    "est": 5.1,
-    "imgDesc": "Bacalhau à Gomes de Sá, baked salt cod with sliced potatoes, onions, boiled egg and black olives in a ceramic dish",
-    "mainCost": 6.37,
-    "ingredients": [
-     {
-      "item": "Bacalhau demolhado",
-      "qty": "600 g",
-      "price": 10.61,
-      "per": "kg",
-      "amount": 0.6,
-      "label": "8,49 € (800 g embalagem)",
-      "note": "folheto: Posta Média de Bacalhau",
-      "promoId": "posta-media-de-bacalhau"
-     },
-     {
-      "item": "Batata",
-      "qty": "800 g"
-     },
-     {
-      "item": "Cebola",
-      "qty": "3"
-     },
-     {
-      "item": "Alho",
-      "qty": "3 dentes"
-     },
-     {
-      "item": "Ovos cozidos",
-      "qty": "4"
-     },
-     {
-      "item": "Azeitonas pretas",
-      "qty": "16"
-     },
-     {
-      "item": "Azeite",
-      "qty": "8 c. sopa"
-     },
-     {
-      "item": "Louro",
-      "qty": "1 folha"
-     },
-     {
-      "item": "Salsa",
-      "qty": "1 molho"
-     },
-     {
-      "item": "Leite (para escaldar)",
-      "qty": "500 ml"
-     }
-    ],
-    "steps": [
-     "Cozinhe o bacalhau em lume brando 10 min em leite com água; escorra, retire pele e espinhas e lasque.",
-     "Cozinhe a batata com casca 20 min; descasque e corte em rodelas.",
-     "Refogue a cebola em meias-luas e o alho no azeite com o louro 15 min, em lume brando.",
-     "Pré-aqueça o forno a 200 ºC. Numa travessa, alterne camadas de batata, bacalhau e cebola refogada.",
-     "Regue com azeite e leve ao forno 15 min.",
-     "Decore com ovo cozido em quartos, azeitonas e salsa picada.",
-     "Dica do chef: Deixe a cebola cozinhar devagar: é ela que dá doçura ao prato."
-    ],
-    "imageQuery": "Bacalhau à Gomes de Sá Portuguesa",
-    "compare": [
-     {
-      "market": "Aldi",
-      "product": "Posta Média de Bacalhau",
-      "price": 10.61,
-      "per": "kg",
-      "total": 6.37,
-      "promoId": "posta-media-de-bacalhau"
-     },
-     {
-      "market": "Pingo Doce",
-      "product": "Supremas bacalhau ponto de sal pd 360g",
-      "price": 18.86,
-      "per": "kg",
-      "total": 11.32,
-      "promoId": "supremas-bacalhau-ponto-de-sal-pd-360g"
-     }
-    ],
-    "image": "/meals/lib-bacalhau-gomes-sa-95729af6.webp",
-    "imageCredit": {
-     "name": "Imagem gerada por IA",
-     "url": ""
-    }
-   }
-  },
-  {
-   "id": "lulas-guisadas",
-   "name": "Lulas Guisadas com Batata",
-   "cuisine": "Portuguesa",
-   "original": "Lulas Guisadas",
-   "rows": [
-    {
-     "market": "Aldi",
-     "product": "Lulas Limpas",
-     "price": 6.86,
-     "per": "kg",
-     "total": 5.49,
-     "promoId": "lulas-limpas"
-    },
-    {
-     "market": "Pingo Doce",
-     "product": "Lulas limpas 20/40 pescanova 450g",
-     "price": 13.31,
-     "per": "kg",
-     "total": 10.65,
-     "promoId": "lulas-limpas-20-40-pescanova-450g"
-    }
-   ],
-   "market": "Aldi",
-   "recipe": {
-    "id": "lulas-guisadas",
-    "slot": 2,
-    "meal": "Jantar",
-    "name": "Lulas Guisadas com Batata",
-    "original": "Lulas Guisadas",
-    "cuisine": "Portuguesa",
-    "description": "Lulas tenras guisadas lentamente com tomate, pimento e batata, servidas com arroz branco.",
-    "servings": "4 pessoas",
-    "time": "50 min",
-    "difficulty": "Fácil",
-    "veg": false,
-    "allergens": [
-     "marisco"
-    ],
-    "est": 4.85,
-    "imgDesc": "Stewed squid rings in tomato sauce with potatoes, served with white rice",
-    "mainCost": 5.49,
-    "ingredients": [
-     {
-      "item": "Lulas limpas",
-      "qty": "800 g",
-      "price": 6.86,
-      "per": "kg",
-      "amount": 0.8,
-      "label": "5,49 € (800 g embalagem)",
-      "note": "folheto: Lulas Limpas",
-      "promoId": "lulas-limpas"
-     },
-     {
-      "item": "Batata",
-      "qty": "600 g"
-     },
-     {
-      "item": "Arroz branco",
-      "qty": "250 g"
-     },
-     {
-      "item": "Cebola",
-      "qty": "2"
-     },
-     {
-      "item": "Alho",
-      "qty": "3 dentes"
-     },
-     {
-      "item": "Tomate maduro",
-      "qty": "3"
-     },
-     {
-      "item": "Pimento verde",
-      "qty": "1"
-     },
-     {
-      "item": "Vinho branco",
-      "qty": "1 copo"
-     },
-     {
-      "item": "Louro",
-      "qty": "1 folha"
-     },
-     {
-      "item": "Azeite",
-      "qty": "4 c. sopa"
-     },
-     {
-      "item": "Coentros",
-      "qty": "1 molho"
-     }
-    ],
-    "steps": [
-     "Corte as lulas em anéis ou tiras de 2 cm.",
-     "Refogue cebola, alho e pimento em tiras no azeite 8 min com o louro.",
-     "Junte o tomate picado e cozinhe 8 min.",
-     "Adicione as lulas, o vinho branco e meio copo de água. Tape e cozinhe em lume brando 25 min.",
-     "Junte a batata em cubos e cozinhe mais 15 a 20 min, até estar macia.",
-     "Cozinhe o arroz branco à parte (18 min) e sirva as lulas com coentros picados.",
-     "Dica do chef: Não mexa demasiado: as lulas devem ficar com o corte intacto."
-    ],
-    "imageQuery": "Lulas Guisadas Portuguesa",
-    "compare": [
-     {
-      "market": "Aldi",
-      "product": "Lulas Limpas",
-      "price": 6.86,
-      "per": "kg",
-      "total": 5.49,
-      "promoId": "lulas-limpas"
-     },
-     {
-      "market": "Pingo Doce",
-      "product": "Lulas limpas 20/40 pescanova 450g",
-      "price": 13.31,
-      "per": "kg",
-      "total": 10.65,
-      "promoId": "lulas-limpas-20-40-pescanova-450g"
-     }
-    ],
-    "image": "/meals/lib-lulas-guisadas-3903aac1.webp",
-    "imageCredit": {
-     "name": "Imagem gerada por IA",
-     "url": ""
-    }
-   }
-  },
-  {
-   "id": "bacalhau-bras",
-   "name": "Bacalhau à Brás",
-   "cuisine": "Portuguesa",
-   "original": "Bacalhau à Brás",
-   "rows": [
-    {
-     "market": "Aldi",
-     "product": "Posta Média de Bacalhau",
-     "price": 10.61,
-     "per": "kg",
-     "total": 6.37,
-     "promoId": "posta-media-de-bacalhau"
-    },
-    {
-     "market": "Pingo Doce",
-     "product": "Supremas bacalhau ponto de sal pd 360g",
-     "price": 18.86,
-     "per": "kg",
-     "total": 11.32,
-     "promoId": "supremas-bacalhau-ponto-de-sal-pd-360g"
-    }
-   ],
-   "market": "Aldi",
-   "recipe": {
-    "id": "bacalhau-bras",
-    "slot": 2,
-    "meal": "Jantar",
-    "name": "Bacalhau à Brás",
-    "original": "Bacalhau à Brás",
-    "cuisine": "Portuguesa",
-    "description": "O clássico lisboeta: bacalhau desfiado, batata palha dourada e ovos cremosos, servido com azeitonas e salsa.",
-    "servings": "4 pessoas",
-    "time": "40 min",
-    "difficulty": "Média",
-    "veg": false,
-    "allergens": [
-     "peixe",
-     "ovos"
-    ],
-    "est": 4.55,
-    "imgDesc": "Bacalhau à Brás, Portuguese shredded salt cod with egg and thin straw fries, black olives and parsley, served on a white plate",
-    "mainCost": 6.37,
-    "ingredients": [
-     {
-      "item": "Bacalhau demolhado e desfiado",
-      "qty": "600 g",
-      "price": 10.61,
-      "per": "kg",
-      "amount": 0.6,
-      "label": "8,49 € (800 g embalagem)",
-      "note": "folheto: Posta Média de Bacalhau",
-      "promoId": "posta-media-de-bacalhau"
-     },
-     {
-      "item": "Batata palha",
-      "qty": "200 g"
-     },
-     {
-      "item": "Ovos",
-      "qty": "6"
-     },
-     {
-      "item": "Cebola",
-      "qty": "2 grandes"
-     },
-     {
-      "item": "Alho",
-      "qty": "3 dentes"
-     },
-     {
-      "item": "Azeite",
-      "qty": "5 c. sopa"
-     },
-     {
-      "item": "Salsa picada",
-      "qty": "2 c. sopa"
-     },
-     {
-      "item": "Azeitonas pretas",
-      "qty": "12"
-     },
-     {
-      "item": "Pimenta",
-      "qty": "a gosto"
-     },
-     {
-      "item": "Salada de alface e tomate (acompanhamento)",
-      "qty": "1 prato"
-     }
-    ],
-    "steps": [
-     "Demolhe o bacalhau com antecedência (48 h, mudando a água) e desfie-o em lascas, retirando peles e espinhas.",
-     "Corte a cebola em tiras finas e o alho em lâminas.",
-     "Numa frigideira larga, aqueça o azeite em lume médio e refogue a cebola e o alho 8 a 10 min, até ficarem macios e translúcidos, sem escurecer.",
-     "Junte o bacalhau e mexa 5 min para aquecer e libertar sabor.",
-     "Bata os ovos com pimenta, junte à frigideira e mexa em lume brando 2 a 3 min, só até ficarem cremosos (devem ficar húmidos, não secos).",
-     "Retire do lume, envolva a batata palha e rectifique o sal só no fim (o bacalhau já salga).",
-     "Sirva polvilhado com salsa e azeitonas, com uma salada de alface e tomate ao lado.",
-     "Dica do chef: Junte a batata palha mesmo no fim para se manter estaladiça."
-    ],
-    "imageQuery": "Bacalhau à Brás Portuguesa",
-    "compare": [
-     {
-      "market": "Aldi",
-      "product": "Posta Média de Bacalhau",
-      "price": 10.61,
-      "per": "kg",
-      "total": 6.37,
-      "promoId": "posta-media-de-bacalhau"
-     },
-     {
-      "market": "Pingo Doce",
-      "product": "Supremas bacalhau ponto de sal pd 360g",
-      "price": 18.86,
-      "per": "kg",
-      "total": 11.32,
-      "promoId": "supremas-bacalhau-ponto-de-sal-pd-360g"
-     }
-    ],
-    "image": "/meals/lib-bacalhau-bras-19e4792f.webp",
-    "imageCredit": {
-     "name": "Imagem gerada por IA",
-     "url": ""
-    }
-   }
-  }
- ],
+ "compare": [],
  "imageStyle": {
   "curry-verde": "caseira-v2",
   "pasta-atum": "caseira-v2",
