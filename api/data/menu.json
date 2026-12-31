@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T11:46:07.744Z",
+ "updatedAt": "2026-12-31T12:03:21.329Z",
  "markets": [
   {
    "name": "Continente",
@@ -11672,9 +11672,8 @@
     }
    ],
    "check": {
-    "date": "2026-12-30",
-    "result": "sem-folheto",
-    "note": "candidatos: antevisao-folheto-continente-bom-dia-26-a-31-dezembro-passagem-de-ano-319422 | só 0 produtos legíveis (mínimo 2)"
+    "date": "2026-12-31",
+    "result": "sem-folheto"
    },
    "readVersion": 3,
    "plan": [],
@@ -11795,169 +11794,202 @@
    ],
    "recipes": [
     {
-     "id": "tacos-porco",
+     "id": "lulas-guisadas",
      "slot": 1,
      "meal": "Almoço",
-     "name": "Tacos de Porco com Salsa Fresca",
-     "original": "Tacos de Carnitas",
-     "cuisine": "Mexicana",
-     "description": "Porco desfiado e crocante em tortilhas de milho, com cebola roxa, coentros e lima.",
+     "name": "Lulas Guisadas com Batata",
+     "original": "Lulas Guisadas",
+     "cuisine": "Portuguesa",
+     "description": "Lulas tenras guisadas lentamente com tomate, pimento e batata, servidas com arroz branco.",
      "servings": "4 pessoas",
      "time": "50 min",
      "difficulty": "Fácil",
      "veg": false,
      "allergens": [
-      "gluten"
+      "marisco"
      ],
-     "est": 8,
-     "imgDesc": "Pulled pork carnitas tacos on corn tortillas with fresh salsa, red onion, cilantro, lime and avocado",
-     "mainCost": 8.34,
+     "est": 4.85,
+     "imgDesc": "Stewed squid rings in tomato sauce with potatoes, served with white rice",
+     "mainCost": 10.65,
      "ingredients": [
       {
-       "item": "Porco em pedaços",
+       "item": "Lulas limpas",
        "qty": "800 g",
-       "price": 10.43,
+       "price": 13.31,
        "per": "kg",
        "amount": 0.8,
-       "label": "4,17 € a embalagem de 400 g",
-       "note": "folheto: Lombos de pangasius pescanova 400g",
-       "promoId": "lombos-de-pangasius-pescanova-400g"
+       "label": "5,99 € a embalagem de 450 g",
+       "note": "folheto: Lulas limpas 20/40 pescanova 450g",
+       "promoId": "lulas-limpas-20-40-pescanova-450g"
       },
       {
-       "item": "Tortilhas",
-       "qty": "12"
+       "item": "Batata",
+       "qty": "600 g"
       },
       {
-       "item": "Cebola roxa",
+       "item": "Arroz branco",
+       "qty": "250 g"
+      },
+      {
+       "item": "Cebola",
+       "qty": "2"
+      },
+      {
+       "item": "Alho",
+       "qty": "3 dentes"
+      },
+      {
+       "item": "Tomate maduro",
+       "qty": "3"
+      },
+      {
+       "item": "Pimento verde",
        "qty": "1"
+      },
+      {
+       "item": "Vinho branco",
+       "qty": "1 copo"
+      },
+      {
+       "item": "Louro",
+       "qty": "1 folha"
+      },
+      {
+       "item": "Azeite",
+       "qty": "4 c. sopa"
       },
       {
        "item": "Coentros",
        "qty": "1 molho"
-      },
-      {
-       "item": "Lima",
-       "qty": "2"
-      },
-      {
-       "item": "Cominhos",
-       "qty": "1 c. chá"
-      },
-      {
-       "item": "Orégãos",
-       "qty": "1 c. chá"
-      },
-      {
-       "item": "Laranja",
-       "qty": "1"
-      },
-      {
-       "item": "Tomate",
-       "qty": "3"
-      },
-      {
-       "item": "Abacate",
-       "qty": "1"
-      },
-      {
-       "item": "Azeite",
-       "qty": "2 c. sopa"
       }
      ],
      "steps": [
-      "Tempere o porco com sal, cominhos, orégãos e sumo de laranja.",
-      "Cozinhe em lume brando, tapado, 40 min.",
-      "Desfie e doure numa frigideira com azeite até ficar crocante nas pontas.",
-      "Prepare a salsa com tomate, cebola, coentros, lima e sal.",
-      "Aqueça as tortilhas.",
-      "Monte os tacos e sirva com abacate e lima.",
-      "Dica do chef: Doure a carne no fim para ficar crocante."
+      "Corte as lulas em anéis ou tiras de 2 cm.",
+      "Refogue cebola, alho e pimento em tiras no azeite 8 min com o louro.",
+      "Junte o tomate picado e cozinhe 8 min.",
+      "Adicione as lulas, o vinho branco e meio copo de água. Tape e cozinhe em lume brando 25 min.",
+      "Junte a batata em cubos e cozinhe mais 15 a 20 min, até estar macia.",
+      "Cozinhe o arroz branco à parte (18 min) e sirva as lulas com coentros picados.",
+      "Dica do chef: Não mexa demasiado: as lulas devem ficar com o corte intacto."
      ],
-     "imageQuery": "Tacos de Carnitas Mexicana",
-     "image": "/meals/lib-tacos-porco-f8bb3168.webp",
+     "imageQuery": "Lulas Guisadas Portuguesa",
+     "image": "/meals/lib-lulas-guisadas-3903aac1.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
      }
     },
     {
-     "id": "tortilha",
+     "id": "pad-thai",
      "slot": 2,
      "meal": "Jantar",
-     "name": "Tortilha Espanhola com Salada",
-     "original": "Tortilla de Patatas",
-     "cuisine": "Espanhola",
-     "description": "Omelete grossa de batata e cebola, macia por dentro e dourada por fora.",
+     "name": "Pad Thai de Camarão",
+     "original": "ผัดไทย (Pad Thai)",
+     "cuisine": "Tailandesa",
+     "description": "Noodles de arroz salteados com camarão, ovo, rebentos de soja e amendoim.",
      "servings": "4 pessoas",
-     "time": "40 min",
+     "time": "35 min",
      "difficulty": "Média",
-     "veg": true,
+     "veg": false,
      "allergens": [
-      "ovos"
+      "marisco",
+      "ovos",
+      "frutos-secos",
+      "soja",
+      "peixe"
      ],
-     "est": 3,
-     "imgDesc": "Spanish potato omelette tortilla española cut into wedges with a tomato salad and bread",
-     "mainCost": 3.99,
+     "est": 4.9,
+     "imgDesc": "Shrimp pad thai with rice noodles, egg, bean sprouts, crushed peanuts and lime",
+     "mainCost": 6.12,
      "ingredients": [
       {
+       "item": "Camarão",
+       "qty": "500 g",
+       "price": 12.24,
+       "per": "kg",
+       "amount": 0.5,
+       "label": "9,79 € a embalagem de 800 g",
+       "note": "folheto: Camarão vannamei 24/40 pescanova 800g",
+       "promoId": "camarao-vannamei-24-40-pescanova-800g"
+      },
+      {
+       "item": "Noodles de arroz",
+       "qty": "250 g"
+      },
+      {
        "item": "Ovos",
-       "qty": "8",
-       "price": 3.99,
-       "per": "un",
-       "amount": 1,
-       "note": "folheto: Ovos m/l ar livre matinados 12un",
-       "promoId": "ovos-m-l-ar-livre-matinados-12un"
+       "qty": "2"
       },
       {
-       "item": "Batata",
-       "qty": "700 g"
+       "item": "Rebentos de soja",
+       "qty": "150 g"
       },
       {
-       "item": "Cebola",
+       "item": "Cebolinho",
+       "qty": "4"
+      },
+      {
+       "item": "Alho",
+       "qty": "2 dentes"
+      },
+      {
+       "item": "Molho de peixe",
+       "qty": "2 c. sopa"
+      },
+      {
+       "item": "Molho de soja",
+       "qty": "1 c. sopa"
+      },
+      {
+       "item": "Açúcar",
+       "qty": "1 c. sopa"
+      },
+      {
+       "item": "Tamarindo ou lima",
+       "qty": "2 c. sopa"
+      },
+      {
+       "item": "Amendoim torrado",
+       "qty": "50 g"
+      },
+      {
+       "item": "Óleo",
+       "qty": "3 c. sopa"
+      },
+      {
+       "item": "Lima",
        "qty": "1"
-      },
-      {
-       "item": "Azeite",
-       "qty": "150 ml"
-      },
-      {
-       "item": "Salada de tomate e alface",
-       "qty": "1 prato"
-      },
-      {
-       "item": "Pão",
-       "qty": "4 fatias"
       }
      ],
      "steps": [
-      "Corte a batata em lâminas finas e a cebola em tiras.",
-      "Cozinhe em azeite em lume brando 15 a 20 min, sem dourar, até a batata estar macia.",
-      "Escorra o azeite e junte aos ovos batidos com sal; deixe repousar 5 min.",
-      "Numa frigideira antiaderente, aqueça um fio de azeite e deite a mistura.",
-      "Cozinhe 5 min, vire com a ajuda de um prato e cozinhe mais 3 min.",
-      "Sirva morna com salada e pão.",
-      "Dica do chef: Deixe a mistura repousar: a batata absorve o ovo e fica mais cremosa."
+      "Demolhe os noodles em água morna 20 min e escorra.",
+      "Misture o molho: peixe, soja, açúcar e tamarindo.",
+      "Salteie o alho e os camarões em óleo bem quente 2 min; reserve.",
+      "Junte os noodles e o molho e salteie 3 min.",
+      "Faça um canto, mexa os ovos, misture tudo.",
+      "Junte rebentos, cebolinho e camarão; sirva com amendoim e lima.",
+      "Dica do chef: Frite em lume muito forte e em pequenas quantidades."
      ],
-     "imageQuery": "Tortilla de Patatas Espanhola",
+     "imageQuery": "ผัดไทย (Pad Thai) Tailandesa",
      "compare": [
       {
        "market": "Aldi",
-       "product": "Ovos do Solo Classe M",
-       "price": 2.79,
-       "per": "un",
-       "total": 2.79,
-       "promoId": "ovos-do-solo-classe-m"
+       "product": "Camarão Cozido 60/80",
+       "price": 8.87,
+       "per": "kg",
+       "total": 4.43,
+       "promoId": "camarao-cozido-60-80"
       },
       {
        "market": "Pingo Doce",
-       "product": "Ovos m/l ar livre matinados 12un",
-       "price": 3.99,
-       "per": "un",
-       "total": 3.99,
-       "promoId": "ovos-m-l-ar-livre-matinados-12un"
+       "product": "Camarão vannamei 24/40 pescanova 800g",
+       "price": 12.24,
+       "per": "kg",
+       "total": 6.12,
+       "promoId": "camarao-vannamei-24-40-pescanova-800g"
       }
      ],
-     "image": "/meals/lib-tortilha-2db0b9a5.webp",
+     "image": "/meals/lib-pad-thai-072caa11.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
@@ -20173,184 +20205,10 @@
     }
    ],
    "check": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "result": "sem-novo"
    },
    "plan": [
-    {
-     "date": "2026-12-30",
-     "recipes": [
-      {
-       "id": "tacos-porco",
-       "slot": 1,
-       "meal": "Almoço",
-       "name": "Tacos de Porco com Salsa Fresca",
-       "original": "Tacos de Carnitas",
-       "cuisine": "Mexicana",
-       "description": "Porco desfiado e crocante em tortilhas de milho, com cebola roxa, coentros e lima.",
-       "servings": "4 pessoas",
-       "time": "50 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "gluten"
-       ],
-       "est": 8,
-       "imgDesc": "Pulled pork carnitas tacos on corn tortillas with fresh salsa, red onion, cilantro, lime and avocado",
-       "mainCost": 8.34,
-       "ingredients": [
-        {
-         "item": "Porco em pedaços",
-         "qty": "800 g",
-         "price": 10.43,
-         "per": "kg",
-         "amount": 0.8,
-         "label": "4,17 € a embalagem de 400 g",
-         "note": "folheto: Lombos de pangasius pescanova 400g",
-         "promoId": "lombos-de-pangasius-pescanova-400g"
-        },
-        {
-         "item": "Tortilhas",
-         "qty": "12"
-        },
-        {
-         "item": "Cebola roxa",
-         "qty": "1"
-        },
-        {
-         "item": "Coentros",
-         "qty": "1 molho"
-        },
-        {
-         "item": "Lima",
-         "qty": "2"
-        },
-        {
-         "item": "Cominhos",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Orégãos",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Laranja",
-         "qty": "1"
-        },
-        {
-         "item": "Tomate",
-         "qty": "3"
-        },
-        {
-         "item": "Abacate",
-         "qty": "1"
-        },
-        {
-         "item": "Azeite",
-         "qty": "2 c. sopa"
-        }
-       ],
-       "steps": [
-        "Tempere o porco com sal, cominhos, orégãos e sumo de laranja.",
-        "Cozinhe em lume brando, tapado, 40 min.",
-        "Desfie e doure numa frigideira com azeite até ficar crocante nas pontas.",
-        "Prepare a salsa com tomate, cebola, coentros, lima e sal.",
-        "Aqueça as tortilhas.",
-        "Monte os tacos e sirva com abacate e lima.",
-        "Dica do chef: Doure a carne no fim para ficar crocante."
-       ],
-       "imageQuery": "Tacos de Carnitas Mexicana",
-       "image": "/meals/lib-tacos-porco-f8bb3168.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      },
-      {
-       "id": "tortilha",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Tortilha Espanhola com Salada",
-       "original": "Tortilla de Patatas",
-       "cuisine": "Espanhola",
-       "description": "Omelete grossa de batata e cebola, macia por dentro e dourada por fora.",
-       "servings": "4 pessoas",
-       "time": "40 min",
-       "difficulty": "Média",
-       "veg": true,
-       "allergens": [
-        "ovos"
-       ],
-       "est": 3,
-       "imgDesc": "Spanish potato omelette tortilla española cut into wedges with a tomato salad and bread",
-       "mainCost": 3.99,
-       "ingredients": [
-        {
-         "item": "Ovos",
-         "qty": "8",
-         "price": 3.99,
-         "per": "un",
-         "amount": 1,
-         "note": "folheto: Ovos m/l ar livre matinados 12un",
-         "promoId": "ovos-m-l-ar-livre-matinados-12un"
-        },
-        {
-         "item": "Batata",
-         "qty": "700 g"
-        },
-        {
-         "item": "Cebola",
-         "qty": "1"
-        },
-        {
-         "item": "Azeite",
-         "qty": "150 ml"
-        },
-        {
-         "item": "Salada de tomate e alface",
-         "qty": "1 prato"
-        },
-        {
-         "item": "Pão",
-         "qty": "4 fatias"
-        }
-       ],
-       "steps": [
-        "Corte a batata em lâminas finas e a cebola em tiras.",
-        "Cozinhe em azeite em lume brando 15 a 20 min, sem dourar, até a batata estar macia.",
-        "Escorra o azeite e junte aos ovos batidos com sal; deixe repousar 5 min.",
-        "Numa frigideira antiaderente, aqueça um fio de azeite e deite a mistura.",
-        "Cozinhe 5 min, vire com a ajuda de um prato e cozinhe mais 3 min.",
-        "Sirva morna com salada e pão.",
-        "Dica do chef: Deixe a mistura repousar: a batata absorve o ovo e fica mais cremosa."
-       ],
-       "imageQuery": "Tortilla de Patatas Espanhola",
-       "compare": [
-        {
-         "market": "Aldi",
-         "product": "Ovos do Solo Classe M",
-         "price": 2.79,
-         "per": "un",
-         "total": 2.79,
-         "promoId": "ovos-do-solo-classe-m"
-        },
-        {
-         "market": "Pingo Doce",
-         "product": "Ovos m/l ar livre matinados 12un",
-         "price": 3.99,
-         "per": "un",
-         "total": 3.99,
-         "promoId": "ovos-m-l-ar-livre-matinados-12un"
-        }
-       ],
-       "image": "/meals/lib-tortilha-2db0b9a5.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      }
-     ]
-    },
     {
      "date": "2026-12-31",
      "recipes": [
@@ -20742,76 +20600,91 @@
      "date": "2027-01-02",
      "recipes": [
       {
-       "id": "carbonara",
+       "id": "bulgogi",
        "slot": 1,
        "meal": "Almoço",
-       "name": "Esparguete à Carbonara",
-       "original": "Spaghetti alla Carbonara",
-       "cuisine": "Italiana",
-       "description": "Massa cremosa feita só com ovo, queijo e carne curada, sem natas.",
+       "name": "Bulgogi com Arroz e Pickles",
+       "original": "불고기 (Bulgogi)",
+       "cuisine": "Coreana",
+       "description": "Carne em fatias finas marinada em soja, pera e alho, salteada e servida com arroz.",
        "servings": "4 pessoas",
-       "time": "25 min",
-       "difficulty": "Média",
+       "time": "40 min",
+       "difficulty": "Fácil",
        "veg": false,
        "allergens": [
-        "gluten",
-        "ovos",
-        "lactose"
+        "soja",
+        "frutos-secos"
        ],
-       "est": 4.45,
-       "imgDesc": "Spaghetti alla carbonara with crispy bacon, egg yolk sauce, pecorino and black pepper in a white bowl",
-       "mainCost": 1.69,
+       "est": 3.2,
+       "imgDesc": "Korean bulgogi beef with steamed rice, cucumber pickles and lettuce leaves",
+       "mainCost": 6.26,
        "ingredients": [
         {
-         "item": "Bacon ou pancetta em cubos",
-         "qty": "200 g",
-         "price": 8.45,
+         "item": "Carne em fatias finas",
+         "qty": "600 g",
+         "price": 10.43,
          "per": "kg",
-         "amount": 0.2,
-         "label": "1,69 € a embalagem de 200 g",
-         "note": "folheto: Bacon fatiado porminho 200g",
-         "promoId": "bacon-fatiado-porminho-200g"
+         "amount": 0.6,
+         "label": "4,17 € a embalagem de 400 g",
+         "note": "folheto: Lombos de pangasius pescanova 400g",
+         "promoId": "lombos-de-pangasius-pescanova-400g"
         },
         {
-         "item": "Esparguete",
-         "qty": "400 g"
+         "item": "Arroz",
+         "qty": "300 g"
         },
         {
-         "item": "Gemas",
-         "qty": "4"
+         "item": "Molho de soja",
+         "qty": "5 c. sopa"
         },
         {
-         "item": "Ovo inteiro",
-         "qty": "1"
+         "item": "Açúcar",
+         "qty": "2 c. sopa"
         },
         {
-         "item": "Queijo pecorino ou parmesão ralado",
-         "qty": "80 g"
+         "item": "Alho",
+         "qty": "4 dentes"
         },
         {
-         "item": "Pimenta preta moída",
-         "qty": "1 c. chá"
+         "item": "Pera",
+         "qty": "1/2"
         },
         {
-         "item": "Sal para a água",
+         "item": "Óleo de sésamo",
          "qty": "1 c. sopa"
         },
         {
-         "item": "Salada de rúcula (acompanhamento)",
-         "qty": "1 prato"
+         "item": "Cebolinho",
+         "qty": "4"
+        },
+        {
+         "item": "Sementes de sésamo",
+         "qty": "1 c. sopa"
+        },
+        {
+         "item": "Pepino",
+         "qty": "1"
+        },
+        {
+         "item": "Vinagre",
+         "qty": "2 c. sopa"
+        },
+        {
+         "item": "Alface",
+         "qty": "8 folhas"
         }
        ],
        "steps": [
-        "Coloque a água a ferver com sal e cozinhe o esparguete até ficar al dente (cerca de 9 min), guardando 1 chávena da água.",
-        "Frite o bacon em lume médio, sem gordura, 6 a 8 min até ficar dourado.",
-        "Misture num recipiente as gemas, o ovo, o queijo e muita pimenta.",
-        "Escorra a massa e junte ao bacon, com o lume desligado.",
-        "Junte a mistura de ovo e mexa depressa, adicionando água da massa até ficar um molho cremoso.",
-        "Sirva de imediato, com queijo por cima e salada de rúcula.",
-        "Dica do chef: Fora do lume, o ovo cria creme em vez de ovo mexido."
+        "Triture a pera com alho, soja, açúcar e óleo de sésamo para a marinada.",
+        "Marine as fatias finas de carne 1 hora (ou mais).",
+        "Prepare pickles: pepino em rodelas com vinagre, açúcar e sal.",
+        "Cozinhe o arroz.",
+        "Salteie a carne em frigideira muito quente, em duas vezes, 3 min.",
+        "Sirva com arroz, pickles, alface (para enrolar) e sésamo.",
+        "Dica do chef: A pera amacia a carne e equilibra o sabor."
        ],
-       "imageQuery": "Spaghetti alla Carbonara Italiana",
-       "image": "/meals/lib-carbonara-bb3b5929.webp",
+       "imageQuery": "불고기 (Bulgogi) Coreana",
+       "image": "/meals/lib-bulgogi-31bfb9d6.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -21078,95 +20951,9 @@
      "date": "2027-01-04",
      "recipes": [
       {
-       "id": "almondegas",
+       "id": "gambas-ajillo",
        "slot": 1,
        "meal": "Almoço",
-       "name": "Almôndegas em Molho de Tomate com Arroz",
-       "original": "Almôndegas",
-       "cuisine": "Portuguesa",
-       "description": "Bolinhas de carne temperadas, estufadas em molho de tomate, com arroz branco.",
-       "servings": "4 pessoas",
-       "time": "50 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "gluten",
-        "ovos"
-       ],
-       "est": 3.4,
-       "imgDesc": "Meatballs in tomato sauce served with white rice and parsley",
-       "mainCost": 7.97,
-       "ingredients": [
-        {
-         "item": "Carne picada",
-         "qty": "700 g",
-         "price": 7.97,
-         "per": "un",
-         "amount": 1,
-         "note": "folheto: Hamburgueres de salmão pescanova 4un",
-         "promoId": "hamburgueres-de-salmao-pescanova-4un"
-        },
-        {
-         "item": "Arroz branco",
-         "qty": "300 g"
-        },
-        {
-         "item": "Pão duro",
-         "qty": "2 fatias"
-        },
-        {
-         "item": "Leite",
-         "qty": "100 ml"
-        },
-        {
-         "item": "Ovo",
-         "qty": "1"
-        },
-        {
-         "item": "Cebola",
-         "qty": "2"
-        },
-        {
-         "item": "Alho",
-         "qty": "3 dentes"
-        },
-        {
-         "item": "Tomate pelado",
-         "qty": "400 g"
-        },
-        {
-         "item": "Salsa",
-         "qty": "1 molho"
-        },
-        {
-         "item": "Azeite",
-         "qty": "3 c. sopa"
-        },
-        {
-         "item": "Noz-moscada",
-         "qty": "1 pitada"
-        }
-       ],
-       "steps": [
-        "Demolhe o pão no leite e esprema.",
-        "Misture carne, pão, ovo, metade da cebola ralada, alho, salsa, sal, pimenta e noz-moscada.",
-        "Forme bolinhas do tamanho de uma noz.",
-        "Refogue o resto da cebola, junte o tomate pelado e cozinhe 10 min.",
-        "Junte as almôndegas ao molho e cozinhe tapadas em lume brando 20 min.",
-        "Sirva com arroz branco cozido (18 min).",
-        "Dica do chef: Molhe as mãos para modelar as bolinhas sem que se colem."
-       ],
-       "imageQuery": "Almôndegas Portuguesa",
-       "image": "/meals/lib-almondegas-e55e1b5f.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      },
-      {
-       "id": "gambas-ajillo",
-       "slot": 2,
-       "meal": "Jantar",
        "name": "Gambas ao Alhilho com Arroz de Tomate",
        "original": "Gambas al Ajillo",
        "cuisine": "Espanhola",
@@ -21254,18 +21041,97 @@
         "name": "Imagem gerada por IA",
         "url": ""
        }
+      },
+      {
+       "id": "almondegas",
+       "slot": 2,
+       "meal": "Jantar",
+       "name": "Almôndegas em Molho de Tomate com Arroz",
+       "original": "Almôndegas",
+       "cuisine": "Portuguesa",
+       "description": "Bolinhas de carne temperadas, estufadas em molho de tomate, com arroz branco.",
+       "servings": "4 pessoas",
+       "time": "50 min",
+       "difficulty": "Fácil",
+       "veg": false,
+       "allergens": [
+        "gluten",
+        "ovos"
+       ],
+       "est": 3.4,
+       "imgDesc": "Meatballs in tomato sauce served with white rice and parsley",
+       "mainCost": 7.97,
+       "ingredients": [
+        {
+         "item": "Carne picada",
+         "qty": "700 g",
+         "price": 7.97,
+         "per": "un",
+         "amount": 1,
+         "note": "folheto: Hamburgueres de salmão pescanova 4un",
+         "promoId": "hamburgueres-de-salmao-pescanova-4un"
+        },
+        {
+         "item": "Arroz branco",
+         "qty": "300 g"
+        },
+        {
+         "item": "Pão duro",
+         "qty": "2 fatias"
+        },
+        {
+         "item": "Leite",
+         "qty": "100 ml"
+        },
+        {
+         "item": "Ovo",
+         "qty": "1"
+        },
+        {
+         "item": "Cebola",
+         "qty": "2"
+        },
+        {
+         "item": "Alho",
+         "qty": "3 dentes"
+        },
+        {
+         "item": "Tomate pelado",
+         "qty": "400 g"
+        },
+        {
+         "item": "Salsa",
+         "qty": "1 molho"
+        },
+        {
+         "item": "Azeite",
+         "qty": "3 c. sopa"
+        },
+        {
+         "item": "Noz-moscada",
+         "qty": "1 pitada"
+        }
+       ],
+       "steps": [
+        "Demolhe o pão no leite e esprema.",
+        "Misture carne, pão, ovo, metade da cebola ralada, alho, salsa, sal, pimenta e noz-moscada.",
+        "Forme bolinhas do tamanho de uma noz.",
+        "Refogue o resto da cebola, junte o tomate pelado e cozinhe 10 min.",
+        "Junte as almôndegas ao molho e cozinhe tapadas em lume brando 20 min.",
+        "Sirva com arroz branco cozido (18 min).",
+        "Dica do chef: Molhe as mãos para modelar as bolinhas sem que se colem."
+       ],
+       "imageQuery": "Almôndegas Portuguesa",
+       "image": "/meals/lib-almondegas-e55e1b5f.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
       }
      ]
     }
    ],
    "hist": [
-    {
-     "date": "2026-12-16",
-     "ids": [
-      "lulas-guisadas",
-      "moules-marinieres"
-     ]
-    },
     {
      "date": "2026-12-17",
      "ids": [
@@ -21355,6 +21221,13 @@
      "ids": [
       "tacos-porco",
       "tortilha"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "ids": [
+      "lulas-guisadas",
+      "pad-thai"
      ]
     }
    ],
@@ -22055,7 +21928,7 @@
     }
    ],
    "check": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "result": "sem-folheto"
    },
    "plan": [],
@@ -22177,167 +22050,177 @@
    ],
    "recipes": [
     {
-     "id": "souvlaki",
+     "id": "frango-churrasco",
      "slot": 1,
      "meal": "Almoço",
-     "name": "Souvlaki de Frango com Tzatziki e Pita",
-     "original": "Σουβλάκι (Souvlaki)",
-     "cuisine": "Grega",
-     "description": "Espetadas de frango marinado em limão e orégãos, em pão pita com tzatziki.",
+     "name": "Frango no Churrasco com Batata Frita e Salada",
+     "original": "Frango Assado",
+     "cuisine": "Portuguesa",
+     "description": "Frango temperado com piri-piri, alho e limão, assado até ficar com a pele estaladiça.",
      "servings": "4 pessoas",
-     "time": "40 min",
+     "time": "1h",
      "difficulty": "Fácil",
      "veg": false,
-     "allergens": [
-      "lactose",
-      "gluten"
-     ],
-     "est": 5,
-     "imgDesc": "Chicken souvlaki skewers with tzatziki and warm pita bread, tomato and red onion",
-     "mainCost": 4.89,
+     "allergens": [],
+     "est": 5.6,
+     "imgDesc": "Portuguese grilled piri-piri chicken with french fries and green salad",
+     "mainCost": 11.18,
      "ingredients": [
       {
-       "item": "Peito de frango em cubos",
-       "qty": "700 g",
+       "item": "Frango",
+       "qty": "1,6 kg",
        "price": 6.99,
        "per": "kg",
-       "amount": 0.7,
+       "amount": 1.6,
        "label": "6,99 € (kg )",
        "note": "folheto: Espetada de Frango Temperada",
        "promoId": "espetada-de-frango-temperada"
       },
       {
-       "item": "Pães pita",
-       "qty": "4"
+       "item": "Batata",
+       "qty": "800 g"
       },
       {
-       "item": "Iogurte grego",
-       "qty": "300 g"
-      },
-      {
-       "item": "Pepino",
-       "qty": "1"
+       "item": "Óleo para fritar",
+       "qty": "400 ml"
       },
       {
        "item": "Alho",
-       "qty": "3 dentes"
+       "qty": "4 dentes"
+      },
+      {
+       "item": "Piri-piri",
+       "qty": "2 c. sopa"
       },
       {
        "item": "Limão",
-       "qty": "2"
-      },
-      {
-       "item": "Orégãos",
-       "qty": "1 c. sopa"
+       "qty": "1"
       },
       {
        "item": "Azeite",
        "qty": "4 c. sopa"
       },
       {
-       "item": "Tomate",
-       "qty": "2"
+       "item": "Paprika",
+       "qty": "1 c. sopa"
       },
       {
-       "item": "Cebola roxa",
+       "item": "Alface",
        "qty": "1"
+      },
+      {
+       "item": "Tomate",
+       "qty": "2"
       }
      ],
      "steps": [
-      "Marine o frango com limão, azeite, orégãos, alho, sal e pimenta, 1 hora.",
-      "Faça o tzatziki: iogurte, pepino ralado e espremido, alho, azeite e sal.",
-      "Enfie o frango em espetos.",
-      "Grelhe 10 a 12 min, virando.",
-      "Aqueça as pitas.",
-      "Sirva com tomate, cebola roxa e tzatziki.",
-      "Dica do chef: Esprema o pepino ralado para o tzatziki não ficar aguado."
+      "Abra o frango ao meio (espalmado) e tempere com alho, piri-piri, paprika, sal, limão e azeite durante 2 horas, no frigorífico.",
+      "Pré-aqueça o forno a 220 ºC.",
+      "Asse o frango 45 a 50 min, virando a meio e regando com o molho.",
+      "Corte a batata em palitos grossos e frite em óleo quente até ficar dourada.",
+      "Prepare a salada de alface e tomate com azeite e sal.",
+      "Deixe o frango repousar 5 min e sirva com a batata frita e a salada.",
+      "Dica do chef: Deixe o frango fora do frigorífico 30 min antes de assar para cozinhar de forma uniforme."
      ],
-     "imageQuery": "Σουβλάκι (Souvlaki) Grega",
-     "image": "/meals/lib-souvlaki-c700deca.webp",
+     "imageQuery": "Frango Assado Portuguesa",
+     "image": "/meals/lib-frango-churrasco-2847388c.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
      }
     },
     {
-     "id": "tortilha",
+     "id": "mac-cheese",
      "slot": 2,
      "meal": "Jantar",
-     "name": "Tortilha Espanhola com Salada",
-     "original": "Tortilla de Patatas",
-     "cuisine": "Espanhola",
-     "description": "Omelete grossa de batata e cebola, macia por dentro e dourada por fora.",
+     "name": "Mac and Cheese Gratinado",
+     "original": "Baked Mac and Cheese",
+     "cuisine": "Americana",
+     "description": "Massa cotovelos em molho cremoso de queijo, gratinada, com salada verde.",
      "servings": "4 pessoas",
-     "time": "40 min",
-     "difficulty": "Média",
+     "time": "45 min",
+     "difficulty": "Fácil",
      "veg": true,
      "allergens": [
-      "ovos"
+      "gluten",
+      "lactose"
      ],
-     "est": 3,
-     "imgDesc": "Spanish potato omelette tortilla española cut into wedges with a tomato salad and bread",
-     "mainCost": 2.79,
+     "est": 2.85,
+     "imgDesc": "Baked macaroni and cheese in a casserole dish with golden cheesy crust and a green salad",
+     "mainCost": 2.48,
      "ingredients": [
       {
-       "item": "Ovos",
-       "qty": "8",
-       "price": 2.79,
-       "per": "un",
-       "amount": 1,
-       "label": "Pack de 12",
-       "note": "folheto: Ovos do Solo Classe M",
-       "promoId": "ovos-do-solo-classe-m"
+       "item": "Queijo ralado/fatiado",
+       "qty": "300 g",
+       "price": 8.25,
+       "per": "kg",
+       "amount": 0.3,
+       "label": "1,65 € (200 g unidade)",
+       "note": "folheto: Queijo Brie",
+       "promoId": "queijo-brie"
       },
       {
-       "item": "Batata",
-       "qty": "700 g"
+       "item": "Massa cotovelos",
+       "qty": "350 g"
       },
       {
-       "item": "Cebola",
-       "qty": "1"
+       "item": "Leite",
+       "qty": "600 ml"
       },
       {
-       "item": "Azeite",
-       "qty": "150 ml"
+       "item": "Manteiga",
+       "qty": "50 g"
       },
       {
-       "item": "Salada de tomate e alface",
+       "item": "Farinha",
+       "qty": "40 g"
+      },
+      {
+       "item": "Mostarda",
+       "qty": "1 c. chá"
+      },
+      {
+       "item": "Noz-moscada",
+       "qty": "1 pitada"
+      },
+      {
+       "item": "Pão ralado",
+       "qty": "3 c. sopa"
+      },
+      {
+       "item": "Salada verde",
        "qty": "1 prato"
-      },
-      {
-       "item": "Pão",
-       "qty": "4 fatias"
       }
      ],
      "steps": [
-      "Corte a batata em lâminas finas e a cebola em tiras.",
-      "Cozinhe em azeite em lume brando 15 a 20 min, sem dourar, até a batata estar macia.",
-      "Escorra o azeite e junte aos ovos batidos com sal; deixe repousar 5 min.",
-      "Numa frigideira antiaderente, aqueça um fio de azeite e deite a mistura.",
-      "Cozinhe 5 min, vire com a ajuda de um prato e cozinhe mais 3 min.",
-      "Sirva morna com salada e pão.",
-      "Dica do chef: Deixe a mistura repousar: a batata absorve o ovo e fica mais cremosa."
+      "Cozinhe a massa 2 min menos do que indica a embalagem.",
+      "Faça o molho: manteiga, farinha, leite em fio, até engrossar (6 min).",
+      "Retire do lume, junte 250 g de queijo, mostarda e noz-moscada.",
+      "Misture a massa no molho.",
+      "Transfira para travessa, cubra com queijo restante e pão ralado.",
+      "Gratine a 200 ºC 15 min e sirva com salada.",
+      "Dica do chef: Misture dois queijos para ter sabor e cremosidade."
      ],
-     "imageQuery": "Tortilla de Patatas Espanhola",
+     "imageQuery": "Baked Mac and Cheese Americana",
      "compare": [
       {
-       "market": "Aldi",
-       "product": "Ovos do Solo Classe M",
-       "price": 2.79,
-       "per": "un",
-       "total": 2.79,
-       "promoId": "ovos-do-solo-classe-m"
+       "market": "Pingo Doce",
+       "product": "Queijo cottage com morango piatnica 150g",
+       "price": 6.6,
+       "per": "kg",
+       "total": 1.98,
+       "promoId": "queijo-cottage-com-morango-piatnica-150g"
       },
       {
-       "market": "Pingo Doce",
-       "product": "Ovos m/l ar livre matinados 12un",
-       "price": 3.99,
-       "per": "un",
-       "total": 3.99,
-       "promoId": "ovos-m-l-ar-livre-matinados-12un"
+       "market": "Aldi",
+       "product": "Queijo Brie",
+       "price": 8.25,
+       "per": "kg",
+       "total": 2.48,
+       "promoId": "queijo-brie"
       }
      ],
-     "image": "/meals/lib-tortilha-2db0b9a5.webp",
+     "image": "/meals/lib-mac-cheese-4ada9ac5.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
@@ -23003,183 +22886,11 @@
     }
    ],
    "check": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "result": "sem-novo"
    },
    "readVersion": 3,
    "plan": [
-    {
-     "date": "2026-12-30",
-     "recipes": [
-      {
-       "id": "souvlaki",
-       "slot": 1,
-       "meal": "Almoço",
-       "name": "Souvlaki de Frango com Tzatziki e Pita",
-       "original": "Σουβλάκι (Souvlaki)",
-       "cuisine": "Grega",
-       "description": "Espetadas de frango marinado em limão e orégãos, em pão pita com tzatziki.",
-       "servings": "4 pessoas",
-       "time": "40 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "lactose",
-        "gluten"
-       ],
-       "est": 5,
-       "imgDesc": "Chicken souvlaki skewers with tzatziki and warm pita bread, tomato and red onion",
-       "mainCost": 4.89,
-       "ingredients": [
-        {
-         "item": "Peito de frango em cubos",
-         "qty": "700 g",
-         "price": 6.99,
-         "per": "kg",
-         "amount": 0.7,
-         "label": "6,99 € (kg )",
-         "note": "folheto: Espetada de Frango Temperada",
-         "promoId": "espetada-de-frango-temperada"
-        },
-        {
-         "item": "Pães pita",
-         "qty": "4"
-        },
-        {
-         "item": "Iogurte grego",
-         "qty": "300 g"
-        },
-        {
-         "item": "Pepino",
-         "qty": "1"
-        },
-        {
-         "item": "Alho",
-         "qty": "3 dentes"
-        },
-        {
-         "item": "Limão",
-         "qty": "2"
-        },
-        {
-         "item": "Orégãos",
-         "qty": "1 c. sopa"
-        },
-        {
-         "item": "Azeite",
-         "qty": "4 c. sopa"
-        },
-        {
-         "item": "Tomate",
-         "qty": "2"
-        },
-        {
-         "item": "Cebola roxa",
-         "qty": "1"
-        }
-       ],
-       "steps": [
-        "Marine o frango com limão, azeite, orégãos, alho, sal e pimenta, 1 hora.",
-        "Faça o tzatziki: iogurte, pepino ralado e espremido, alho, azeite e sal.",
-        "Enfie o frango em espetos.",
-        "Grelhe 10 a 12 min, virando.",
-        "Aqueça as pitas.",
-        "Sirva com tomate, cebola roxa e tzatziki.",
-        "Dica do chef: Esprema o pepino ralado para o tzatziki não ficar aguado."
-       ],
-       "imageQuery": "Σουβλάκι (Souvlaki) Grega",
-       "image": "/meals/lib-souvlaki-c700deca.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      },
-      {
-       "id": "tortilha",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Tortilha Espanhola com Salada",
-       "original": "Tortilla de Patatas",
-       "cuisine": "Espanhola",
-       "description": "Omelete grossa de batata e cebola, macia por dentro e dourada por fora.",
-       "servings": "4 pessoas",
-       "time": "40 min",
-       "difficulty": "Média",
-       "veg": true,
-       "allergens": [
-        "ovos"
-       ],
-       "est": 3,
-       "imgDesc": "Spanish potato omelette tortilla española cut into wedges with a tomato salad and bread",
-       "mainCost": 2.79,
-       "ingredients": [
-        {
-         "item": "Ovos",
-         "qty": "8",
-         "price": 2.79,
-         "per": "un",
-         "amount": 1,
-         "label": "Pack de 12",
-         "note": "folheto: Ovos do Solo Classe M",
-         "promoId": "ovos-do-solo-classe-m"
-        },
-        {
-         "item": "Batata",
-         "qty": "700 g"
-        },
-        {
-         "item": "Cebola",
-         "qty": "1"
-        },
-        {
-         "item": "Azeite",
-         "qty": "150 ml"
-        },
-        {
-         "item": "Salada de tomate e alface",
-         "qty": "1 prato"
-        },
-        {
-         "item": "Pão",
-         "qty": "4 fatias"
-        }
-       ],
-       "steps": [
-        "Corte a batata em lâminas finas e a cebola em tiras.",
-        "Cozinhe em azeite em lume brando 15 a 20 min, sem dourar, até a batata estar macia.",
-        "Escorra o azeite e junte aos ovos batidos com sal; deixe repousar 5 min.",
-        "Numa frigideira antiaderente, aqueça um fio de azeite e deite a mistura.",
-        "Cozinhe 5 min, vire com a ajuda de um prato e cozinhe mais 3 min.",
-        "Sirva morna com salada e pão.",
-        "Dica do chef: Deixe a mistura repousar: a batata absorve o ovo e fica mais cremosa."
-       ],
-       "imageQuery": "Tortilla de Patatas Espanhola",
-       "compare": [
-        {
-         "market": "Aldi",
-         "product": "Ovos do Solo Classe M",
-         "price": 2.79,
-         "per": "un",
-         "total": 2.79,
-         "promoId": "ovos-do-solo-classe-m"
-        },
-        {
-         "market": "Pingo Doce",
-         "product": "Ovos m/l ar livre matinados 12un",
-         "price": 3.99,
-         "per": "un",
-         "total": 3.99,
-         "promoId": "ovos-m-l-ar-livre-matinados-12un"
-        }
-       ],
-       "image": "/meals/lib-tortilha-2db0b9a5.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      }
-     ]
-    },
     {
      "date": "2026-12-31",
      "recipes": [
@@ -23482,6 +23193,178 @@
        }
       },
       {
+       "id": "paella",
+       "slot": 2,
+       "meal": "Jantar",
+       "name": "Paella de Frango e Legumes",
+       "original": "Paella Valenciana",
+       "cuisine": "Espanhola",
+       "description": "Arroz seco e soltinho com açafrão, frango, feijão-verde e pimento.",
+       "servings": "4 pessoas",
+       "time": "1h",
+       "difficulty": "Média",
+       "veg": false,
+       "allergens": [],
+       "est": 6.15,
+       "imgDesc": "Chicken paella with saffron rice, green beans and red pepper in a wide paella pan",
+       "mainCost": 6.29,
+       "ingredients": [
+        {
+         "item": "Frango aos pedaços",
+         "qty": "900 g",
+         "price": 6.99,
+         "per": "kg",
+         "amount": 0.9,
+         "label": "6,99 € (kg )",
+         "note": "folheto: Espetada de Frango Temperada",
+         "promoId": "espetada-de-frango-temperada"
+        },
+        {
+         "item": "Arroz bomba ou redondo",
+         "qty": "350 g"
+        },
+        {
+         "item": "Caldo de galinha",
+         "qty": "1 l"
+        },
+        {
+         "item": "Pimento vermelho",
+         "qty": "1"
+        },
+        {
+         "item": "Feijão-verde",
+         "qty": "200 g"
+        },
+        {
+         "item": "Tomate",
+         "qty": "2"
+        },
+        {
+         "item": "Alho",
+         "qty": "3 dentes"
+        },
+        {
+         "item": "Açafrão ou cúrcuma",
+         "qty": "1 pitada"
+        },
+        {
+         "item": "Paprika doce",
+         "qty": "1 c. chá"
+        },
+        {
+         "item": "Azeite",
+         "qty": "5 c. sopa"
+        },
+        {
+         "item": "Limão",
+         "qty": "1"
+        }
+       ],
+       "steps": [
+        "Doure o frango temperado em azeite numa paellera ou frigideira larga, 10 min; reserve.",
+        "Refogue pimento, feijão-verde, alho e tomate ralado 8 min.",
+        "Junte paprika e arroz; mexa 1 min.",
+        "Adicione o caldo quente com açafrão e regresse o frango.",
+        "Cozinhe 18 min sem mexer, em lume médio.",
+        "Deixe repousar 5 min tapado com pano e sirva com limão.",
+        "Dica do chef: Não mexa depois de juntar o caldo: forma-se o socarrat (crosta) no fundo."
+       ],
+       "imageQuery": "Paella Valenciana Espanhola",
+       "image": "/meals/lib-paella-51ff64b7.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "recipes": [
+      {
+       "id": "kafta",
+       "slot": 1,
+       "meal": "Almoço",
+       "name": "Kafta de Carne com Hummus e Pão",
+       "original": "كفتة (Kafta)",
+       "cuisine": "Libanesa",
+       "description": "Espetos de carne picada com salsa e especiarias, servidos com hummus e salada.",
+       "servings": "4 pessoas",
+       "time": "35 min",
+       "difficulty": "Fácil",
+       "veg": false,
+       "allergens": [
+        "gluten",
+        "frutos-secos"
+       ],
+       "est": 4.95,
+       "imgDesc": "Lebanese kafta meat skewers with hummus, pita bread and tomato cucumber salad",
+       "mainCost": 5.59,
+       "ingredients": [
+        {
+         "item": "Carne picada",
+         "qty": "700 g",
+         "price": 7.99,
+         "per": "kg",
+         "amount": 0.7,
+         "label": "7,99 € (1 kg embalagem)",
+         "note": "folheto: Preparado de Carne Picada Mista",
+         "promoId": "preparado-de-carne-picada-mista"
+        },
+        {
+         "item": "Salsa",
+         "qty": "1 molho"
+        },
+        {
+         "item": "Cebola",
+         "qty": "1"
+        },
+        {
+         "item": "Canela",
+         "qty": "1/2 c. chá"
+        },
+        {
+         "item": "Pimenta da Jamaica ou noz-moscada",
+         "qty": "1/2 c. chá"
+        },
+        {
+         "item": "Hummus",
+         "qty": "200 g"
+        },
+        {
+         "item": "Pão pita",
+         "qty": "4"
+        },
+        {
+         "item": "Tomate",
+         "qty": "2"
+        },
+        {
+         "item": "Pepino",
+         "qty": "1"
+        },
+        {
+         "item": "Hortelã",
+         "qty": "algumas folhas"
+        }
+       ],
+       "steps": [
+        "Misture a carne com cebola ralada, salsa picada, especiarias, sal e pimenta.",
+        "Divida em 8 e molde em volta de espetos.",
+        "Grelhe 8 a 10 min, virando.",
+        "Aqueça o pão.",
+        "Prepare a salada de tomate, pepino e hortelã.",
+        "Sirva com hummus.",
+        "Dica do chef: Molhe as mãos para moldar a kafta sem se colar."
+       ],
+       "imageQuery": "كفتة (Kafta) Libanesa",
+       "image": "/meals/lib-kafta-5b093897.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      },
+      {
        "id": "frango-parmegiana",
        "slot": 2,
        "meal": "Jantar",
@@ -23568,99 +23451,86 @@
      ]
     },
     {
-     "date": "2027-01-02",
+     "date": "2027-01-03",
      "recipes": [
       {
-       "id": "salmao-papillote",
+       "id": "quesadillas",
        "slot": 1,
        "meal": "Almoço",
-       "name": "Salmão en Papillote com Legumes e Arroz",
-       "original": "Saumon en Papillote",
-       "cuisine": "Francesa",
-       "description": "Salmão cozinhado ao vapor dentro de papel vegetal, com legumes, limão e ervas.",
+       "name": "Quesadillas de Frango e Queijo",
+       "original": "Quesadillas de Pollo",
+       "cuisine": "Mexicana",
+       "description": "Tortilhas recheadas com frango, pimento e queijo derretido, com guacamole.",
        "servings": "4 pessoas",
-       "time": "35 min",
+       "time": "30 min",
        "difficulty": "Fácil",
        "veg": false,
        "allergens": [
-        "peixe"
+        "gluten",
+        "lactose"
        ],
-       "est": 4.2,
-       "imgDesc": "Salmon fillet baked in parchment paper with vegetables and lemon, served with white rice",
-       "mainCost": 14.97,
+       "est": 8.2,
+       "imgDesc": "Chicken and cheese quesadillas cut in triangles with guacamole",
+       "mainCost": 4.19,
        "ingredients": [
         {
-         "item": "Lombos de salmão",
+         "item": "Peito de frango",
          "qty": "600 g",
-         "price": 24.95,
+         "price": 6.99,
          "per": "kg",
          "amount": 0.6,
-         "label": "4,99 € (200 g unidade)",
-         "note": "folheto: Salmão Fumado",
-         "promoId": "salmao-fumado"
+         "label": "6,99 € (kg )",
+         "note": "folheto: Espetada de Frango Temperada",
+         "promoId": "espetada-de-frango-temperada"
         },
         {
-         "item": "Courgette",
-         "qty": "2"
+         "item": "Tortilhas grandes",
+         "qty": "8"
         },
         {
-         "item": "Cenoura",
-         "qty": "2"
+         "item": "Queijo ralado",
+         "qty": "250 g"
         },
         {
-         "item": "Tomate cherry",
-         "qty": "200 g"
-        },
-        {
-         "item": "Limão",
+         "item": "Pimento",
          "qty": "1"
         },
         {
-         "item": "Manteiga",
-         "qty": "40 g"
+         "item": "Cebola",
+         "qty": "1"
         },
         {
-         "item": "Vinho branco",
-         "qty": "4 c. sopa"
+         "item": "Cominhos",
+         "qty": "1 c. chá"
         },
         {
-         "item": "Endro ou salsa",
-         "qty": "1 molho"
+         "item": "Paprika",
+         "qty": "1 c. chá"
         },
         {
-         "item": "Arroz branco",
-         "qty": "250 g"
+         "item": "Abacate",
+         "qty": "2"
+        },
+        {
+         "item": "Lima",
+         "qty": "1"
+        },
+        {
+         "item": "Azeite",
+         "qty": "2 c. sopa"
         }
        ],
        "steps": [
-        "Pré-aqueça o forno a 200 ºC. Corte os legumes em tiras finas.",
-        "Em 4 folhas de papel vegetal, coloque legumes e um lombo de salmão.",
-        "Tempere com sal, pimenta, manteiga, limão e vinho branco.",
-        "Feche bem os papéis, formando um saquinho.",
-        "Asse 15 a 18 min.",
-        "Cozinhe o arroz branco e sirva com o salmão aberto na hora.",
-        "Dica do chef: Feche bem as dobras para o vapor ficar retido."
+        "Corte o frango em tiras e tempere com cominhos, paprika e sal.",
+        "Salteie em azeite 6 min com pimento e cebola.",
+        "Esmague o abacate com lima e sal para o guacamole.",
+        "Coloque queijo e recheio em metade da tortilha e dobre.",
+        "Doure em frigideira 2 a 3 min de cada lado.",
+        "Corte em triângulos e sirva com guacamole.",
+        "Dica do chef: Frigideira em lume médio: o queijo derrete sem queimar a tortilha."
        ],
-       "imageQuery": "Saumon en Papillote Francesa",
-       "compare": [
-        {
-         "market": "Pingo Doce",
-         "product": "Filetes salmão sem pele pescanova 400g",
-         "price": 22.23,
-         "per": "kg",
-         "total": 13.34,
-         "promoId": "filetes-salmao-sem-pele-pescanova-400g"
-        },
-        {
-         "market": "Aldi",
-         "product": "Salmão Fumado",
-         "price": 24.95,
-         "per": "kg",
-         "total": 14.97,
-         "promoId": "salmao-fumado"
-        }
-       ],
-       "image": "/meals/lib-salmao-papillote-46e970a4.webp",
+       "imageQuery": "Quesadillas de Pollo Mexicana",
+       "image": "/meals/lib-quesadillas-709a566c.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -23758,191 +23628,9 @@
        }
       }
      ]
-    },
-    {
-     "date": "2027-01-03",
-     "recipes": [
-      {
-       "id": "quesadillas",
-       "slot": 1,
-       "meal": "Almoço",
-       "name": "Quesadillas de Frango e Queijo",
-       "original": "Quesadillas de Pollo",
-       "cuisine": "Mexicana",
-       "description": "Tortilhas recheadas com frango, pimento e queijo derretido, com guacamole.",
-       "servings": "4 pessoas",
-       "time": "30 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "gluten",
-        "lactose"
-       ],
-       "est": 8.2,
-       "imgDesc": "Chicken and cheese quesadillas cut in triangles with guacamole",
-       "mainCost": 4.19,
-       "ingredients": [
-        {
-         "item": "Peito de frango",
-         "qty": "600 g",
-         "price": 6.99,
-         "per": "kg",
-         "amount": 0.6,
-         "label": "6,99 € (kg )",
-         "note": "folheto: Espetada de Frango Temperada",
-         "promoId": "espetada-de-frango-temperada"
-        },
-        {
-         "item": "Tortilhas grandes",
-         "qty": "8"
-        },
-        {
-         "item": "Queijo ralado",
-         "qty": "250 g"
-        },
-        {
-         "item": "Pimento",
-         "qty": "1"
-        },
-        {
-         "item": "Cebola",
-         "qty": "1"
-        },
-        {
-         "item": "Cominhos",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Paprika",
-         "qty": "1 c. chá"
-        },
-        {
-         "item": "Abacate",
-         "qty": "2"
-        },
-        {
-         "item": "Lima",
-         "qty": "1"
-        },
-        {
-         "item": "Azeite",
-         "qty": "2 c. sopa"
-        }
-       ],
-       "steps": [
-        "Corte o frango em tiras e tempere com cominhos, paprika e sal.",
-        "Salteie em azeite 6 min com pimento e cebola.",
-        "Esmague o abacate com lima e sal para o guacamole.",
-        "Coloque queijo e recheio em metade da tortilha e dobre.",
-        "Doure em frigideira 2 a 3 min de cada lado.",
-        "Corte em triângulos e sirva com guacamole.",
-        "Dica do chef: Frigideira em lume médio: o queijo derrete sem queimar a tortilha."
-       ],
-       "imageQuery": "Quesadillas de Pollo Mexicana",
-       "image": "/meals/lib-quesadillas-709a566c.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      },
-      {
-       "id": "almondegas",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Almôndegas em Molho de Tomate com Arroz",
-       "original": "Almôndegas",
-       "cuisine": "Portuguesa",
-       "description": "Bolinhas de carne temperadas, estufadas em molho de tomate, com arroz branco.",
-       "servings": "4 pessoas",
-       "time": "50 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "gluten",
-        "ovos"
-       ],
-       "est": 3.4,
-       "imgDesc": "Meatballs in tomato sauce served with white rice and parsley",
-       "mainCost": 5.59,
-       "ingredients": [
-        {
-         "item": "Carne picada",
-         "qty": "700 g",
-         "price": 7.99,
-         "per": "kg",
-         "amount": 0.7,
-         "label": "7,99 € (1 kg embalagem)",
-         "note": "folheto: Preparado de Carne Picada Mista",
-         "promoId": "preparado-de-carne-picada-mista"
-        },
-        {
-         "item": "Arroz branco",
-         "qty": "300 g"
-        },
-        {
-         "item": "Pão duro",
-         "qty": "2 fatias"
-        },
-        {
-         "item": "Leite",
-         "qty": "100 ml"
-        },
-        {
-         "item": "Ovo",
-         "qty": "1"
-        },
-        {
-         "item": "Cebola",
-         "qty": "2"
-        },
-        {
-         "item": "Alho",
-         "qty": "3 dentes"
-        },
-        {
-         "item": "Tomate pelado",
-         "qty": "400 g"
-        },
-        {
-         "item": "Salsa",
-         "qty": "1 molho"
-        },
-        {
-         "item": "Azeite",
-         "qty": "3 c. sopa"
-        },
-        {
-         "item": "Noz-moscada",
-         "qty": "1 pitada"
-        }
-       ],
-       "steps": [
-        "Demolhe o pão no leite e esprema.",
-        "Misture carne, pão, ovo, metade da cebola ralada, alho, salsa, sal, pimenta e noz-moscada.",
-        "Forme bolinhas do tamanho de uma noz.",
-        "Refogue o resto da cebola, junte o tomate pelado e cozinhe 10 min.",
-        "Junte as almôndegas ao molho e cozinhe tapadas em lume brando 20 min.",
-        "Sirva com arroz branco cozido (18 min).",
-        "Dica do chef: Molhe as mãos para modelar as bolinhas sem que se colem."
-       ],
-       "imageQuery": "Almôndegas Portuguesa",
-       "image": "/meals/lib-almondegas-e55e1b5f.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      }
-     ]
     }
    ],
    "hist": [
-    {
-     "date": "2026-12-17",
-     "ids": [
-      "polvo-lagareiro",
-      "tagine-frango"
-     ]
-    },
     {
      "date": "2026-12-18",
      "ids": [
@@ -24032,6 +23720,13 @@
      "ids": [
       "souvlaki",
       "tortilha"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "ids": [
+      "frango-churrasco",
+      "mac-cheese"
      ]
     }
    ],
@@ -24461,7 +24156,7 @@
     }
    ],
    "check": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "result": "sem-folheto",
     "note": "candidatos: antevisao-folheto-intermarche-mini-promocoes-de-26-a-31-dezembro-319428 | só 0 produtos legíveis (mínimo 2)"
    },
