@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T12:26:31.548Z",
+ "updatedAt": "2027-01-02T11:24:12.638Z",
  "markets": [
   {
    "name": "Continente",
@@ -11672,7 +11672,7 @@
     }
    ],
    "check": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "result": "sem-folheto",
     "note": "candidatos: antevisao-folheto-continente-promocoes-limpeza-do-lar-2-a-17-janeiro-2027-detergentes-amaciadores-e-ambientadores-319465 | só 0 produtos legíveis (mínimo 2)"
    },
@@ -11795,180 +11795,174 @@
    ],
    "recipes": [
     {
-     "id": "bacalhau-bras",
+     "id": "hamburguer",
      "slot": 1,
      "meal": "Almoço",
-     "name": "Bacalhau à Brás",
-     "original": "Bacalhau à Brás",
-     "cuisine": "Portuguesa",
-     "description": "O clássico lisboeta: bacalhau desfiado, batata palha dourada e ovos cremosos, servido com azeitonas e salsa.",
+     "name": "Hambúrguer Caseiro com Batata Frita",
+     "original": "Classic Cheeseburger",
+     "cuisine": "Americana",
+     "description": "Hambúrguer sumarento com queijo derretido, no pão tostado, com batata frita.",
      "servings": "4 pessoas",
-     "time": "40 min",
-     "difficulty": "Média",
+     "time": "35 min",
+     "difficulty": "Fácil",
      "veg": false,
      "allergens": [
-      "peixe",
+      "gluten",
+      "lactose",
       "ovos"
      ],
-     "est": 4.55,
-     "imgDesc": "Bacalhau à Brás, Portuguese shredded salt cod with egg and thin straw fries, black olives and parsley, served on a white plate",
-     "mainCost": 11.99,
+     "est": 5.25,
+     "imgDesc": "Homemade cheeseburger in a toasted bun with lettuce, tomato and pickles, with french fries",
+     "mainCost": 7.97,
      "ingredients": [
       {
-       "item": "Bacalhau demolhado e desfiado",
-       "qty": "600 g",
-       "price": 19.99,
-       "per": "kg",
-       "amount": 0.6,
-       "label": "13,99 € a embalagem de 700 g",
-       "note": "folheto: Postas de bacalhau pascoal 700g",
-       "promoId": "postas-de-bacalhau-pascoal-700g"
+       "item": "Carne picada",
+       "qty": "700 g",
+       "price": 7.97,
+       "per": "un",
+       "amount": 1,
+       "note": "folheto: Hamburgueres de salmão pescanova 4un",
+       "promoId": "hamburgueres-de-salmao-pescanova-4un"
       },
       {
-       "item": "Batata palha",
-       "qty": "200 g"
+       "item": "Pão de hambúrguer",
+       "qty": "4"
       },
       {
-       "item": "Ovos",
-       "qty": "6"
+       "item": "Queijo cheddar",
+       "qty": "4 fatias"
+      },
+      {
+       "item": "Alface",
+       "qty": "4 folhas"
+      },
+      {
+       "item": "Tomate",
+       "qty": "1"
       },
       {
        "item": "Cebola",
-       "qty": "2 grandes"
+       "qty": "1"
       },
       {
-       "item": "Alho",
-       "qty": "3 dentes"
+       "item": "Pickles",
+       "qty": "8 rodelas"
       },
       {
-       "item": "Azeite",
-       "qty": "5 c. sopa"
-      },
-      {
-       "item": "Salsa picada",
-       "qty": "2 c. sopa"
-      },
-      {
-       "item": "Azeitonas pretas",
-       "qty": "12"
-      },
-      {
-       "item": "Pimenta",
+       "item": "Ketchup e mostarda",
        "qty": "a gosto"
       },
       {
-       "item": "Salada de alface e tomate (acompanhamento)",
-       "qty": "1 prato"
+       "item": "Batata",
+       "qty": "800 g"
+      },
+      {
+       "item": "Óleo para fritar",
+       "qty": "400 ml"
       }
      ],
      "steps": [
-      "Demolhe o bacalhau com antecedência (48 h, mudando a água) e desfie-o em lascas, retirando peles e espinhas.",
-      "Corte a cebola em tiras finas e o alho em lâminas.",
-      "Numa frigideira larga, aqueça o azeite em lume médio e refogue a cebola e o alho 8 a 10 min, até ficarem macios e translúcidos, sem escurecer.",
-      "Junte o bacalhau e mexa 5 min para aquecer e libertar sabor.",
-      "Bata os ovos com pimenta, junte à frigideira e mexa em lume brando 2 a 3 min, só até ficarem cremosos (devem ficar húmidos, não secos).",
-      "Retire do lume, envolva a batata palha e rectifique o sal só no fim (o bacalhau já salga).",
-      "Sirva polvilhado com salsa e azeitonas, com uma salada de alface e tomate ao lado.",
-      "Dica do chef: Junte a batata palha mesmo no fim para se manter estaladiça."
+      "Tempere a carne com sal e pimenta e forme 4 hambúrgueres.",
+      "Grelhe em frigideira muito quente 3 a 4 min por lado.",
+      "Coloque queijo no último minuto e tape.",
+      "Toste os pães.",
+      "Frite a batata em palitos.",
+      "Monte com alface, tomate, cebola, pickles e molhos.",
+      "Dica do chef: Não pressione o hambúrguer na frigideira."
      ],
-     "imageQuery": "Bacalhau à Brás Portuguesa",
-     "image": "/meals/lib-bacalhau-bras-19e4792f.webp",
+     "imageQuery": "Classic Cheeseburger Americana",
+     "image": "/meals/lib-hamburguer-b26ea0f0.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
      }
     },
     {
-     "id": "salmao-papillote",
+     "id": "bulgogi",
      "slot": 2,
      "meal": "Jantar",
-     "name": "Salmão en Papillote com Legumes e Arroz",
-     "original": "Saumon en Papillote",
-     "cuisine": "Francesa",
-     "description": "Salmão cozinhado ao vapor dentro de papel vegetal, com legumes, limão e ervas.",
+     "name": "Bulgogi com Arroz e Pickles",
+     "original": "불고기 (Bulgogi)",
+     "cuisine": "Coreana",
+     "description": "Carne em fatias finas marinada em soja, pera e alho, salteada e servida com arroz.",
      "servings": "4 pessoas",
-     "time": "35 min",
+     "time": "40 min",
      "difficulty": "Fácil",
      "veg": false,
      "allergens": [
-      "peixe"
+      "soja",
+      "frutos-secos"
      ],
-     "est": 4.2,
-     "imgDesc": "Salmon fillet baked in parchment paper with vegetables and lemon, served with white rice",
-     "mainCost": 13.34,
+     "est": 3.2,
+     "imgDesc": "Korean bulgogi beef with steamed rice, cucumber pickles and lettuce leaves",
+     "mainCost": 6.26,
      "ingredients": [
       {
-       "item": "Lombos de salmão",
+       "item": "Carne em fatias finas",
        "qty": "600 g",
-       "price": 22.23,
+       "price": 10.43,
        "per": "kg",
        "amount": 0.6,
-       "label": "8,89 € a embalagem de 400 g",
-       "note": "folheto: Filetes salmão sem pele pescanova 400g",
-       "promoId": "filetes-salmao-sem-pele-pescanova-400g"
+       "label": "4,17 € a embalagem de 400 g",
+       "note": "folheto: Lombos de pangasius pescanova 400g",
+       "promoId": "lombos-de-pangasius-pescanova-400g"
       },
       {
-       "item": "Courgette",
-       "qty": "2"
+       "item": "Arroz",
+       "qty": "300 g"
       },
       {
-       "item": "Cenoura",
-       "qty": "2"
+       "item": "Molho de soja",
+       "qty": "5 c. sopa"
       },
       {
-       "item": "Tomate cherry",
-       "qty": "200 g"
+       "item": "Açúcar",
+       "qty": "2 c. sopa"
       },
       {
-       "item": "Limão",
+       "item": "Alho",
+       "qty": "4 dentes"
+      },
+      {
+       "item": "Pera",
+       "qty": "1/2"
+      },
+      {
+       "item": "Óleo de sésamo",
+       "qty": "1 c. sopa"
+      },
+      {
+       "item": "Cebolinho",
+       "qty": "4"
+      },
+      {
+       "item": "Sementes de sésamo",
+       "qty": "1 c. sopa"
+      },
+      {
+       "item": "Pepino",
        "qty": "1"
       },
       {
-       "item": "Manteiga",
-       "qty": "40 g"
+       "item": "Vinagre",
+       "qty": "2 c. sopa"
       },
       {
-       "item": "Vinho branco",
-       "qty": "4 c. sopa"
-      },
-      {
-       "item": "Endro ou salsa",
-       "qty": "1 molho"
-      },
-      {
-       "item": "Arroz branco",
-       "qty": "250 g"
+       "item": "Alface",
+       "qty": "8 folhas"
       }
      ],
      "steps": [
-      "Pré-aqueça o forno a 200 ºC. Corte os legumes em tiras finas.",
-      "Em 4 folhas de papel vegetal, coloque legumes e um lombo de salmão.",
-      "Tempere com sal, pimenta, manteiga, limão e vinho branco.",
-      "Feche bem os papéis, formando um saquinho.",
-      "Asse 15 a 18 min.",
-      "Cozinhe o arroz branco e sirva com o salmão aberto na hora.",
-      "Dica do chef: Feche bem as dobras para o vapor ficar retido."
+      "Triture a pera com alho, soja, açúcar e óleo de sésamo para a marinada.",
+      "Marine as fatias finas de carne 1 hora (ou mais).",
+      "Prepare pickles: pepino em rodelas com vinagre, açúcar e sal.",
+      "Cozinhe o arroz.",
+      "Salteie a carne em frigideira muito quente, em duas vezes, 3 min.",
+      "Sirva com arroz, pickles, alface (para enrolar) e sésamo.",
+      "Dica do chef: A pera amacia a carne e equilibra o sabor."
      ],
-     "imageQuery": "Saumon en Papillote Francesa",
-     "compare": [
-      {
-       "market": "Pingo Doce",
-       "product": "Filetes salmão sem pele pescanova 400g",
-       "price": 22.23,
-       "per": "kg",
-       "total": 13.34,
-       "promoId": "filetes-salmao-sem-pele-pescanova-400g"
-      },
-      {
-       "market": "Aldi",
-       "product": "Salmão Fumado",
-       "price": 24.95,
-       "per": "kg",
-       "total": 14.97,
-       "promoId": "salmao-fumado"
-      }
-     ],
-     "image": "/meals/lib-salmao-papillote-46e970a4.webp",
+     "imageQuery": "불고기 (Bulgogi) Coreana",
+     "image": "/meals/lib-bulgogi-31bfb9d6.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
@@ -20184,195 +20178,10 @@
     }
    ],
    "check": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "result": "sem-novo"
    },
    "plan": [
-    {
-     "date": "2027-01-01",
-     "recipes": [
-      {
-       "id": "bacalhau-bras",
-       "slot": 1,
-       "meal": "Almoço",
-       "name": "Bacalhau à Brás",
-       "original": "Bacalhau à Brás",
-       "cuisine": "Portuguesa",
-       "description": "O clássico lisboeta: bacalhau desfiado, batata palha dourada e ovos cremosos, servido com azeitonas e salsa.",
-       "servings": "4 pessoas",
-       "time": "40 min",
-       "difficulty": "Média",
-       "veg": false,
-       "allergens": [
-        "peixe",
-        "ovos"
-       ],
-       "est": 4.55,
-       "imgDesc": "Bacalhau à Brás, Portuguese shredded salt cod with egg and thin straw fries, black olives and parsley, served on a white plate",
-       "mainCost": 11.99,
-       "ingredients": [
-        {
-         "item": "Bacalhau demolhado e desfiado",
-         "qty": "600 g",
-         "price": 19.99,
-         "per": "kg",
-         "amount": 0.6,
-         "label": "13,99 € a embalagem de 700 g",
-         "note": "folheto: Postas de bacalhau pascoal 700g",
-         "promoId": "postas-de-bacalhau-pascoal-700g"
-        },
-        {
-         "item": "Batata palha",
-         "qty": "200 g"
-        },
-        {
-         "item": "Ovos",
-         "qty": "6"
-        },
-        {
-         "item": "Cebola",
-         "qty": "2 grandes"
-        },
-        {
-         "item": "Alho",
-         "qty": "3 dentes"
-        },
-        {
-         "item": "Azeite",
-         "qty": "5 c. sopa"
-        },
-        {
-         "item": "Salsa picada",
-         "qty": "2 c. sopa"
-        },
-        {
-         "item": "Azeitonas pretas",
-         "qty": "12"
-        },
-        {
-         "item": "Pimenta",
-         "qty": "a gosto"
-        },
-        {
-         "item": "Salada de alface e tomate (acompanhamento)",
-         "qty": "1 prato"
-        }
-       ],
-       "steps": [
-        "Demolhe o bacalhau com antecedência (48 h, mudando a água) e desfie-o em lascas, retirando peles e espinhas.",
-        "Corte a cebola em tiras finas e o alho em lâminas.",
-        "Numa frigideira larga, aqueça o azeite em lume médio e refogue a cebola e o alho 8 a 10 min, até ficarem macios e translúcidos, sem escurecer.",
-        "Junte o bacalhau e mexa 5 min para aquecer e libertar sabor.",
-        "Bata os ovos com pimenta, junte à frigideira e mexa em lume brando 2 a 3 min, só até ficarem cremosos (devem ficar húmidos, não secos).",
-        "Retire do lume, envolva a batata palha e rectifique o sal só no fim (o bacalhau já salga).",
-        "Sirva polvilhado com salsa e azeitonas, com uma salada de alface e tomate ao lado.",
-        "Dica do chef: Junte a batata palha mesmo no fim para se manter estaladiça."
-       ],
-       "imageQuery": "Bacalhau à Brás Portuguesa",
-       "image": "/meals/lib-bacalhau-bras-19e4792f.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      },
-      {
-       "id": "salmao-papillote",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Salmão en Papillote com Legumes e Arroz",
-       "original": "Saumon en Papillote",
-       "cuisine": "Francesa",
-       "description": "Salmão cozinhado ao vapor dentro de papel vegetal, com legumes, limão e ervas.",
-       "servings": "4 pessoas",
-       "time": "35 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "peixe"
-       ],
-       "est": 4.2,
-       "imgDesc": "Salmon fillet baked in parchment paper with vegetables and lemon, served with white rice",
-       "mainCost": 13.34,
-       "ingredients": [
-        {
-         "item": "Lombos de salmão",
-         "qty": "600 g",
-         "price": 22.23,
-         "per": "kg",
-         "amount": 0.6,
-         "label": "8,89 € a embalagem de 400 g",
-         "note": "folheto: Filetes salmão sem pele pescanova 400g",
-         "promoId": "filetes-salmao-sem-pele-pescanova-400g"
-        },
-        {
-         "item": "Courgette",
-         "qty": "2"
-        },
-        {
-         "item": "Cenoura",
-         "qty": "2"
-        },
-        {
-         "item": "Tomate cherry",
-         "qty": "200 g"
-        },
-        {
-         "item": "Limão",
-         "qty": "1"
-        },
-        {
-         "item": "Manteiga",
-         "qty": "40 g"
-        },
-        {
-         "item": "Vinho branco",
-         "qty": "4 c. sopa"
-        },
-        {
-         "item": "Endro ou salsa",
-         "qty": "1 molho"
-        },
-        {
-         "item": "Arroz branco",
-         "qty": "250 g"
-        }
-       ],
-       "steps": [
-        "Pré-aqueça o forno a 200 ºC. Corte os legumes em tiras finas.",
-        "Em 4 folhas de papel vegetal, coloque legumes e um lombo de salmão.",
-        "Tempere com sal, pimenta, manteiga, limão e vinho branco.",
-        "Feche bem os papéis, formando um saquinho.",
-        "Asse 15 a 18 min.",
-        "Cozinhe o arroz branco e sirva com o salmão aberto na hora.",
-        "Dica do chef: Feche bem as dobras para o vapor ficar retido."
-       ],
-       "imageQuery": "Saumon en Papillote Francesa",
-       "compare": [
-        {
-         "market": "Pingo Doce",
-         "product": "Filetes salmão sem pele pescanova 400g",
-         "price": 22.23,
-         "per": "kg",
-         "total": 13.34,
-         "promoId": "filetes-salmao-sem-pele-pescanova-400g"
-        },
-        {
-         "market": "Aldi",
-         "product": "Salmão Fumado",
-         "price": 24.95,
-         "per": "kg",
-         "total": 14.97,
-         "promoId": "salmao-fumado"
-        }
-       ],
-       "image": "/meals/lib-salmao-papillote-46e970a4.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      }
-     ]
-    },
     {
      "date": "2027-01-02",
      "recipes": [
@@ -20654,80 +20463,86 @@
        }
       },
       {
-       "id": "calamares",
+       "id": "caldeirada",
        "slot": 2,
        "meal": "Jantar",
-       "name": "Calamares à Romana com Salada",
-       "original": "Calamares a la Romana",
-       "cuisine": "Espanhola",
-       "description": "Anéis de lula em polme leve, fritos até ficarem crocantes, com limão e maionese de alho.",
+       "name": "Caldeirada de Peixe",
+       "original": "Caldeirada",
+       "cuisine": "Portuguesa",
+       "description": "Peixe em camadas com batata, tomate e pimento, cozinhado lentamente num caldo aromático.",
        "servings": "4 pessoas",
-       "time": "35 min",
-       "difficulty": "Fácil",
+       "time": "55 min",
+       "difficulty": "Média",
        "veg": false,
        "allergens": [
-        "marisco",
-        "gluten",
-        "ovos"
+        "peixe",
+        "marisco"
        ],
-       "est": 4.9,
-       "imgDesc": "Fried calamari rings a la romana with lemon wedges, garlic mayonnaise and french fries",
-       "mainCost": 9.32,
+       "est": 5.8,
+       "imgDesc": "Portuguese fish stew caldeirada with fish steaks, potatoes, tomato and peppers in a pot, toasted bread",
+       "mainCost": 11.1,
        "ingredients": [
         {
-         "item": "Lulas em anéis",
-         "qty": "700 g",
-         "price": 13.31,
+         "item": "Peixe fresco em postas",
+         "qty": "1 kg",
+         "price": 11.1,
          "per": "kg",
-         "amount": 0.7,
-         "label": "5,99 € a embalagem de 450 g",
-         "note": "folheto: Lulas limpas 20/40 pescanova 450g",
-         "promoId": "lulas-limpas-20-40-pescanova-450g"
+         "amount": 1,
+         "label": "9,99 € a embalagem de 900 g",
+         "note": "folheto: Filetes pescada argentina pescanova 900g",
+         "promoId": "filetes-pescada-argentina-pescanova-900g"
         },
         {
-         "item": "Farinha",
-         "qty": "150 g"
+         "item": "Batata",
+         "qty": "800 g"
         },
         {
-         "item": "Ovos",
+         "item": "Cebola",
          "qty": "2"
         },
         {
-         "item": "Cerveja",
-         "qty": "100 ml"
+         "item": "Tomate maduro",
+         "qty": "4"
         },
         {
-         "item": "Óleo para fritar",
-         "qty": "500 ml"
-        },
-        {
-         "item": "Limão",
-         "qty": "2"
-        },
-        {
-         "item": "Maionese",
-         "qty": "4 c. sopa"
+         "item": "Pimento verde",
+         "qty": "1"
         },
         {
          "item": "Alho",
-         "qty": "1 dente"
+         "qty": "3 dentes"
         },
         {
-         "item": "Batata frita",
-         "qty": "600 g"
+         "item": "Louro",
+         "qty": "2 folhas"
+        },
+        {
+         "item": "Vinho branco",
+         "qty": "1 copo"
+        },
+        {
+         "item": "Azeite",
+         "qty": "5 c. sopa"
+        },
+        {
+         "item": "Coentros",
+         "qty": "1 molho"
+        },
+        {
+         "item": "Pão torrado",
+         "qty": "4 fatias"
         }
        ],
        "steps": [
-        "Seque bem os anéis de lula e tempere com sal.",
-        "Misture farinha, ovos, cerveja e uma pitada de sal para um polme espesso.",
-        "Aqueça o óleo a 180 ºC.",
-        "Passe os anéis pelo polme e frite em pequenas doses 2 a 3 min.",
-        "Escorra em papel absorvente.",
-        "Misture maionese com alho ralado e sirva com limão e batata frita.",
-        "Dica do chef: Frite em pequenas porções para o óleo não arrefecer."
+        "Numa panela larga, forre o fundo com cebola, tomate e pimento em rodelas e alho laminado.",
+        "Cubra com a batata em rodelas finas e depois o peixe em postas.",
+        "Junte louro, azeite, vinho branco, sal e um copo de água.",
+        "Tape e cozinhe em lume brando 30 a 35 min, sem mexer (só abane a panela).",
+        "Sirva sobre pão torrado e polvilhe com coentros.",
+        "Dica do chef: Nunca mexa com colher: abane a panela para não desfazer o peixe."
        ],
-       "imageQuery": "Calamares a la Romana Espanhola",
-       "image": "/meals/lib-calamares-5715a1e2.webp",
+       "imageQuery": "Caldeirada Portuguesa",
+       "image": "/meals/lib-caldeirada-50124beb.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -20739,9 +20554,101 @@
      "date": "2027-01-04",
      "recipes": [
       {
-       "id": "gyros-porco",
+       "id": "gambas-ajillo",
        "slot": 1,
        "meal": "Almoço",
+       "name": "Gambas ao Alhilho com Arroz de Tomate",
+       "original": "Gambas al Ajillo",
+       "cuisine": "Espanhola",
+       "description": "Camarões salteados em azeite com alho e piri-piri, servidos com pão para molhar.",
+       "servings": "4 pessoas",
+       "time": "25 min",
+       "difficulty": "Fácil",
+       "veg": false,
+       "allergens": [
+        "marisco"
+       ],
+       "est": 4,
+       "imgDesc": "Gambas al ajillo, garlic prawns sizzling in olive oil with chili in a clay dish, with bread",
+       "mainCost": 8.57,
+       "ingredients": [
+        {
+         "item": "Camarão",
+         "qty": "700 g",
+         "price": 12.24,
+         "per": "kg",
+         "amount": 0.7,
+         "label": "9,79 € a embalagem de 800 g",
+         "note": "folheto: Camarão vannamei 24/40 pescanova 800g",
+         "promoId": "camarao-vannamei-24-40-pescanova-800g"
+        },
+        {
+         "item": "Alho",
+         "qty": "8 dentes"
+        },
+        {
+         "item": "Azeite",
+         "qty": "8 c. sopa"
+        },
+        {
+         "item": "Piri-piri seco",
+         "qty": "2"
+        },
+        {
+         "item": "Vinho branco ou xerez",
+         "qty": "3 c. sopa"
+        },
+        {
+         "item": "Salsa",
+         "qty": "1 molho"
+        },
+        {
+         "item": "Pão rústico",
+         "qty": "8 fatias"
+        },
+        {
+         "item": "Arroz de tomate",
+         "qty": "300 g de arroz"
+        }
+       ],
+       "steps": [
+        "Descasque os camarões, deixando a cauda, e seque com papel.",
+        "Aqueça o azeite com o alho laminado e o piri-piri em lume brando 3 min, sem queimar.",
+        "Aumente o lume, junte os camarões e salteie 2 a 3 min até ficarem rosados.",
+        "Deite o vinho, deixe evaporar 30 segundos e retire do lume.",
+        "Polvilhe com salsa e sal.",
+        "Sirva com pão e arroz de tomate.",
+        "Dica do chef: Retire do lume logo que fiquem rosados: o camarão cozinha em segundos."
+       ],
+       "imageQuery": "Gambas al Ajillo Espanhola",
+       "compare": [
+        {
+         "market": "Aldi",
+         "product": "Camarão Cozido 60/80",
+         "price": 8.87,
+         "per": "kg",
+         "total": 6.21,
+         "promoId": "camarao-cozido-60-80"
+        },
+        {
+         "market": "Pingo Doce",
+         "product": "Camarão vannamei 24/40 pescanova 800g",
+         "price": 12.24,
+         "per": "kg",
+         "total": 8.57,
+         "promoId": "camarao-vannamei-24-40-pescanova-800g"
+        }
+       ],
+       "image": "/meals/lib-gambas-ajillo-cee5e421.webp",
+       "imageCredit": {
+        "name": "Imagem gerada por IA",
+        "url": ""
+       }
+      },
+      {
+       "id": "gyros-porco",
+       "slot": 2,
+       "meal": "Jantar",
        "name": "Gyros de Porco no Pão Pita",
        "original": "Γύρος (Gyros)",
        "cuisine": "Grega",
@@ -20824,104 +20731,11 @@
         "name": "Imagem gerada por IA",
         "url": ""
        }
-      },
-      {
-       "id": "almondegas",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Almôndegas em Molho de Tomate com Arroz",
-       "original": "Almôndegas",
-       "cuisine": "Portuguesa",
-       "description": "Bolinhas de carne temperadas, estufadas em molho de tomate, com arroz branco.",
-       "servings": "4 pessoas",
-       "time": "50 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "gluten",
-        "ovos"
-       ],
-       "est": 3.4,
-       "imgDesc": "Meatballs in tomato sauce served with white rice and parsley",
-       "mainCost": 7.97,
-       "ingredients": [
-        {
-         "item": "Carne picada",
-         "qty": "700 g",
-         "price": 7.97,
-         "per": "un",
-         "amount": 1,
-         "note": "folheto: Hamburgueres de salmão pescanova 4un",
-         "promoId": "hamburgueres-de-salmao-pescanova-4un"
-        },
-        {
-         "item": "Arroz branco",
-         "qty": "300 g"
-        },
-        {
-         "item": "Pão duro",
-         "qty": "2 fatias"
-        },
-        {
-         "item": "Leite",
-         "qty": "100 ml"
-        },
-        {
-         "item": "Ovo",
-         "qty": "1"
-        },
-        {
-         "item": "Cebola",
-         "qty": "2"
-        },
-        {
-         "item": "Alho",
-         "qty": "3 dentes"
-        },
-        {
-         "item": "Tomate pelado",
-         "qty": "400 g"
-        },
-        {
-         "item": "Salsa",
-         "qty": "1 molho"
-        },
-        {
-         "item": "Azeite",
-         "qty": "3 c. sopa"
-        },
-        {
-         "item": "Noz-moscada",
-         "qty": "1 pitada"
-        }
-       ],
-       "steps": [
-        "Demolhe o pão no leite e esprema.",
-        "Misture carne, pão, ovo, metade da cebola ralada, alho, salsa, sal, pimenta e noz-moscada.",
-        "Forme bolinhas do tamanho de uma noz.",
-        "Refogue o resto da cebola, junte o tomate pelado e cozinhe 10 min.",
-        "Junte as almôndegas ao molho e cozinhe tapadas em lume brando 20 min.",
-        "Sirva com arroz branco cozido (18 min).",
-        "Dica do chef: Molhe as mãos para modelar as bolinhas sem que se colem."
-       ],
-       "imageQuery": "Almôndegas Portuguesa",
-       "image": "/meals/lib-almondegas-e55e1b5f.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
       }
      ]
     }
    ],
    "hist": [
-    {
-     "date": "2026-12-18",
-     "ids": [
-      "bulgogi",
-      "teriyaki-salmao"
-     ]
-    },
     {
      "date": "2026-12-19",
      "ids": [
@@ -21011,6 +20825,13 @@
      "ids": [
       "bacalhau-bras",
       "salmao-papillote"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "ids": [
+      "hamburguer",
+      "bulgogi"
      ]
     }
    ],
@@ -21711,9 +21532,9 @@
     }
    ],
    "check": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "result": "sem-folheto",
-    "note": "candidatos: antevisao-folheto-lidl-saldos-50-em-artigos-selecionados-de-4-a-24-janeiro-319473 | só 0 produtos legíveis (mínimo 2)"
+    "note": "candidatos: antevisao-folheto-lidl-promocoes-de-4-a-10-janeiro-edicao-digital-319468 | só 0 produtos legíveis (mínimo 2)"
    },
    "plan": [],
    "hist": [
@@ -21834,81 +21655,65 @@
    ],
    "recipes": [
     {
-     "id": "pad-thai",
+     "id": "curry-verde",
      "slot": 1,
      "meal": "Almoço",
-     "name": "Pad Thai de Camarão",
-     "original": "ผัดไทย (Pad Thai)",
+     "name": "Curry Verde de Frango",
+     "original": "แกงเขียวหวานไก่ (Gaeng Keow Wan)",
      "cuisine": "Tailandesa",
-     "description": "Noodles de arroz salteados com camarão, ovo, rebentos de soja e amendoim.",
+     "description": "Frango em leite de coco e pasta de caril verde, com legumes e arroz jasmim.",
      "servings": "4 pessoas",
-     "time": "35 min",
-     "difficulty": "Média",
+     "time": "40 min",
+     "difficulty": "Fácil",
      "veg": false,
      "allergens": [
-      "marisco",
-      "ovos",
-      "frutos-secos",
-      "soja",
       "peixe"
      ],
-     "est": 4.9,
-     "imgDesc": "Shrimp pad thai with rice noodles, egg, bean sprouts, crushed peanuts and lime",
-     "mainCost": 4.43,
+     "est": 5.9,
+     "imgDesc": "Thai green chicken curry with vegetables and jasmine rice and basil",
+     "mainCost": 4.89,
      "ingredients": [
       {
-       "item": "Camarão",
-       "qty": "500 g",
-       "price": 8.87,
+       "item": "Frango em tiras",
+       "qty": "700 g",
+       "price": 6.99,
        "per": "kg",
-       "amount": 0.5,
-       "label": "3,99 € (450 g embalagem)",
-       "note": "folheto: Camarão Cozido 60/80",
-       "promoId": "camarao-cozido-60-80"
+       "amount": 0.7,
+       "label": "6,99 € (kg )",
+       "note": "folheto: Espetada de Frango Temperada",
+       "promoId": "espetada-de-frango-temperada"
       },
       {
-       "item": "Noodles de arroz",
-       "qty": "250 g"
+       "item": "Arroz jasmim",
+       "qty": "300 g"
       },
       {
-       "item": "Ovos",
-       "qty": "2"
+       "item": "Leite de coco",
+       "qty": "400 ml"
       },
       {
-       "item": "Rebentos de soja",
-       "qty": "150 g"
+       "item": "Pasta de caril verde",
+       "qty": "3 c. sopa"
       },
       {
-       "item": "Cebolinho",
-       "qty": "4"
+       "item": "Beringela ou courgette",
+       "qty": "300 g"
       },
       {
-       "item": "Alho",
-       "qty": "2 dentes"
+       "item": "Pimento",
+       "qty": "1"
       },
       {
        "item": "Molho de peixe",
-       "qty": "2 c. sopa"
-      },
-      {
-       "item": "Molho de soja",
        "qty": "1 c. sopa"
       },
       {
        "item": "Açúcar",
-       "qty": "1 c. sopa"
+       "qty": "1 c. chá"
       },
       {
-       "item": "Tamarindo ou lima",
-       "qty": "2 c. sopa"
-      },
-      {
-       "item": "Amendoim torrado",
-       "qty": "50 g"
-      },
-      {
-       "item": "Óleo",
-       "qty": "3 c. sopa"
+       "item": "Manjericão",
+       "qty": "1 molho"
       },
       {
        "item": "Lima",
@@ -21916,84 +21721,58 @@
       }
      ],
      "steps": [
-      "Demolhe os noodles em água morna 20 min e escorra.",
-      "Misture o molho: peixe, soja, açúcar e tamarindo.",
-      "Salteie o alho e os camarões em óleo bem quente 2 min; reserve.",
-      "Junte os noodles e o molho e salteie 3 min.",
-      "Faça um canto, mexa os ovos, misture tudo.",
-      "Junte rebentos, cebolinho e camarão; sirva com amendoim e lima.",
-      "Dica do chef: Frite em lume muito forte e em pequenas quantidades."
+      "Frite a pasta de caril em 3 colheres de leite de coco espesso 2 min.",
+      "Junte o frango e cozinhe 4 min.",
+      "Adicione o restante leite de coco e 100 ml de água.",
+      "Junte os legumes e cozinhe 12 min.",
+      "Tempere com molho de peixe, açúcar e lima.",
+      "Sirva com arroz jasmim e manjericão.",
+      "Dica do chef: Ajuste o picante com mais ou menos pasta de caril."
      ],
-     "imageQuery": "ผัดไทย (Pad Thai) Tailandesa",
-     "compare": [
-      {
-       "market": "Aldi",
-       "product": "Camarão Cozido 60/80",
-       "price": 8.87,
-       "per": "kg",
-       "total": 4.43,
-       "promoId": "camarao-cozido-60-80"
-      },
-      {
-       "market": "Pingo Doce",
-       "product": "Camarão vannamei 24/40 pescanova 800g",
-       "price": 12.24,
-       "per": "kg",
-       "total": 6.12,
-       "promoId": "camarao-vannamei-24-40-pescanova-800g"
-      }
-     ],
-     "image": "/meals/lib-pad-thai-072caa11.webp",
+     "imageQuery": "แกงเขียวหวานไก่ (Gaeng Keow Wan) Tailandesa",
+     "image": "/meals/lib-curry-verde-d25efa8f.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
      }
     },
     {
-     "id": "paella",
+     "id": "arroz-pato",
      "slot": 2,
      "meal": "Jantar",
-     "name": "Paella de Frango e Legumes",
-     "original": "Paella Valenciana",
-     "cuisine": "Espanhola",
-     "description": "Arroz seco e soltinho com açafrão, frango, feijão-verde e pimento.",
+     "name": "Arroz de Pato",
+     "original": "Arroz de Pato",
+     "cuisine": "Portuguesa",
+     "description": "Arroz cozido no caldo do pato, com carne desfiada e chouriço, gratinado no forno.",
      "servings": "4 pessoas",
-     "time": "1h",
+     "time": "1h 15min",
      "difficulty": "Média",
      "veg": false,
      "allergens": [],
-     "est": 6.15,
-     "imgDesc": "Chicken paella with saffron rice, green beans and red pepper in a wide paella pan",
-     "mainCost": 6.29,
+     "est": 3.9,
+     "imgDesc": "Portuguese duck rice arroz de pato, baked with shredded duck, sliced chouriço and orange slices in a clay dish",
+     "mainCost": 14.97,
      "ingredients": [
       {
-       "item": "Frango aos pedaços",
-       "qty": "900 g",
-       "price": 6.99,
+       "item": "Pato",
+       "qty": "1,5 kg",
+       "price": 9.98,
        "per": "kg",
-       "amount": 0.9,
-       "label": "6,99 € (kg )",
-       "note": "folheto: Espetada de Frango Temperada",
-       "promoId": "espetada-de-frango-temperada"
+       "amount": 1.5,
+       "label": "3,99 € (400 g embalagem)",
+       "note": "folheto: Pato Desfiado com Bacon e Chouriço",
+       "promoId": "pato-desfiado-com-bacon-e-chourico"
       },
       {
-       "item": "Arroz bomba ou redondo",
-       "qty": "350 g"
+       "item": "Arroz agulha",
+       "qty": "300 g"
       },
       {
-       "item": "Caldo de galinha",
-       "qty": "1 l"
+       "item": "Chouriço de carne",
+       "qty": "150 g"
       },
       {
-       "item": "Pimento vermelho",
-       "qty": "1"
-      },
-      {
-       "item": "Feijão-verde",
-       "qty": "200 g"
-      },
-      {
-       "item": "Tomate",
+       "item": "Cebola",
        "qty": "2"
       },
       {
@@ -22001,33 +21780,33 @@
        "qty": "3 dentes"
       },
       {
-       "item": "Açafrão ou cúrcuma",
-       "qty": "1 pitada"
+       "item": "Louro",
+       "qty": "2 folhas"
       },
       {
-       "item": "Paprika doce",
-       "qty": "1 c. chá"
+       "item": "Vinho branco",
+       "qty": "1 copo"
       },
       {
        "item": "Azeite",
-       "qty": "5 c. sopa"
+       "qty": "4 c. sopa"
       },
       {
-       "item": "Limão",
+       "item": "Laranja (casca e gomos)",
        "qty": "1"
       }
      ],
      "steps": [
-      "Doure o frango temperado em azeite numa paellera ou frigideira larga, 10 min; reserve.",
-      "Refogue pimento, feijão-verde, alho e tomate ralado 8 min.",
-      "Junte paprika e arroz; mexa 1 min.",
-      "Adicione o caldo quente com açafrão e regresse o frango.",
-      "Cozinhe 18 min sem mexer, em lume médio.",
-      "Deixe repousar 5 min tapado com pano e sirva com limão.",
-      "Dica do chef: Não mexa depois de juntar o caldo: forma-se o socarrat (crosta) no fundo."
+      "Cozinhe o pato em água com cebola, louro e sal 45 min; escorra, retire a carne e desfie, guardando o caldo.",
+      "Refogue cebola, alho e metade do chouriço em azeite 10 min; junte o vinho branco.",
+      "Adicione o arroz e 3 medidas do caldo quente.",
+      "Cozinhe 12 min e junte a carne desfiada.",
+      "Transfira para uma travessa, cubra com o restante chouriço em rodelas e leve ao forno a 220 ºC 10 min.",
+      "Sirva com gomos de laranja.",
+      "Dica do chef: Guarde o caldo do pato: é o segredo do sabor do arroz."
      ],
-     "imageQuery": "Paella Valenciana Espanhola",
-     "image": "/meals/lib-paella-51ff64b7.webp",
+     "imageQuery": "Arroz de Pato Portuguesa",
+     "image": "/meals/lib-arroz-pato-1c64bf09.webp",
      "imageCredit": {
       "name": "Imagem gerada por IA",
       "url": ""
@@ -22209,6 +21988,14 @@
      "price": 5.38,
      "per": "kg",
      "label": "2,69 € (500 g embalagem)",
+     "note": "folheto oficial"
+    },
+    {
+     "id": "barrinhas-de-pescada",
+     "name": "Barrinhas de Pescada",
+     "price": 5.66,
+     "per": "kg",
+     "label": "6,79 € (1.2 kg embalagem)",
      "note": "folheto oficial"
     },
     {
@@ -22690,93 +22477,85 @@
      "per": "kg",
      "label": "2,95 € (750 g unidade)",
      "note": "folheto oficial"
+    },
+    {
+     "id": "estacao-de-temperatura",
+     "name": "Estação de Temperatura",
+     "price": 9.99,
+     "per": "un",
+     "label": "unidade",
+     "note": "folheto oficial"
     }
    ],
    "check": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "result": "sem-novo"
    },
    "readVersion": 3,
    "plan": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "recipes": [
       {
-       "id": "pad-thai",
+       "id": "curry-verde",
        "slot": 1,
        "meal": "Almoço",
-       "name": "Pad Thai de Camarão",
-       "original": "ผัดไทย (Pad Thai)",
+       "name": "Curry Verde de Frango",
+       "original": "แกงเขียวหวานไก่ (Gaeng Keow Wan)",
        "cuisine": "Tailandesa",
-       "description": "Noodles de arroz salteados com camarão, ovo, rebentos de soja e amendoim.",
+       "description": "Frango em leite de coco e pasta de caril verde, com legumes e arroz jasmim.",
        "servings": "4 pessoas",
-       "time": "35 min",
-       "difficulty": "Média",
+       "time": "40 min",
+       "difficulty": "Fácil",
        "veg": false,
        "allergens": [
-        "marisco",
-        "ovos",
-        "frutos-secos",
-        "soja",
         "peixe"
        ],
-       "est": 4.9,
-       "imgDesc": "Shrimp pad thai with rice noodles, egg, bean sprouts, crushed peanuts and lime",
-       "mainCost": 4.43,
+       "est": 5.9,
+       "imgDesc": "Thai green chicken curry with vegetables and jasmine rice and basil",
+       "mainCost": 4.89,
        "ingredients": [
         {
-         "item": "Camarão",
-         "qty": "500 g",
-         "price": 8.87,
+         "item": "Frango em tiras",
+         "qty": "700 g",
+         "price": 6.99,
          "per": "kg",
-         "amount": 0.5,
-         "label": "3,99 € (450 g embalagem)",
-         "note": "folheto: Camarão Cozido 60/80",
-         "promoId": "camarao-cozido-60-80"
+         "amount": 0.7,
+         "label": "6,99 € (kg )",
+         "note": "folheto: Espetada de Frango Temperada",
+         "promoId": "espetada-de-frango-temperada"
         },
         {
-         "item": "Noodles de arroz",
-         "qty": "250 g"
+         "item": "Arroz jasmim",
+         "qty": "300 g"
         },
         {
-         "item": "Ovos",
-         "qty": "2"
+         "item": "Leite de coco",
+         "qty": "400 ml"
         },
         {
-         "item": "Rebentos de soja",
-         "qty": "150 g"
+         "item": "Pasta de caril verde",
+         "qty": "3 c. sopa"
         },
         {
-         "item": "Cebolinho",
-         "qty": "4"
+         "item": "Beringela ou courgette",
+         "qty": "300 g"
         },
         {
-         "item": "Alho",
-         "qty": "2 dentes"
+         "item": "Pimento",
+         "qty": "1"
         },
         {
          "item": "Molho de peixe",
-         "qty": "2 c. sopa"
-        },
-        {
-         "item": "Molho de soja",
          "qty": "1 c. sopa"
         },
         {
          "item": "Açúcar",
-         "qty": "1 c. sopa"
+         "qty": "1 c. chá"
         },
         {
-         "item": "Tamarindo ou lima",
-         "qty": "2 c. sopa"
-        },
-        {
-         "item": "Amendoim torrado",
-         "qty": "50 g"
-        },
-        {
-         "item": "Óleo",
-         "qty": "3 c. sopa"
+         "item": "Manjericão",
+         "qty": "1 molho"
         },
         {
          "item": "Lima",
@@ -22784,84 +22563,58 @@
         }
        ],
        "steps": [
-        "Demolhe os noodles em água morna 20 min e escorra.",
-        "Misture o molho: peixe, soja, açúcar e tamarindo.",
-        "Salteie o alho e os camarões em óleo bem quente 2 min; reserve.",
-        "Junte os noodles e o molho e salteie 3 min.",
-        "Faça um canto, mexa os ovos, misture tudo.",
-        "Junte rebentos, cebolinho e camarão; sirva com amendoim e lima.",
-        "Dica do chef: Frite em lume muito forte e em pequenas quantidades."
+        "Frite a pasta de caril em 3 colheres de leite de coco espesso 2 min.",
+        "Junte o frango e cozinhe 4 min.",
+        "Adicione o restante leite de coco e 100 ml de água.",
+        "Junte os legumes e cozinhe 12 min.",
+        "Tempere com molho de peixe, açúcar e lima.",
+        "Sirva com arroz jasmim e manjericão.",
+        "Dica do chef: Ajuste o picante com mais ou menos pasta de caril."
        ],
-       "imageQuery": "ผัดไทย (Pad Thai) Tailandesa",
-       "compare": [
-        {
-         "market": "Aldi",
-         "product": "Camarão Cozido 60/80",
-         "price": 8.87,
-         "per": "kg",
-         "total": 4.43,
-         "promoId": "camarao-cozido-60-80"
-        },
-        {
-         "market": "Pingo Doce",
-         "product": "Camarão vannamei 24/40 pescanova 800g",
-         "price": 12.24,
-         "per": "kg",
-         "total": 6.12,
-         "promoId": "camarao-vannamei-24-40-pescanova-800g"
-        }
-       ],
-       "image": "/meals/lib-pad-thai-072caa11.webp",
+       "imageQuery": "แกงเขียวหวานไก่ (Gaeng Keow Wan) Tailandesa",
+       "image": "/meals/lib-curry-verde-d25efa8f.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
        }
       },
       {
-       "id": "paella",
+       "id": "arroz-pato",
        "slot": 2,
        "meal": "Jantar",
-       "name": "Paella de Frango e Legumes",
-       "original": "Paella Valenciana",
-       "cuisine": "Espanhola",
-       "description": "Arroz seco e soltinho com açafrão, frango, feijão-verde e pimento.",
+       "name": "Arroz de Pato",
+       "original": "Arroz de Pato",
+       "cuisine": "Portuguesa",
+       "description": "Arroz cozido no caldo do pato, com carne desfiada e chouriço, gratinado no forno.",
        "servings": "4 pessoas",
-       "time": "1h",
+       "time": "1h 15min",
        "difficulty": "Média",
        "veg": false,
        "allergens": [],
-       "est": 6.15,
-       "imgDesc": "Chicken paella with saffron rice, green beans and red pepper in a wide paella pan",
-       "mainCost": 6.29,
+       "est": 3.9,
+       "imgDesc": "Portuguese duck rice arroz de pato, baked with shredded duck, sliced chouriço and orange slices in a clay dish",
+       "mainCost": 14.97,
        "ingredients": [
         {
-         "item": "Frango aos pedaços",
-         "qty": "900 g",
-         "price": 6.99,
+         "item": "Pato",
+         "qty": "1,5 kg",
+         "price": 9.98,
          "per": "kg",
-         "amount": 0.9,
-         "label": "6,99 € (kg )",
-         "note": "folheto: Espetada de Frango Temperada",
-         "promoId": "espetada-de-frango-temperada"
+         "amount": 1.5,
+         "label": "3,99 € (400 g embalagem)",
+         "note": "folheto: Pato Desfiado com Bacon e Chouriço",
+         "promoId": "pato-desfiado-com-bacon-e-chourico"
         },
         {
-         "item": "Arroz bomba ou redondo",
-         "qty": "350 g"
+         "item": "Arroz agulha",
+         "qty": "300 g"
         },
         {
-         "item": "Caldo de galinha",
-         "qty": "1 l"
+         "item": "Chouriço de carne",
+         "qty": "150 g"
         },
         {
-         "item": "Pimento vermelho",
-         "qty": "1"
-        },
-        {
-         "item": "Feijão-verde",
-         "qty": "200 g"
-        },
-        {
-         "item": "Tomate",
+         "item": "Cebola",
          "qty": "2"
         },
         {
@@ -22869,205 +22622,33 @@
          "qty": "3 dentes"
         },
         {
-         "item": "Açafrão ou cúrcuma",
-         "qty": "1 pitada"
+         "item": "Louro",
+         "qty": "2 folhas"
         },
         {
-         "item": "Paprika doce",
-         "qty": "1 c. chá"
+         "item": "Vinho branco",
+         "qty": "1 copo"
         },
         {
          "item": "Azeite",
-         "qty": "5 c. sopa"
-        },
-        {
-         "item": "Limão",
-         "qty": "1"
-        }
-       ],
-       "steps": [
-        "Doure o frango temperado em azeite numa paellera ou frigideira larga, 10 min; reserve.",
-        "Refogue pimento, feijão-verde, alho e tomate ralado 8 min.",
-        "Junte paprika e arroz; mexa 1 min.",
-        "Adicione o caldo quente com açafrão e regresse o frango.",
-        "Cozinhe 18 min sem mexer, em lume médio.",
-        "Deixe repousar 5 min tapado com pano e sirva com limão.",
-        "Dica do chef: Não mexa depois de juntar o caldo: forma-se o socarrat (crosta) no fundo."
-       ],
-       "imageQuery": "Paella Valenciana Espanhola",
-       "image": "/meals/lib-paella-51ff64b7.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      }
-     ]
-    },
-    {
-     "date": "2027-01-02",
-     "recipes": [
-      {
-       "id": "kafta",
-       "slot": 1,
-       "meal": "Almoço",
-       "name": "Kafta de Carne com Hummus e Pão",
-       "original": "كفتة (Kafta)",
-       "cuisine": "Libanesa",
-       "description": "Espetos de carne picada com salsa e especiarias, servidos com hummus e salada.",
-       "servings": "4 pessoas",
-       "time": "35 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "gluten",
-        "frutos-secos"
-       ],
-       "est": 4.95,
-       "imgDesc": "Lebanese kafta meat skewers with hummus, pita bread and tomato cucumber salad",
-       "mainCost": 5.59,
-       "ingredients": [
-        {
-         "item": "Carne picada",
-         "qty": "700 g",
-         "price": 7.99,
-         "per": "kg",
-         "amount": 0.7,
-         "label": "7,99 € (1 kg embalagem)",
-         "note": "folheto: Preparado de Carne Picada Mista",
-         "promoId": "preparado-de-carne-picada-mista"
-        },
-        {
-         "item": "Salsa",
-         "qty": "1 molho"
-        },
-        {
-         "item": "Cebola",
-         "qty": "1"
-        },
-        {
-         "item": "Canela",
-         "qty": "1/2 c. chá"
-        },
-        {
-         "item": "Pimenta da Jamaica ou noz-moscada",
-         "qty": "1/2 c. chá"
-        },
-        {
-         "item": "Hummus",
-         "qty": "200 g"
-        },
-        {
-         "item": "Pão pita",
-         "qty": "4"
-        },
-        {
-         "item": "Tomate",
-         "qty": "2"
-        },
-        {
-         "item": "Pepino",
-         "qty": "1"
-        },
-        {
-         "item": "Hortelã",
-         "qty": "algumas folhas"
-        }
-       ],
-       "steps": [
-        "Misture a carne com cebola ralada, salsa picada, especiarias, sal e pimenta.",
-        "Divida em 8 e molde em volta de espetos.",
-        "Grelhe 8 a 10 min, virando.",
-        "Aqueça o pão.",
-        "Prepare a salada de tomate, pepino e hortelã.",
-        "Sirva com hummus.",
-        "Dica do chef: Molhe as mãos para moldar a kafta sem se colar."
-       ],
-       "imageQuery": "كفتة (Kafta) Libanesa",
-       "image": "/meals/lib-kafta-5b093897.webp",
-       "imageCredit": {
-        "name": "Imagem gerada por IA",
-        "url": ""
-       }
-      },
-      {
-       "id": "frango-parmegiana",
-       "slot": 2,
-       "meal": "Jantar",
-       "name": "Frango à Parmegiana com Esparguete",
-       "original": "Pollo alla Parmigiana",
-       "cuisine": "Italiana",
-       "description": "Peito de frango panado, coberto de molho de tomate e queijo derretido.",
-       "servings": "4 pessoas",
-       "time": "50 min",
-       "difficulty": "Fácil",
-       "veg": false,
-       "allergens": [
-        "gluten",
-        "ovos",
-        "lactose"
-       ],
-       "est": 5.1,
-       "imgDesc": "Chicken parmigiana, breaded chicken breast with tomato sauce and melted mozzarella, with spaghetti",
-       "mainCost": 4.89,
-       "ingredients": [
-        {
-         "item": "Peito de frango",
-         "qty": "700 g",
-         "price": 6.99,
-         "per": "kg",
-         "amount": 0.7,
-         "label": "6,99 € (kg )",
-         "note": "folheto: Espetada de Frango Temperada",
-         "promoId": "espetada-de-frango-temperada"
-        },
-        {
-         "item": "Esparguete",
-         "qty": "350 g"
-        },
-        {
-         "item": "Pão ralado",
-         "qty": "120 g"
-        },
-        {
-         "item": "Ovos",
-         "qty": "2"
-        },
-        {
-         "item": "Farinha",
          "qty": "4 c. sopa"
         },
         {
-         "item": "Molho de tomate",
-         "qty": "400 g"
-        },
-        {
-         "item": "Mozzarella",
-         "qty": "200 g"
-        },
-        {
-         "item": "Parmesão",
-         "qty": "40 g"
-        },
-        {
-         "item": "Azeite",
-         "qty": "5 c. sopa"
-        },
-        {
-         "item": "Manjericão",
-         "qty": "algumas folhas"
+         "item": "Laranja (casca e gomos)",
+         "qty": "1"
         }
        ],
        "steps": [
-        "Corte o frango em bifes finos e bata levemente com um martelo.",
-        "Passe por farinha, ovo batido e pão ralado com parmesão.",
-        "Frite em azeite 3 min de cada lado, até dourar.",
-        "Pré-aqueça o forno a 200 ºC. Disponha os bifes num tabuleiro, cubra com molho de tomate e mozzarella.",
-        "Gratine 12 a 15 min.",
-        "Cozinhe o esparguete al dente e sirva com o frango e manjericão.",
-        "Dica do chef: Pressione bem o pão ralado para que fique colado."
+        "Cozinhe o pato em água com cebola, louro e sal 45 min; escorra, retire a carne e desfie, guardando o caldo.",
+        "Refogue cebola, alho e metade do chouriço em azeite 10 min; junte o vinho branco.",
+        "Adicione o arroz e 3 medidas do caldo quente.",
+        "Cozinhe 12 min e junte a carne desfiada.",
+        "Transfira para uma travessa, cubra com o restante chouriço em rodelas e leve ao forno a 220 ºC 10 min.",
+        "Sirva com gomos de laranja.",
+        "Dica do chef: Guarde o caldo do pato: é o segredo do sabor do arroz."
        ],
-       "imageQuery": "Pollo alla Parmigiana Italiana",
-       "image": "/meals/lib-frango-parmegiana-cec0b18c.webp",
+       "imageQuery": "Arroz de Pato Portuguesa",
+       "image": "/meals/lib-arroz-pato-1c64bf09.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -23162,87 +22743,92 @@
        }
       },
       {
-       "id": "almondegas",
+       "id": "lasanha",
        "slot": 2,
        "meal": "Jantar",
-       "name": "Almôndegas em Molho de Tomate com Arroz",
-       "original": "Almôndegas",
-       "cuisine": "Portuguesa",
-       "description": "Bolinhas de carne temperadas, estufadas em molho de tomate, com arroz branco.",
+       "name": "Lasanha de Carne",
+       "original": "Lasagne alla Bolognese",
+       "cuisine": "Italiana",
+       "description": "Camadas de massa, ragù e bechamel gratinadas até ficarem douradas.",
        "servings": "4 pessoas",
-       "time": "50 min",
-       "difficulty": "Fácil",
+       "time": "1h 30min",
+       "difficulty": "Média",
        "veg": false,
        "allergens": [
         "gluten",
+        "lactose",
         "ovos"
        ],
-       "est": 3.4,
-       "imgDesc": "Meatballs in tomato sauce served with white rice and parsley",
-       "mainCost": 5.59,
+       "est": 5.25,
+       "imgDesc": "Slice of baked meat lasagna with melted cheese and béchamel on a plate with green salad",
+       "mainCost": 4.79,
        "ingredients": [
         {
          "item": "Carne picada",
-         "qty": "700 g",
+         "qty": "600 g",
          "price": 7.99,
          "per": "kg",
-         "amount": 0.7,
+         "amount": 0.6,
          "label": "7,99 € (1 kg embalagem)",
          "note": "folheto: Preparado de Carne Picada Mista",
          "promoId": "preparado-de-carne-picada-mista"
         },
         {
-         "item": "Arroz branco",
-         "qty": "300 g"
-        },
-        {
-         "item": "Pão duro",
-         "qty": "2 fatias"
-        },
-        {
-         "item": "Leite",
-         "qty": "100 ml"
-        },
-        {
-         "item": "Ovo",
-         "qty": "1"
-        },
-        {
-         "item": "Cebola",
-         "qty": "2"
-        },
-        {
-         "item": "Alho",
-         "qty": "3 dentes"
+         "item": "Folhas de lasanha",
+         "qty": "250 g"
         },
         {
          "item": "Tomate pelado",
          "qty": "400 g"
         },
         {
-         "item": "Salsa",
-         "qty": "1 molho"
+         "item": "Cebola",
+         "qty": "1"
+        },
+        {
+         "item": "Alho",
+         "qty": "2 dentes"
+        },
+        {
+         "item": "Leite",
+         "qty": "700 ml"
+        },
+        {
+         "item": "Manteiga",
+         "qty": "50 g"
+        },
+        {
+         "item": "Farinha",
+         "qty": "50 g"
+        },
+        {
+         "item": "Queijo ralado",
+         "qty": "150 g"
+        },
+        {
+         "item": "Noz-moscada",
+         "qty": "1 pitada"
         },
         {
          "item": "Azeite",
          "qty": "3 c. sopa"
         },
         {
-         "item": "Noz-moscada",
-         "qty": "1 pitada"
+         "item": "Salada verde",
+         "qty": "1 prato"
         }
        ],
        "steps": [
-        "Demolhe o pão no leite e esprema.",
-        "Misture carne, pão, ovo, metade da cebola ralada, alho, salsa, sal, pimenta e noz-moscada.",
-        "Forme bolinhas do tamanho de uma noz.",
-        "Refogue o resto da cebola, junte o tomate pelado e cozinhe 10 min.",
-        "Junte as almôndegas ao molho e cozinhe tapadas em lume brando 20 min.",
-        "Sirva com arroz branco cozido (18 min).",
-        "Dica do chef: Molhe as mãos para modelar as bolinhas sem que se colem."
+        "Refogue cebola e alho; junte a carne e doure 8 min; adicione o tomate e cozinhe 25 min.",
+        "Faça o bechamel: derreta a manteiga, junte a farinha, mexa 1 min, adicione o leite em fio, mexendo, até engrossar (8 min). Tempere com noz-moscada.",
+        "Pré-aqueça o forno a 180 ºC.",
+        "Numa travessa, alterne camadas de ragù, massa e bechamel; termine com bechamel e queijo.",
+        "Leve ao forno 35 a 40 min até dourar.",
+        "Deixe repousar 10 min antes de cortar e sirva com salada.",
+        "Dica do chef: O repouso final evita que a lasanha se desfaça."
        ],
-       "imageQuery": "Almôndegas Portuguesa",
-       "image": "/meals/lib-almondegas-e55e1b5f.webp",
+       "imageQuery": "Lasagne alla Bolognese Italiana",
+       "image": "/meals/lib-lasanha-8ea6a046.webp",
        "imageCredit": {
         "name": "Imagem gerada por IA",
         "url": ""
@@ -23252,13 +22838,6 @@
     }
    ],
    "hist": [
-    {
-     "date": "2026-12-19",
-     "ids": [
-      "almondegas",
-      "teriyaki-salmao"
-     ]
-    },
     {
      "date": "2026-12-20",
      "ids": [
@@ -23348,6 +22927,13 @@
      "ids": [
       "pad-thai",
       "paella"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "ids": [
+      "curry-verde",
+      "arroz-pato"
      ]
     }
    ],
@@ -23777,9 +23363,9 @@
     }
    ],
    "check": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "result": "sem-folheto",
-    "note": "candidatos: antevisao-folheto-intermarche-contact-promocoes-de-26-a-21-dezembro-ate-35-em-cartao-319397 | antevisao-folheto-intermarche-mini-promocoes-de-26-a-31-dezembro-319428 | só 0 produtos legíveis (mínimo 2)"
+    "note": "candidatos: antevisao-folheto-intermarche-contact-promocoes-de-2-a-13-janeiro-319486 | antevisao-folheto-intermarche-de-2-a-13-janeiro-ganhe-20-em-cartao-nas-marcas-proprias-319479 | antevisao-folheto-intermarche-aquecedores-e-acessorios-para-o-inverno-de-2-a-13-janeiro-319487 | só 0 produtos legíve"
    },
    "plan": [],
    "hist": [
@@ -24206,108 +23792,122 @@
    }
   },
   {
-   "id": "tortilha",
-   "name": "Tortilha Espanhola com Salada",
-   "cuisine": "Espanhola",
-   "original": "Tortilla de Patatas",
+   "id": "teriyaki-salmao",
+   "name": "Salmão Teriyaki com Arroz",
+   "cuisine": "Japonesa",
+   "original": "鮭の照り焼き (Sake no Teriyaki)",
    "rows": [
     {
-     "market": "Aldi",
-     "product": "Ovos do Solo Classe M",
-     "price": 2.79,
-     "per": "un",
-     "total": 2.79,
-     "promoId": "ovos-do-solo-classe-m"
+     "market": "Pingo Doce",
+     "product": "Filetes salmão sem pele pescanova 400g",
+     "price": 22.23,
+     "per": "kg",
+     "total": 13.34,
+     "promoId": "filetes-salmao-sem-pele-pescanova-400g"
     },
     {
-     "market": "Pingo Doce",
-     "product": "Ovos m/l ar livre matinados 12un",
-     "price": 3.99,
-     "per": "un",
-     "total": 3.99,
-     "promoId": "ovos-m-l-ar-livre-matinados-12un"
+     "market": "Aldi",
+     "product": "Salmão Fumado",
+     "price": 24.95,
+     "per": "kg",
+     "total": 14.97,
+     "promoId": "salmao-fumado"
     }
    ],
-   "market": "Aldi",
+   "market": "Pingo Doce",
    "recipe": {
-    "id": "tortilha",
+    "id": "teriyaki-salmao",
     "slot": 2,
     "meal": "Jantar",
-    "name": "Tortilha Espanhola com Salada",
-    "original": "Tortilla de Patatas",
-    "cuisine": "Espanhola",
-    "description": "Omelete grossa de batata e cebola, macia por dentro e dourada por fora.",
+    "name": "Salmão Teriyaki com Arroz",
+    "original": "鮭の照り焼き (Sake no Teriyaki)",
+    "cuisine": "Japonesa",
+    "description": "Salmão glaceado em molho teriyaki, com arroz japonês e legumes ao vapor.",
     "servings": "4 pessoas",
-    "time": "40 min",
-    "difficulty": "Média",
-    "veg": true,
+    "time": "30 min",
+    "difficulty": "Fácil",
+    "veg": false,
     "allergens": [
-     "ovos"
+     "peixe",
+     "soja",
+     "gluten"
     ],
-    "est": 3,
-    "imgDesc": "Spanish potato omelette tortilla española cut into wedges with a tomato salad and bread",
-    "mainCost": 2.79,
+    "est": 2.8,
+    "imgDesc": "Teriyaki glazed salmon fillet with sushi rice, broccoli and sesame seeds",
+    "mainCost": 13.34,
     "ingredients": [
      {
-      "item": "Ovos",
-      "qty": "8",
-      "price": 2.79,
-      "per": "un",
-      "amount": 1,
-      "label": "Pack de 12",
-      "note": "folheto: Ovos do Solo Classe M",
-      "promoId": "ovos-do-solo-classe-m"
+      "item": "Lombos de salmão",
+      "qty": "600 g",
+      "price": 22.23,
+      "per": "kg",
+      "amount": 0.6,
+      "label": "8,89 € a embalagem de 400 g",
+      "note": "folheto: Filetes salmão sem pele pescanova 400g",
+      "promoId": "filetes-salmao-sem-pele-pescanova-400g"
      },
      {
-      "item": "Batata",
-      "qty": "700 g"
+      "item": "Arroz de sushi",
+      "qty": "300 g"
      },
      {
-      "item": "Cebola",
-      "qty": "1"
+      "item": "Molho de soja",
+      "qty": "4 c. sopa"
      },
      {
-      "item": "Azeite",
-      "qty": "150 ml"
+      "item": "Mirin ou vinho branco",
+      "qty": "3 c. sopa"
      },
      {
-      "item": "Salada de tomate e alface",
-      "qty": "1 prato"
+      "item": "Açúcar",
+      "qty": "1 c. sopa"
      },
      {
-      "item": "Pão",
-      "qty": "4 fatias"
+      "item": "Gengibre",
+      "qty": "1 c. chá"
+     },
+     {
+      "item": "Brócolos",
+      "qty": "300 g"
+     },
+     {
+      "item": "Sementes de sésamo",
+      "qty": "1 c. sopa"
+     },
+     {
+      "item": "Óleo",
+      "qty": "1 c. sopa"
      }
     ],
     "steps": [
-     "Corte a batata em lâminas finas e a cebola em tiras.",
-     "Cozinhe em azeite em lume brando 15 a 20 min, sem dourar, até a batata estar macia.",
-     "Escorra o azeite e junte aos ovos batidos com sal; deixe repousar 5 min.",
-     "Numa frigideira antiaderente, aqueça um fio de azeite e deite a mistura.",
-     "Cozinhe 5 min, vire com a ajuda de um prato e cozinhe mais 3 min.",
-     "Sirva morna com salada e pão.",
-     "Dica do chef: Deixe a mistura repousar: a batata absorve o ovo e fica mais cremosa."
+     "Cozinhe o arroz de sushi segundo as instruções.",
+     "Misture soja, mirin, açúcar e gengibre.",
+     "Doure o salmão em óleo, 3 min por lado.",
+     "Junte o molho e cozinhe 3 min, regando até glacear.",
+     "Cozinhe os brócolos ao vapor 4 min.",
+     "Sirva sobre arroz com sésamo.",
+     "Dica do chef: Regue o salmão várias vezes com o molho para ficar brilhante."
     ],
-    "imageQuery": "Tortilla de Patatas Espanhola",
+    "imageQuery": "鮭の照り焼き (Sake no Teriyaki) Japonesa",
     "compare": [
      {
-      "market": "Aldi",
-      "product": "Ovos do Solo Classe M",
-      "price": 2.79,
-      "per": "un",
-      "total": 2.79,
-      "promoId": "ovos-do-solo-classe-m"
+      "market": "Pingo Doce",
+      "product": "Filetes salmão sem pele pescanova 400g",
+      "price": 22.23,
+      "per": "kg",
+      "total": 13.34,
+      "promoId": "filetes-salmao-sem-pele-pescanova-400g"
      },
      {
-      "market": "Pingo Doce",
-      "product": "Ovos m/l ar livre matinados 12un",
-      "price": 3.99,
-      "per": "un",
-      "total": 3.99,
-      "promoId": "ovos-m-l-ar-livre-matinados-12un"
+      "market": "Aldi",
+      "product": "Salmão Fumado",
+      "price": 24.95,
+      "per": "kg",
+      "total": 14.97,
+      "promoId": "salmao-fumado"
      }
     ],
-    "image": "/meals/lib-tortilha-2db0b9a5.webp",
+    "image": "/meals/lib-teriyaki-salmao-e23cd147.webp",
     "imageCredit": {
      "name": "Imagem gerada por IA",
      "url": ""
@@ -24315,140 +23915,120 @@
    }
   },
   {
-   "id": "pad-thai",
-   "name": "Pad Thai de Camarão",
-   "cuisine": "Tailandesa",
-   "original": "ผัดไทย (Pad Thai)",
+   "id": "salmao-papillote",
+   "name": "Salmão en Papillote com Legumes e Arroz",
+   "cuisine": "Francesa",
+   "original": "Saumon en Papillote",
    "rows": [
     {
-     "market": "Aldi",
-     "product": "Camarão Cozido 60/80",
-     "price": 8.87,
+     "market": "Pingo Doce",
+     "product": "Filetes salmão sem pele pescanova 400g",
+     "price": 22.23,
      "per": "kg",
-     "total": 4.43,
-     "promoId": "camarao-cozido-60-80"
+     "total": 13.34,
+     "promoId": "filetes-salmao-sem-pele-pescanova-400g"
     },
     {
-     "market": "Pingo Doce",
-     "product": "Camarão vannamei 24/40 pescanova 800g",
-     "price": 12.24,
+     "market": "Aldi",
+     "product": "Salmão Fumado",
+     "price": 24.95,
      "per": "kg",
-     "total": 6.12,
-     "promoId": "camarao-vannamei-24-40-pescanova-800g"
+     "total": 14.97,
+     "promoId": "salmao-fumado"
     }
    ],
-   "market": "Aldi",
+   "market": "Pingo Doce",
    "recipe": {
-    "id": "pad-thai",
+    "id": "salmao-papillote",
     "slot": 2,
     "meal": "Jantar",
-    "name": "Pad Thai de Camarão",
-    "original": "ผัดไทย (Pad Thai)",
-    "cuisine": "Tailandesa",
-    "description": "Noodles de arroz salteados com camarão, ovo, rebentos de soja e amendoim.",
+    "name": "Salmão en Papillote com Legumes e Arroz",
+    "original": "Saumon en Papillote",
+    "cuisine": "Francesa",
+    "description": "Salmão cozinhado ao vapor dentro de papel vegetal, com legumes, limão e ervas.",
     "servings": "4 pessoas",
     "time": "35 min",
-    "difficulty": "Média",
+    "difficulty": "Fácil",
     "veg": false,
     "allergens": [
-     "marisco",
-     "ovos",
-     "frutos-secos",
-     "soja",
      "peixe"
     ],
-    "est": 4.9,
-    "imgDesc": "Shrimp pad thai with rice noodles, egg, bean sprouts, crushed peanuts and lime",
-    "mainCost": 4.43,
+    "est": 4.2,
+    "imgDesc": "Salmon fillet baked in parchment paper with vegetables and lemon, served with white rice",
+    "mainCost": 13.34,
     "ingredients": [
      {
-      "item": "Camarão",
-      "qty": "500 g",
-      "price": 8.87,
+      "item": "Lombos de salmão",
+      "qty": "600 g",
+      "price": 22.23,
       "per": "kg",
-      "amount": 0.5,
-      "label": "3,99 € (450 g embalagem)",
-      "note": "folheto: Camarão Cozido 60/80",
-      "promoId": "camarao-cozido-60-80"
+      "amount": 0.6,
+      "label": "8,89 € a embalagem de 400 g",
+      "note": "folheto: Filetes salmão sem pele pescanova 400g",
+      "promoId": "filetes-salmao-sem-pele-pescanova-400g"
      },
      {
-      "item": "Noodles de arroz",
-      "qty": "250 g"
-     },
-     {
-      "item": "Ovos",
+      "item": "Courgette",
       "qty": "2"
      },
      {
-      "item": "Rebentos de soja",
-      "qty": "150 g"
+      "item": "Cenoura",
+      "qty": "2"
      },
      {
-      "item": "Cebolinho",
-      "qty": "4"
+      "item": "Tomate cherry",
+      "qty": "200 g"
      },
      {
-      "item": "Alho",
-      "qty": "2 dentes"
-     },
-     {
-      "item": "Molho de peixe",
-      "qty": "2 c. sopa"
-     },
-     {
-      "item": "Molho de soja",
-      "qty": "1 c. sopa"
-     },
-     {
-      "item": "Açúcar",
-      "qty": "1 c. sopa"
-     },
-     {
-      "item": "Tamarindo ou lima",
-      "qty": "2 c. sopa"
-     },
-     {
-      "item": "Amendoim torrado",
-      "qty": "50 g"
-     },
-     {
-      "item": "Óleo",
-      "qty": "3 c. sopa"
-     },
-     {
-      "item": "Lima",
+      "item": "Limão",
       "qty": "1"
+     },
+     {
+      "item": "Manteiga",
+      "qty": "40 g"
+     },
+     {
+      "item": "Vinho branco",
+      "qty": "4 c. sopa"
+     },
+     {
+      "item": "Endro ou salsa",
+      "qty": "1 molho"
+     },
+     {
+      "item": "Arroz branco",
+      "qty": "250 g"
      }
     ],
     "steps": [
-     "Demolhe os noodles em água morna 20 min e escorra.",
-     "Misture o molho: peixe, soja, açúcar e tamarindo.",
-     "Salteie o alho e os camarões em óleo bem quente 2 min; reserve.",
-     "Junte os noodles e o molho e salteie 3 min.",
-     "Faça um canto, mexa os ovos, misture tudo.",
-     "Junte rebentos, cebolinho e camarão; sirva com amendoim e lima.",
-     "Dica do chef: Frite em lume muito forte e em pequenas quantidades."
+     "Pré-aqueça o forno a 200 ºC. Corte os legumes em tiras finas.",
+     "Em 4 folhas de papel vegetal, coloque legumes e um lombo de salmão.",
+     "Tempere com sal, pimenta, manteiga, limão e vinho branco.",
+     "Feche bem os papéis, formando um saquinho.",
+     "Asse 15 a 18 min.",
+     "Cozinhe o arroz branco e sirva com o salmão aberto na hora.",
+     "Dica do chef: Feche bem as dobras para o vapor ficar retido."
     ],
-    "imageQuery": "ผัดไทย (Pad Thai) Tailandesa",
+    "imageQuery": "Saumon en Papillote Francesa",
     "compare": [
      {
-      "market": "Aldi",
-      "product": "Camarão Cozido 60/80",
-      "price": 8.87,
+      "market": "Pingo Doce",
+      "product": "Filetes salmão sem pele pescanova 400g",
+      "price": 22.23,
       "per": "kg",
-      "total": 4.43,
-      "promoId": "camarao-cozido-60-80"
+      "total": 13.34,
+      "promoId": "filetes-salmao-sem-pele-pescanova-400g"
      },
      {
-      "market": "Pingo Doce",
-      "product": "Camarão vannamei 24/40 pescanova 800g",
-      "price": 12.24,
+      "market": "Aldi",
+      "product": "Salmão Fumado",
+      "price": 24.95,
       "per": "kg",
-      "total": 6.12,
-      "promoId": "camarao-vannamei-24-40-pescanova-800g"
+      "total": 14.97,
+      "promoId": "salmao-fumado"
      }
     ],
-    "image": "/meals/lib-pad-thai-072caa11.webp",
+    "image": "/meals/lib-salmao-papillote-46e970a4.webp",
     "imageCredit": {
      "name": "Imagem gerada por IA",
      "url": ""
